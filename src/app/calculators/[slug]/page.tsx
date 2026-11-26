@@ -29,6 +29,7 @@ import LiveGoldPrice from '@/components/calculator/LiveGoldPrice';
 import GoldWeightConverter from '@/components/calculator/GoldWeightConverter';
 import { ArabVatRatesTable } from '@/components/calculator/VatInsights';
 import ArabFuelPricesTable from '@/components/calculator/ArabFuelPricesTable';
+import PopularRoutes from '@/components/common/PopularRoutes';
 import AdSlot from '@/components/layout/AdSlot';
 import { getGuidesByCalculatorSlug } from '@/data/guides';
 import { CalculationResult } from '@/types/calculator';
@@ -194,6 +195,7 @@ export default async function CalculatorDetailPage({ params }: PageProps) {
       {calc.slug === 'gold-calculator' && <GoldWeightConverter />}
       {calc.slug === 'vat-calculator' && <ArabVatRatesTable />}
       {calc.slug === 'fuel-cost' && <ArabFuelPricesTable />}
+      {(calc.slug === 'trip-cost' || calc.slug === 'fuel-cost') && <PopularRoutes title="مسافات وتكلفة السفر بين المدن الأكثر بحثاً" limit={12} />}
 
       {/* Ad slot */}
       <AdSlot slotId="calc-mid" />

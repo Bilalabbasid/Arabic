@@ -5,6 +5,7 @@ import { Metadata } from 'next';
 import { CATEGORIES, getCategoryBySlug, CATEGORY_RICH_INTROS } from '@/data/categories';
 import { CATEGORY_FAQS } from '@/data/category-faqs';
 import FaqAccordion from '@/components/calculator/FaqAccordion';
+import PopularRoutes from '@/components/common/PopularRoutes';
 import { getCalculatorsByCategory } from '@/data/calculators';
 import { GUIDES } from '@/data/guides';
 import Breadcrumbs from '@/components/common/Breadcrumbs';
@@ -138,6 +139,8 @@ export default async function CategoryDetailPage({ params }: PageProps) {
           </div>
         </section>
       )}
+
+      {category.id === 'cars-transportation' && <PopularRoutes title="مسارات السفر الأكثر بحثاً" limit={12} />}
 
       {/* Calculators in this category */}
       <section className="space-y-4">

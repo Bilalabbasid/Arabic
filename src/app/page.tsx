@@ -6,6 +6,7 @@ import { CATEGORIES } from '@/data/categories';
 import { COUNTRIES } from '@/data/countries';
 import CountryFlag from '@/components/common/CountryFlag';
 import AdSlot from '@/components/layout/AdSlot';
+import PopularRoutes from '@/components/common/PopularRoutes';
 import {
   SITE_NAME,
   SITE_URL,
@@ -185,6 +186,11 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      {/* 3b. Most searched intercity routes */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <PopularRoutes />
+      </div>
 
       {/* 4. Categories Section */}
       <section className="bg-slate-100/70 py-16 border-y border-slate-200/60">

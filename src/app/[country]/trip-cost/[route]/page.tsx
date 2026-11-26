@@ -161,6 +161,11 @@ export default async function TripRoutePage({ params }: PageProps) {
   // Regular petrol (91 or the nearest local grade), not whatever grade happens to be listed first.
   const primaryGrade = ins.price ? { nameAr: ins.price.nameAr, pricePerLiter: ins.price.perLiter } : undefined;
   const primaryCost = ins.costOneWay !== undefined ? f2(ins.costOneWay) : null;
+  // What competitors show and searchers ask: miles, and a time range by cruising speed.
+  const miles = Math.round(route.distanceKm * 0.621371);
+  const milesWord = miles % 100 >= 3 && miles % 100 <= 10 ? 'أميال' : miles % 100 >= 11 ? 'ميلاً' : 'ميل';
+  const fastText = formatDriveDuration(Math.max(5, Math.round(((route.distanceKm / 110) * 60) / 5) * 5));
+  const slowText = formatDriveDuration(Math.max(5, Math.round(((route.distanceKm / 90) * 60) / 5) * 5));
 
   const routeFaqs = [
     {
@@ -169,7 +174,7 @@ export default async function TripRoutePage({ params }: PageProps) {
     },
     {
       question: `كم ساعة من ${from} إلى ${to} بالسيارة؟`,
-      answer: `تستغرق القيادة من ${from} إلى ${to} نحو ${durationText} في الظروف المرورية العادية، وقد تزيد المدة مع الازدحام أو أعمال الطرق أو التوقف للاستراحة والتزود بالوقود.`,
+      answer: `تستغرق القيادة من ${from} إلى ${to} نحو ${durationText} حسب حسابات التوجيه للطريق الفعلي، أي بين ${fastText} بسرعة ثابتة 110 كم/س و${slowText} بمتوسط 90 كم/س، وقد تزيد المدة مع الازدحام أو أعمال الطرق أو التوقف للاستراحة والتزود بالوقود.`,
     },
     {
       question: `كم لتر بنزين تحتاج الرحلة من ${from} إلى ${to}؟`,
@@ -258,7 +263,7 @@ export default async function TripRoutePage({ params }: PageProps) {
         <div className="p-4 rounded-2xl bg-emerald-50/90 border border-emerald-200 text-emerald-950 font-medium text-xs sm:text-sm leading-relaxed flex items-start gap-3 shadow-xs">
           <span className="font-extrabold text-emerald-800 shrink-0">إجابة مباشرة:</span>
           <span>
-            تبعد {route.toCityAr} عن {route.fromCityAr} حوالي <strong>{route.distanceKm} كم</strong> بالسيارة ({route.distanceKm * 2} كم ذهاباً وإياباً)، وتستغرق القيادة نحو <strong>{durationText}</strong> في الظروف العادية. لسيارة تستهلك 8 لتر/100 كم يحتاج المشوار إلى قرابة <strong>{fuelLiters.toFixed(1)} لتر</strong> وقود{primaryCost ? `، بتكلفة تقديرية تبدأ من ${primaryCost} ${currencySymbol} لنوع ${primaryGrade?.nameAr}` : ''}.
+            تبعد {route.toCityAr} عن {route.fromCityAr} حوالي <strong>{route.distanceKm} كم</strong> بالسيارة ({miles} {milesWord}، و{route.distanceKm * 2} كم ذهاباً وإياباً)، وتستغرق القيادة نحو <strong>{durationText}</strong> في الظروف العادية. لسيارة تستهلك 8 لتر/100 كم يحتاج المشوار إلى قرابة <strong>{fuelLiters.toFixed(1)} لتر</strong> وقود{primaryCost ? `، بتكلفة تقديرية تبدأ من ${primaryCost} ${currencySymbol} لنوع ${primaryGrade?.nameAr}` : ''}.
           </span>
         </div>
 
