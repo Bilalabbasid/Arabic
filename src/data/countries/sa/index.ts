@@ -996,6 +996,46 @@ export const COUNTRY_DATA_SA: CountryData = {
       "distanceKm": 190,
       "durationMinutes": 125,
       "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "tabuk-khamis-mushait",
+      "fromCityAr": "تبوك",
+      "toCityAr": "خميس مشيط",
+      "distanceKm": 1691,
+      "durationMinutes": 1165,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "kharj-muzahmiyah",
+      "fromCityAr": "الخرج",
+      "toCityAr": "المزاحمية",
+      "distanceKm": 135,
+      "durationMinutes": 105,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "makkah-wadi-aldawasir",
+      "fromCityAr": "مكة المكرمة",
+      "toCityAr": "وادي الدواسر",
+      "distanceKm": 685,
+      "durationMinutes": 490,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "dammam-bisha",
+      "fromCityAr": "الدمام",
+      "toCityAr": "بيشة",
+      "distanceKm": 1118,
+      "durationMinutes": 745,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "ahsa-kharj",
+      "fromCityAr": "الأحساء",
+      "toCityAr": "الخرج",
+      "distanceKm": 358,
+      "durationMinutes": 250,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
     }
   ]
 };
