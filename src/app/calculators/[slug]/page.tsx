@@ -216,6 +216,7 @@ export default async function CalculatorDetailPage({ params }: PageProps) {
 
       {/* Methodology, Sources & Assumptions */}
       <MethodologyBox
+        contextLabel={calc.h1 || calc.nameAr}
         sourceIds={calc.sourceIds}
         ruleVersion={calc.ruleVersion}
         lastReviewedAt={calc.lastReviewedAt}

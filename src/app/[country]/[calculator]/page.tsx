@@ -189,7 +189,24 @@ export default async function CountryCalculatorPage({ params }: PageProps) {
     ...(baseFaqs || []),
   ];
   const pageH1 = fuelSeo?.h1 || countryContent?.h1 || `${calc.nameAr} في ${country.nameAr}`;
-  const answerFirst = fuelSeo?.answerFirst || countryContent?.answerFirstAr || calc.answerFirstAr;
+  const vatMul = vatInsights ? (1 + vatInsights.rate / 100).toFixed(2) : '';
+  const answerFirst =
+    fuelSeo?.answerFirst ||
+    countryContent?.answerFirstAr ||
+    (vatInsights
+      ? `لحساب ${vatInsights.taxName} في ${vatInsights.name} بنسبة ${vatInsights.rate}%: اضرب المبلغ الصافي في ${(vatInsights.rate / 100).toFixed(2)} لمعرفة الضريبة أو في ${vatMul} للسعر النهائي، واقسم المبلغ الشامل على ${vatMul} لاستخراج أصله؛ فـ 1,000 ${vatInsights.symbol} تصبح ${vatInsights.forward[2].gross.toLocaleString('en-US')} ${vatInsights.symbol} مع الضريبة.`
+      : calc.answerFirstAr);
+  // Formula block in this country's terms, so it is not a copy of the generic calculator page.
+  const countryFormula = vatInsights
+    ? `إضافة الضريبة في ${vatInsights.name}: الإجمالي = الأساسي × ${vatMul} | استخراجها: الأساسي = الإجمالي ÷ ${vatMul}`
+    : fuelInsights
+      ? `تكلفة الوقود في ${fuelInsights.name} = (المسافة ÷ 100) × الاستهلاك × سعر اللتر (${fuelInsights.regular.nameAr} ${fuelInsights.regular.price} ${fuelInsights.symbol})`
+      : `${calc.formula} (وفق أنظمة ${country.nameAr})`;
+  const countryFormulaExplanation = vatInsights
+    ? `في ${vatInsights.name} نسبة ${vatInsights.taxName} ${vatInsights.rate}%${vatInsights.validFrom ? ` منذ ${vatInsights.validFrom}` : ''}، فتضرب المبلغ الصافي في ${vatMul} لتحصل على السعر النهائي، وتقسم أي مبلغ شامل للضريبة على ${vatMul} لتستخرج أصله، والفرق بينهما هو الضريبة. فمبلغ ${vatInsights.reverse[3].gross.toLocaleString('en-US')} ${vatInsights.symbol} شامل الضريبة أصله ${vatInsights.reverse[3].net.toLocaleString('en-US')} ${vatInsights.symbol}.`
+    : fuelInsights
+      ? `بسعر ${fuelInsights.regular.nameAr} في ${fuelInsights.name} (${fuelInsights.regular.price} ${fuelInsights.symbol} للتر) تكلف كل 100 كم بسيارة تستهلك 8 لترات نحو ${fuelInsights.per100} ${fuelInsights.symbol}. ${calc.formulaExplanation}`
+      : `تطبيق المعادلة في ${country.nameAr}: ${calc.formulaExplanation}`;
 
   const calculatorSchema = generateCalculatorSchema({
     nameAr: pageH1,
@@ -391,8 +408,8 @@ export default async function CountryCalculatorPage({ params }: PageProps) {
 
       {/* Formula & Explanation */}
       <FormulaBox
-        formula={calc.formula}
-        explanation={calc.formulaExplanation}
+        formula={countryFormula}
+        explanation={countryFormulaExplanation}
       />
 
       {/* Worked Examples in Local Currency */}
@@ -433,6 +450,7 @@ export default async function CountryCalculatorPage({ params }: PageProps) {
 
       {/* Methodology, Sources & Assumptions */}
       <MethodologyBox
+        contextLabel={pageH1}
         sourceIds={calc.sourceIds}
         ruleVersion={calc.ruleVersion}
         lastReviewedAt={calc.lastReviewedAt}

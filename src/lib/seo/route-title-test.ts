@@ -5,7 +5,7 @@
  * answer box already gives distance and time, and so did our title. Group B leads with the fuel
  * cost, which Google's box does not show; group A keeps the distance-and-time title as the control.
  *
- * Routes added after the split (27 Saudi routes on 2026-11-18) are outside the test: leave them out
+ * Routes added after the split (27 Saudi routes on 2026-11-18, 17 on 2026-11-28) are outside the test: leave them out
  * of both groups when comparing.
  *
  * Groups were split on 24-hour impressions (A 552, B 548) from the Search Console export of

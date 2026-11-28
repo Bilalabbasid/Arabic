@@ -12,6 +12,7 @@ import { ALL_CALCULATORS } from '@/data/calculators';
 import { getCountryLegalRules } from '@/data/rules';
 import { resolveFuelGrade } from '@/calculators/fuel-cost/grades';
 import { getCountryFuelInsights } from '@/lib/country-fuel-insights';
+import { getCountryCalculatorContent } from '@/data/country-content';
 import CountryHubFacts from '@/components/country/CountryHubFacts';
 import Breadcrumbs from '@/components/common/Breadcrumbs';
 import CountryFlag from '@/components/common/CountryFlag';
@@ -246,7 +247,7 @@ export default async function CountryHubPage({ params }: PageProps) {
                     {calc.nameAr} في {country.nameAr}
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-500 leading-relaxed line-clamp-3">
-                    {calc.descriptionAr}
+                    {getCountryCalculatorContent(calc.slug, country.countryCode)?.metaDescription || calc.metaDescription}
                   </p>
                 </div>
 
@@ -369,9 +370,6 @@ export default async function CountryHubPage({ params }: PageProps) {
                 <h3 className="font-extrabold text-slate-900 group-hover:text-emerald-700 transition-colors text-base mb-2">
                   {calc.nameAr}
                 </h3>
-                <p className="text-xs text-slate-500 leading-relaxed line-clamp-2">
-                  {calc.descriptionAr}
-                </p>
               </div>
 
               <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-slate-600">

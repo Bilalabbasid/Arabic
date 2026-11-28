@@ -79,7 +79,7 @@ export function calculateFuelCost(inputs: FuelCostInputs, country?: CountryData)
     assumptions: [
       gradeName === 'سعر مخصص'
         ? 'حُسبت التكلفة بسعر اللتر الذي أدخلته.'
-        : `حُسبت التكلفة بالسعر الرسمي المسجل لدينا${country?.fuel.checkedAt ? ` (آخر تحقق ${country.fuel.checkedAt})` : ''}؛ إذا تغير السعر في محطتك اليوم فأدخله في حقل «سعر لتر الوقود اليوم».`,
+        : `حُسبت التكلفة بسعر ${gradeName} الرسمي المسجل لدينا (${fmt(pricePerLiter)} ${currencySymbol} للتر${country?.fuel.checkedAt ? `، آخر تحقق ${country.fuel.checkedAt}` : ''})؛ إذا تغير السعر في محطتك اليوم فأدخله في حقل «سعر لتر الوقود اليوم».`,
     ],
     country: country?.countryCode,
     currency: country?.basics.currency.code,

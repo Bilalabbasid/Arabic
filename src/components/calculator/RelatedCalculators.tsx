@@ -47,7 +47,7 @@ export default function RelatedCalculators({ calculators, currentCountryCode, cl
                   {calc.nameAr}
                 </h4>
                 <p className="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">
-                  {calc.descriptionAr}
+                  {calc.metaDescription}
                 </p>
               </div>
 

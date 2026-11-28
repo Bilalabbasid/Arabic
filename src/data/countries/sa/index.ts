@@ -860,6 +860,142 @@ export const COUNTRY_DATA_SA: CountryData = {
       "distanceKm": 1225,
       "durationMinutes": 680,
       "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "khobar-nairyah",
+      "fromCityAr": "الخبر",
+      "toCityAr": "النعيرية",
+      "distanceKm": 235,
+      "durationMinutes": 150,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "khobar-abqaiq",
+      "fromCityAr": "الخبر",
+      "toCityAr": "بقيق",
+      "distanceKm": 84,
+      "durationMinutes": 60,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "bisha-khamis-mushait",
+      "fromCityAr": "بيشة",
+      "toCityAr": "خميس مشيط",
+      "distanceKm": 227,
+      "durationMinutes": 170,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "dammam-baha",
+      "fromCityAr": "الدمام",
+      "toCityAr": "الباحة",
+      "distanceKm": 1316,
+      "durationMinutes": 880,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "jeddah-baha",
+      "fromCityAr": "جدة",
+      "toCityAr": "الباحة",
+      "distanceKm": 383,
+      "durationMinutes": 270,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "madinah-tayma",
+      "fromCityAr": "المدينة المنورة",
+      "toCityAr": "تيماء",
+      "distanceKm": 426,
+      "durationMinutes": 300,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "madinah-airport-masjid-nabawi",
+      "fromCityAr": "مطار المدينة المنورة الدولي",
+      "toCityAr": "المسجد النبوي",
+      "distanceKm": 18.7,
+      "durationMinutes": 25,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "madinah-airport-makkah",
+      "fromCityAr": "مطار المدينة المنورة الدولي",
+      "toCityAr": "مكة المكرمة",
+      "distanceKm": 456,
+      "durationMinutes": 310,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "jeddah-airport-madinah",
+      "fromCityAr": "مطار جدة الدولي",
+      "toCityAr": "المدينة المنورة",
+      "distanceKm": 399,
+      "durationMinutes": 280,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "taif-airport-makkah",
+      "fromCityAr": "مطار الطائف الدولي",
+      "toCityAr": "مكة المكرمة",
+      "distanceKm": 113,
+      "durationMinutes": 85,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "makkah-mina",
+      "fromCityAr": "مكة المكرمة (المسجد الحرام)",
+      "toCityAr": "منى",
+      "distanceKm": 9.0,
+      "durationMinutes": 15,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "makkah-muzdalifah",
+      "fromCityAr": "مكة المكرمة (المسجد الحرام)",
+      "toCityAr": "مزدلفة",
+      "distanceKm": 15.0,
+      "durationMinutes": 25,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "makkah-arafat",
+      "fromCityAr": "مكة المكرمة (المسجد الحرام)",
+      "toCityAr": "عرفات",
+      "distanceKm": 22,
+      "durationMinutes": 25,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "mina-arafat",
+      "fromCityAr": "منى",
+      "toCityAr": "عرفات",
+      "distanceKm": 15.6,
+      "durationMinutes": 15,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "madinah-dhul-hulayfah",
+      "fromCityAr": "المسجد النبوي",
+      "toCityAr": "ميقات ذي الحليفة (أبيار علي)",
+      "distanceKm": 13.9,
+      "durationMinutes": 15,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "makkah-qarn-almanazil",
+      "fromCityAr": "مكة المكرمة",
+      "toCityAr": "ميقات قرن المنازل (السيل الكبير)",
+      "distanceKm": 83,
+      "durationMinutes": 60,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "makkah-juhfah",
+      "fromCityAr": "مكة المكرمة",
+      "toCityAr": "ميقات الجحفة",
+      "distanceKm": 190,
+      "durationMinutes": 125,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
     }
   ]
 };

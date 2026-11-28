@@ -332,6 +332,102 @@ export const COUNTRY_DATA_AE: CountryData = {
       "distanceKm": 110,
       "durationMinutes": 75,
       "source": "طريق محمد بن زايد E311"
+    },
+    {
+      "id": "abudhabi-sharjah",
+      "fromCityAr": "أبوظبي",
+      "toCityAr": "الشارقة",
+      "distanceKm": 161,
+      "durationMinutes": 110,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "abudhabi-ajman",
+      "fromCityAr": "أبوظبي",
+      "toCityAr": "عجمان",
+      "distanceKm": 181,
+      "durationMinutes": 120,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "abudhabi-rasalkhaimah",
+      "fromCityAr": "أبوظبي",
+      "toCityAr": "رأس الخيمة",
+      "distanceKm": 243,
+      "durationMinutes": 160,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "abudhabi-fujairah",
+      "fromCityAr": "أبوظبي",
+      "toCityAr": "الفجيرة",
+      "distanceKm": 263,
+      "durationMinutes": 160,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "sharjah-ajman",
+      "fromCityAr": "الشارقة",
+      "toCityAr": "عجمان",
+      "distanceKm": 13.9,
+      "durationMinutes": 15,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "sharjah-fujairah",
+      "fromCityAr": "الشارقة",
+      "toCityAr": "الفجيرة",
+      "distanceKm": 105,
+      "durationMinutes": 75,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "sharjah-rasalkhaimah",
+      "fromCityAr": "الشارقة",
+      "toCityAr": "رأس الخيمة",
+      "distanceKm": 82,
+      "durationMinutes": 60,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "dubai-ajman",
+      "fromCityAr": "دبي",
+      "toCityAr": "عجمان",
+      "distanceKm": 45,
+      "durationMinutes": 40,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "dubai-ummalquwain",
+      "fromCityAr": "دبي",
+      "toCityAr": "أم القيوين",
+      "distanceKm": 65,
+      "durationMinutes": 55,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "dubai-hatta",
+      "fromCityAr": "دبي",
+      "toCityAr": "حتا",
+      "distanceKm": 110,
+      "durationMinutes": 85,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "dubai-khorfakkan",
+      "fromCityAr": "دبي",
+      "toCityAr": "خورفكان",
+      "distanceKm": 132,
+      "durationMinutes": 100,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
+    },
+    {
+      "id": "alain-sharjah",
+      "fromCityAr": "العين",
+      "toCityAr": "الشارقة",
+      "distanceKm": 151,
+      "durationMinutes": 100,
+      "source": "خرائط OpenStreetMap (محرك التوجيه OSRM)"
     }
   ]
 };

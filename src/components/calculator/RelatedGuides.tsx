@@ -53,9 +53,6 @@ export default function RelatedGuides({
               {guide.titleAr}
             </h3>
 
-            <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">
-              {guide.summaryAr}
-            </p>
           </Link>
         ))}
       </div>

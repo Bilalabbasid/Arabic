@@ -105,7 +105,7 @@ export function calculateTripCost(inputs: TripCostInputs, country?: CountryData)
     assumptions: [
       customPrice > 0
         ? 'حُسبت التكلفة بسعر اللتر الذي أدخلته.'
-        : `حُسبت التكلفة بالسعر الرسمي المسجل لدينا${country?.fuel.checkedAt ? ` (آخر تحقق ${country.fuel.checkedAt})` : ''}؛ إذا تغير السعر اليوم فأدخله في حقل «سعر لتر الوقود اليوم».`,
+        : `حُسبت تكلفة ${routeName} بسعر ${gradeName} الرسمي (${fmt(pricePerLiter)} ${currencySymbol} للتر${country?.fuel.checkedAt ? `، آخر تحقق ${country.fuel.checkedAt}` : ''})؛ إذا تغير السعر اليوم فأدخله في حقل «سعر لتر الوقود اليوم».`,
     ],
     country: country?.countryCode,
     currency: country?.basics.currency.code,

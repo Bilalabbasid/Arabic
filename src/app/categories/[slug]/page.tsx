@@ -174,7 +174,7 @@ export default async function CategoryDetailPage({ params }: PageProps) {
                     {calc.nameAr}
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-500 leading-relaxed line-clamp-3">
-                    {calc.descriptionAr}
+                    {calc.metaDescription}
                   </p>
                 </div>
 

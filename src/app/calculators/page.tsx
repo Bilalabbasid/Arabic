@@ -54,7 +54,7 @@ export default function CalculatorsIndexPage() {
                 {calc.nameAr}
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 leading-relaxed line-clamp-3">
-                {calc.descriptionAr}
+                {calc.metaDescription}
               </p>
             </div>
 

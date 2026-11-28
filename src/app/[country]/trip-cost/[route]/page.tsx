@@ -19,10 +19,54 @@ interface PageProps {
 }
 
 // Where the shortest road and the real journey can differ a lot (closures, checkpoints, conflict).
-const ROAD_CONDITION_NOTES: Record<string, string> = {
-  ye: 'منذ سنوات الحرب أُغلقت بعض الطرق المباشرة بين المدن اليمنية، مثل الطريق بين صنعاء وتعز، فقد تسلك الرحلة طرقاً بديلة أطول بكثير من المسافة والمدة المعروضتين؛ تحقق من حالة الطريق قبل السفر.',
-  ps: 'تمر الطرق بين مدن الضفة الغربية بحواجز عسكرية قد تطيل زمن الرحلة كثيراً أو تغلق الطريق مؤقتاً، والمسافة والمدة المعروضتان للطريق نفسه دون وقت الانتظار على الحواجز.',
-  sd: 'بسبب الحرب قد تكون بعض الطرق بين المدن السودانية مغلقة أو غير آمنة، فتحقق من حالة الطريق قبل السفر؛ المسافة والمدة المعروضتان لأقصر طريق بري في الظروف العادية.',
+// Each note names the route and its numbers, so no two pages carry the same paragraph.
+type NoteArgs = { from: string; to: string; km: number; duration: string };
+const ROAD_CONDITION_NOTES: Record<string, (a: NoteArgs) => string> = {
+  ye: ({ from, to, km, duration }) =>
+    `منذ سنوات الحرب أُغلقت بعض الطرق المباشرة بين المدن اليمنية، فقد تسلك الرحلة من ${from} إلى ${to} طرقاً بديلة أطول بكثير من ${km} كم ومن ${duration} المعروضة هنا لأقصر طريق؛ تحقق من حالة الطريق قبل السفر.`,
+  ps: ({ from, to, km, duration }) =>
+    `يمر الطريق من ${from} إلى ${to} بحواجز عسكرية قد تطيل الرحلة كثيراً أو تغلق الطريق مؤقتاً؛ فالمسافة ${km} كم والمدة ${duration} للطريق نفسه دون وقت الانتظار على الحواجز.`,
+  sd: ({ from, to, km, duration }) =>
+    `بسبب الحرب قد يكون الطريق بين ${from} و${to} مغلقاً أو غير آمن في بعض أجزائه، فتحقق من حالته قبل السفر؛ والمسافة ${km} كم والمدة ${duration} لأقصر طريق بري في الظروف العادية.`,
+};
+
+// Hajj, Umrah and airport routes: what a pilgrim needs to know beyond distance and fuel.
+const hajjSiteNote = ({ from, to, km }: NoteArgs) =>
+  `في موسم الحج لا يُسمح عادةً بالوصول بالسيارة الخاصة إلى ${to} دون تصريح، ويتنقل الحجاج بالحافلات المنظمة أو قطار المشاعر أو مشياً. والمسافة المعروضة (${km} كم) لطريق السيارات من ${from} إلى وسط ${to}، وقد تقصر أو تطول حسب موقع المخيم والطرق المغلقة.`;
+const ROUTE_NOTES: Record<string, { title: string; text: (a: NoteArgs) => string }> = {
+  'makkah-mina': { title: 'تنبيه لموسم الحج', text: hajjSiteNote },
+  'makkah-muzdalifah': { title: 'تنبيه لموسم الحج', text: hajjSiteNote },
+  'makkah-arafat': { title: 'تنبيه لموسم الحج', text: hajjSiteNote },
+  'mina-arafat': {
+    title: 'تنبيه لموسم الحج',
+    text: ({ km }) =>
+      `ينتقل الحجاج من منى إلى عرفات صباح اليوم التاسع من ذي الحجة، ولا يُسمح عادةً بالسيارات الخاصة دون تصريح، فيكون التنقل بالحافلات المنظمة أو قطار المشاعر أو مشياً. والمسافة المعروضة (${km} كم) لطريق السيارات بين وسط المشعرين.`,
+  },
+  'madinah-dhul-hulayfah': {
+    title: 'عن الميقات',
+    text: ({ km }) =>
+      `ذو الحليفة (أبيار علي) ميقات أهل المدينة المنورة ومن يمر بها، ويبعد نحو ${km} كم عن المسجد النبوي، ومنه يُحرم القادمون من المدينة إلى مكة لأداء الحج أو العمرة، وهو أبعد المواقيت عن مكة المكرمة.`,
+  },
+  'makkah-qarn-almanazil': {
+    title: 'عن الميقات',
+    text: ({ km }) =>
+      `قرن المنازل (السيل الكبير) ميقات أهل نجد ومن يمر به، على بعد نحو ${km} كم من مكة، فيُحرم منه القادمون من الرياض والطائف والمنطقة الشرقية ودول الخليج عن طريق الطائف.`,
+  },
+  'makkah-juhfah': {
+    title: 'عن الميقات',
+    text: ({ km }) =>
+      `الجحفة ميقات أهل الشام ومصر والمغرب ومن يمر بها، على بعد نحو ${km} كم من مكة، ويُحرم كثير من القادمين من شمال المملكة من رابغ القريبة منها.`,
+  },
+  'makkah-jeddah-airport': {
+    title: 'التنقل من المطار',
+    text: ({ km, duration }) =>
+      `من مطار الملك عبدالعزيز الدولي إلى مكة المكرمة يمكنك ركوب قطار الحرمين السريع من محطة المطار، أو القيادة ${km} كم في نحو ${duration}، كما تتوفر سيارات الأجرة وتطبيقات النقل من صالات الوصول.`,
+  },
+  'jeddah-airport-madinah': {
+    title: 'التنقل من المطار',
+    text: ({ km, duration }) =>
+      `من مطار جدة إلى المدينة المنورة تتوفر رحلات قطار الحرمين السريع من محطة المطار، وهي أسرع غالباً من القيادة ${km} كم التي تستغرق نحو ${duration} بالسيارة.`,
+  },
 };
 
 // Average highway speed used when a route has no verified driving time.
@@ -161,6 +205,7 @@ export default async function TripRoutePage({ params }: PageProps) {
   // Regular petrol (91 or the nearest local grade), not whatever grade happens to be listed first.
   const primaryGrade = ins.price ? { nameAr: ins.price.nameAr, pricePerLiter: ins.price.perLiter } : undefined;
   const primaryCost = ins.costOneWay !== undefined ? f2(ins.costOneWay) : null;
+  const noteArgs = { from, to, km: route.distanceKm, duration: durationText };
   // What competitors show and searchers ask: miles, and a time range by cruising speed.
   const miles = Math.round(route.distanceKm * 0.621371);
   const milesWord = miles % 100 >= 3 && miles % 100 <= 10 ? 'أميال' : miles % 100 >= 11 ? 'ميلاً' : 'ميل';
@@ -178,7 +223,7 @@ export default async function TripRoutePage({ params }: PageProps) {
     },
     {
       question: `كم لتر بنزين تحتاج الرحلة من ${from} إلى ${to}؟`,
-      answer: `تحتاج سيارة سيدان متوسطة (8 لتر/100 كم) إلى نحو ${fuelLiters.toFixed(1)} لتر للذهاب فقط، والسيارة الاقتصادية (7 لتر/100 كم) نحو ${(route.distanceKm * 0.07).toFixed(1)} لتر، بينما تحتاج سيارة SUV (10.5 لتر/100 كم) نحو ${(route.distanceKm * 0.105).toFixed(1)} لتر.`,
+      answer: `للذهاب من ${from} إلى ${to} تحتاج سيارة سيدان متوسطة (8 لتر/100 كم) إلى نحو ${fuelLiters.toFixed(1)} لتر، والسيارة الاقتصادية (7 لتر/100 كم) نحو ${(route.distanceKm * 0.07).toFixed(1)} لتر، بينما تحتاج سيارة SUV (10.5 لتر/100 كم) نحو ${(route.distanceKm * 0.105).toFixed(1)} لتر.`,
     },
     ...(primaryGrade && primaryCost
       ? [
@@ -192,15 +237,15 @@ export default async function TripRoutePage({ params }: PageProps) {
       question: `هل يكفي خزان وقود واحد للذهاب من ${from} إلى ${to} والعودة؟`,
       answer:
         ins.tank.refuelsRound === 0
-          ? `نعم، يستهلك الذهاب والعودة (${route.distanceKm * 2} كم) نحو ${(fuelLiters * 2).toFixed(1)} لتر لسيارة سيدان، وهذا أقل من 85% من خزان سعته ${TANK_LITERS} لتراً، فلا تحتاج للتزود بالوقود إذا انطلقت بخزان ممتلئ.`
+          ? `نعم، يستهلك الذهاب والعودة بين ${from} و${to} (${route.distanceKm * 2} كم) نحو ${(fuelLiters * 2).toFixed(1)} لتر لسيارة سيدان، وهذا أقل من 85% من خزان سعته ${TANK_LITERS} لتراً، فلا تحتاج للتزود بالوقود إذا انطلقت بخزان ممتلئ.`
           : `الذهاب وحده يستهلك نحو ${ins.tank.shareOneWay}% من خزان سعته ${TANK_LITERS} لتراً${ins.tank.refuelsOneWay ? `، وتحتاج للتزود بالوقود ${timesAr(ins.tank.refuelsOneWay)} في الطريق` : ''}، أما الذهاب والعودة (${route.distanceKm * 2} كم) فيحتاجان نحو ${(fuelLiters * 2).toFixed(1)} لتر، أي التزود بالوقود ${timesAr(ins.tank.refuelsRound)} على الأقل.`,
     },
     {
       question: `كم استراحة أحتاج في الطريق من ${from} إلى ${to}؟`,
       answer:
         ins.breaks.count === 0
-          ? `مدة القيادة ${durationText}، أي أقل من ساعتين، فلا تحتاج عادة إلى استراحة، وإن كان التوقف القصير مفيداً عند الشعور بالتعب.`
-          : `يُنصح بالتوقف نحو ${BREAK_LENGTH_MIN} دقيقة كل ساعتين من القيادة، فرحلة مدتها ${durationText} تحتاج ${breaksAr(ins.breaks.count)}، فتصبح المدة الكلية قرابة ${formatDriveDuration(ins.breaks.totalMinutes)}.`,
+          ? `مدة القيادة من ${from} إلى ${to} ${durationText}، أي أقل من ساعتين، فلا تحتاج عادة إلى استراحة، وإن كان التوقف القصير مفيداً عند الشعور بالتعب.`
+          : `يُنصح بالتوقف نحو ${BREAK_LENGTH_MIN} دقيقة كل ساعتين من القيادة، فرحلة ${from} – ${to} ومدتها ${durationText} تحتاج ${breaksAr(ins.breaks.count)}، فتصبح المدة الكلية قرابة ${formatDriveDuration(ins.breaks.totalMinutes)}.`,
     },
     ...(ins.perPassenger.length
       ? [
@@ -267,10 +312,16 @@ export default async function TripRoutePage({ params }: PageProps) {
           </span>
         </div>
 
+        {ROUTE_NOTES[route.id] && (
+          <p className="p-3 rounded-xl bg-sky-50 border border-sky-200 text-sky-950 text-xs sm:text-sm leading-relaxed">
+            <strong>{ROUTE_NOTES[route.id].title}: </strong>
+            {ROUTE_NOTES[route.id].text(noteArgs)}
+          </p>
+        )}
         {ROAD_CONDITION_NOTES[country.countryCode.toLowerCase()] && (
           <p className="p-3 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs sm:text-sm leading-relaxed">
             <strong>تنبيه عن حالة الطريق: </strong>
-            {ROAD_CONDITION_NOTES[country.countryCode.toLowerCase()]}
+            {ROAD_CONDITION_NOTES[country.countryCode.toLowerCase()](noteArgs)}
           </p>
         )}
         <p className="text-sm text-slate-600 leading-relaxed">
@@ -431,8 +482,8 @@ export default async function TripRoutePage({ params }: PageProps) {
             </p>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
               {ins.breaks.count === 0
-                ? `مدة القيادة ${durationText} قصيرة نسبياً ولا تتطلب استراحة.`
-                : `بمعدل استراحة ${BREAK_LENGTH_MIN} دقيقة كل ساعتين تحتاج ${breaksAr(ins.breaks.count)}، فتصبح الرحلة قرابة ${formatDriveDuration(ins.breaks.totalMinutes)} بدلاً من ${durationText}.`}
+                ? `مدة القيادة بين ${from} و${to} ${durationText} قصيرة نسبياً ولا تتطلب استراحة.`
+                : `بمعدل استراحة ${BREAK_LENGTH_MIN} دقيقة كل ساعتين يحتاج مشوار ${from} – ${to} ${breaksAr(ins.breaks.count)}، فتصبح الرحلة قرابة ${formatDriveDuration(ins.breaks.totalMinutes)} بدلاً من ${durationText}.`}
             </p>
           </div>
         </div>
@@ -516,7 +567,7 @@ export default async function TripRoutePage({ params }: PageProps) {
               className="flex items-center gap-2 p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-300 text-xs font-bold text-slate-700 hover:text-emerald-700 transition-colors shadow-xs"
             >
               <Calculator className="w-4 h-4 text-emerald-600" />
-              <span>حاسبة تكلفة السفر العامة</span>
+              <span>احسب تكلفة مشوار {from} – {to} بسيارتك</span>
             </Link>
           )}
 
@@ -525,7 +576,7 @@ export default async function TripRoutePage({ params }: PageProps) {
             className="flex items-center gap-2 p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-300 text-xs font-bold text-slate-700 hover:text-emerald-700 transition-colors shadow-xs"
           >
             <Fuel className="w-4 h-4 text-emerald-600" />
-            <span>أسعار الوقود في {country.nameAr}</span>
+            <span>أسعار الوقود في {country.nameAr} لمشوار {from} – {to}</span>
           </Link>
 
           <Link
@@ -533,7 +584,7 @@ export default async function TripRoutePage({ params }: PageProps) {
             className="flex items-center gap-2 p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-300 text-xs font-bold text-slate-700 hover:text-emerald-700 transition-colors shadow-xs"
           >
             <Calculator className="w-4 h-4 text-emerald-600" />
-            <span>حاسبة استهلاك الوقود المخصصة</span>
+            <span>تكلفة الوقود لمسافة {route.distanceKm} كم باستهلاك سيارتك</span>
           </Link>
         </div>
       </div>

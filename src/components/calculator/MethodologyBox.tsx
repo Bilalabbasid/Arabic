@@ -13,6 +13,8 @@ interface Props {
   checkedAt?: string;
   calculatorSlug?: string;
   countryCode?: string;
+  /** Page heading, so the review line is specific to this page. */
+  contextLabel?: string;
   assumptions?: string[];
   qualifications?: string[];
   className?: string;
@@ -27,6 +29,7 @@ export default function MethodologyBox({
   checkedAt,
   calculatorSlug,
   countryCode,
+  contextLabel,
   assumptions,
   qualifications,
   className = '',
@@ -64,10 +67,10 @@ export default function MethodologyBox({
       <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/60 text-xs sm:text-sm text-slate-700 space-y-1.5">
         <div className="font-semibold text-slate-800 flex items-center gap-2">
           <Calendar className="w-4 h-4 text-emerald-600" />
-          <span>آخر مراجعة وتحديث للقيم: {formatDateAr(effectiveDate)} استناداً إلى {sourceName}</span>
+          <span>آخر مراجعة لقيم {contextLabel || 'هذه الحاسبة'}: {formatDateAr(effectiveDate)} استناداً إلى {sourceName}</span>
         </div>
         <p className="text-xs text-slate-500 leading-relaxed">
-          تعتمد الحسابات على النصوص النظامية والمعادلات الرياضية المعلنة، وهي نتائج استرشادية غير ملزمة.
+          {`تعتمد نتائج ${contextLabel || 'هذه الحاسبة'} على ${sourceName} والمعادلات المعلنة، وهي نتائج استرشادية غير ملزمة.`}
         </p>
       </div>
 

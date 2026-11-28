@@ -174,7 +174,7 @@ export default function HomePage() {
                   {calc.nameAr}
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-500 leading-relaxed line-clamp-2">
-                  {calc.descriptionAr}
+                  {calc.metaDescription}
                 </p>
               </div>
 
