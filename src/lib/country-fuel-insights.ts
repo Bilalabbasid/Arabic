@@ -33,7 +33,7 @@ export interface CountryFuelInsights {
   name: string;
   symbol: string;
   regular: { nameAr: string; price: number };
-  grades: Array<{ nameAr: string; price: number }>;
+  grades: Array<{ key: string; nameAr: string; price: number; lastChange?: { date: string; from: number; to: number } }>;
   tanks: Array<{ liters: number; costs: number[] }>;
   per100: number;
   per1000: number;
@@ -62,7 +62,22 @@ export function getCountryFuelInsights(countryCode: string): CountryFuelInsights
   const reg = regularOf(data);
   if (!data || !reg) return null;
 
-  const grades = Object.values(data.fuel.value!.grades).map((g) => ({ nameAr: g.nameAr, price: g.pricePerLiter }));
+  const histOrdered = [...(data.fuel.value?.priceHistory ?? [])].sort((a, b) => a.date.localeCompare(b.date));
+  const lastChangeOf = (key: string) => {
+    let last: { date: string; from: number; to: number } | undefined;
+    for (let i = 1; i < histOrdered.length; i++) {
+      const a = histOrdered[i - 1].prices[key];
+      const b = histOrdered[i].prices[key];
+      if (a !== undefined && b !== undefined && a !== b) last = { date: histOrdered[i].date, from: a, to: b };
+    }
+    return last;
+  };
+  const grades = Object.entries(data.fuel.value!.grades).map(([key, g]) => ({
+    key,
+    nameAr: g.nameAr,
+    price: g.pricePerLiter,
+    lastChange: lastChangeOf(key),
+  }));
   const p = reg.grade.pricePerLiter;
   const name = COUNTRY_SHORT_NAMES_AR[cc] || data.basics.nameAr;
 
@@ -150,6 +165,17 @@ export function countryFuelFaqs(ins: CountryFuelInsights): Array<{ question: str
       answer: `سيارة تستهلك ${SEDAN_L100} لترات لكل 100 كم تدفع نحو ${ins.per100} ${s} لكل 100 كم بسعر ${ins.regular.nameAr}، أي ${ins.per1000} ${s} لكل 1,000 كم، ونحو ${ins.monthly} ${s} شهرياً لمن يقود ${MONTHLY_KM.toLocaleString('en-US')} كم في الشهر.`,
     },
   ];
+  // One question per other fuel type, answered from the stored price list (updates with the data).
+  for (const g of ins.grades) {
+    if (g.nameAr === ins.regular.nameAr) continue;
+    const r2 = (n: number) => Math.round(n * 100) / 100;
+    faqs.push({
+      question: `كم سعر ${g.nameAr} في ${ins.name}؟`,
+      answer: `سعر لتر ${g.nameAr} في ${ins.name} ${g.price} ${s}${ins.checkedAt ? ` حسب آخر تحقق في ${ins.checkedAt}` : ''}، أي ${r2(g.price * 60)} ${s} لتعبئة خزان 60 لتراً و${r2(g.price * SEDAN_L100)} ${s} لكل 100 كم بسيارة تستهلك ${SEDAN_L100} لترات${
+        g.lastChange ? `، وقد ${g.lastChange.to > g.lastChange.from ? 'ارتفع' : 'انخفض'} من ${g.lastChange.from} إلى ${g.lastChange.to} ${s} في ${g.lastChange.date}` : ''
+      }.`,
+    });
+  }
   if (ins.rank && ins.peers) {
     const sa = ins.peers.find((x) => x.code === 'sa');
     faqs.push({

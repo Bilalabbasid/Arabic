@@ -7,6 +7,7 @@ import { COUNTRIES } from '@/data/countries';
 import CountryFlag from '@/components/common/CountryFlag';
 import AdSlot from '@/components/layout/AdSlot';
 import PopularRoutes from '@/components/common/PopularRoutes';
+import FuelPriceLinks from '@/components/common/FuelPriceLinks';
 import {
   SITE_NAME,
   SITE_URL,
@@ -50,6 +51,9 @@ export const metadata: Metadata = {
     type: 'website',
   },
 };
+
+// Regenerate daily so the fuel price links follow the freshness guard without a deploy.
+export const revalidate = 86400;
 
 export default function HomePage() {
   const popularCalculators = ALL_CALCULATORS.slice(0, 6);
@@ -190,6 +194,11 @@ export default function HomePage() {
       {/* 3b. Most searched intercity routes */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <PopularRoutes />
+      </div>
+
+      {/* 3c. Today's fuel prices per country */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <FuelPriceLinks />
       </div>
 
       {/* 4. Categories Section */}

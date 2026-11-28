@@ -35,6 +35,15 @@ describe('country fuel insights', () => {
     const ins = getCountryFuelInsights('kw')!;
     const faqs = countryFuelFaqs(ins);
     expect(faqs[0].answer).toContain(String(Math.round(60 * ins.regular.price * 100) / 100));
-    expect(faqs.length).toBe(3);
+    // tank + per-100 km + rank, plus one question per other fuel type
+    expect(faqs.length).toBe(3 + ins.grades.length - 1);
+  });
+
+  it('Saudi Arabia: 98 at the Aramco price and the January 2026 diesel rise', () => {
+    const faqs = countryFuelFaqs(getCountryFuelInsights('sa')!);
+    const q98 = faqs.find((f) => f.question.includes('بنزين 98'))!;
+    expect(q98.answer).toContain('5.09');
+    const diesel = faqs.find((f) => f.question.includes('ديزل'))!;
+    expect(diesel.answer).toContain('من 1.66 إلى 1.79');
   });
 });

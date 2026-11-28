@@ -11,6 +11,7 @@ import { Navigation, Fuel, ArrowRightLeft, ShieldCheck, MapPin, Calculator, Cale
 import FaqAccordion from '@/components/calculator/FaqAccordion';
 import { formatDateAr } from '@/lib/formatters';
 import { getRelatedRoutes } from '@/lib/routes';
+import { isIndexable } from '@/lib/seo/gating';
 import { computeRouteInsights, BREAK_LENGTH_MIN, EV_KWH_PER_100, TANK_LITERS } from '@/lib/route-insights';
 import { COST_FIRST_TITLE_ROUTES, costFirstRouteTitle } from '@/lib/seo/route-title-test';
 
@@ -572,7 +573,11 @@ export default async function TripRoutePage({ params }: PageProps) {
           )}
 
           <Link
-            href="/calculators/fuel-prices"
+            href={
+              isIndexable({ countryCode: country.countryCode.toLowerCase(), calculatorSlug: 'fuel-cost' })
+                ? `/${country.countryCode.toLowerCase()}/fuel-cost`
+                : '/calculators/fuel-prices'
+            }
             className="flex items-center gap-2 p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-300 text-xs font-bold text-slate-700 hover:text-emerald-700 transition-colors shadow-xs"
           >
             <Fuel className="w-4 h-4 text-emerald-600" />
