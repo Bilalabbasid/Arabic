@@ -5,6 +5,12 @@
   "name": "lsayartk",
   "main": "cloudflare/worker.ts",
   "compatibility_date": "2026-11-01",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
   // Only www.lsayartk.com serves the site; no *.workers.dev copy that could get indexed.
   "workers_dev": false,
   "preview_urls": false,
