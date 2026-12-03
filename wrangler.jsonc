@@ -1,0 +1,20 @@
+// Cloudflare Workers deployment for lsayartk.com (static export + tiny Worker for 410/404).
+// Build: STATIC_EXPORT=1 npx next build && npx tsx scripts/cloudflare-postbuild.ts
+// Deploy: npx wrangler deploy   (or the "Deploy to Cloudflare" GitHub Action)
+{
+  "name": "lsayartk",
+  "main": "cloudflare/worker.ts",
+  "compatibility_date": "2026-11-01",
+  // Only www.lsayartk.com serves the site; no *.workers.dev copy that could get indexed.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "www.lsayartk.com", "custom_domain": true }],
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    // /sa/fuel-cost serves out/sa/fuel-cost.html
+    "html_handling": "auto-trailing-slash",
+    // Unmatched URLs go to the Worker (410 for old shop links, 404 otherwise).
+    "not_found_handling": "none"
+  }
+}

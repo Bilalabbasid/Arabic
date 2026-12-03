@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:cloudflare": "next build && tsx scripts/cloudflare-postbuild.ts",
     "start": "next start",
     "lint": "next lint",
     "test": "vitest run",

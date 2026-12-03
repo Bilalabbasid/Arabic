@@ -1,3 +1,5 @@
+export const dynamic = 'force-static';
+
 import { MetadataRoute } from 'next';
 import { getAllSitemapEntries } from '@/seo/sitemaps';
 

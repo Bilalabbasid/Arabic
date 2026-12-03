@@ -1,0 +1,43 @@
+name: Deploy to Cloudflare
+
+# Builds the site as static files and deploys it to Cloudflare Workers.
+# Runs on every push to main, and once a day so date-based content (fuel price freshness in
+# titles, "updated" dates) is rebuilt without a code change.
+# Turned off until the repo variable DEPLOY_TO_CLOUDFLARE is "true" and the secrets
+# CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID are set (Settings > Secrets and variables > Actions).
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '15 1 * * *' # 01:15 UTC = 04:15 Riyadh
+  workflow_dispatch:
+
+concurrency:
+  group: cloudflare-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: ${{ vars.DEPLOY_TO_CLOUDFLARE == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - run: npm ci
+
+      - name: Build static site
+        run: npm run build:cloudflare
+        env:
+          STATIC_EXPORT: '1'
+
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy

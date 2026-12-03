@@ -1,13 +1,14 @@
 import type { NextConfig } from 'next';
+import { LEGACY_REDIRECTS } from './src/lib/legacy-urls';
 
-const nextConfig: NextConfig = {
-  reactStrictMode: true,
-  poweredByHeader: false,
-  compress: true,
-  trailingSlash: false,
-  images: {
-    formats: ['image/avif', 'image/webp'],
-  },
+/**
+ * STATIC_EXPORT=1 builds plain HTML files into out/ for Cloudflare (see wrangler.jsonc).
+ * Redirects, 410s and headers then come from out/_redirects, out/_headers and the Worker
+ * in cloudflare/worker.ts instead of Next.js. Without it, the build is the usual Vercel one.
+ */
+const STATIC_EXPORT = process.env.STATIC_EXPORT === '1';
+
+const vercelOnly: Pick<NextConfig, 'headers' | 'redirects'> = {
   async headers() {
     return [
       {
@@ -27,45 +28,19 @@ const nextConfig: NextConfig = {
         destination: 'https://www.lsayartk.com/:path*',
         permanent: true,
       },
-      {
-        source: '/pages/contact',
-        destination: '/contact',
-        permanent: true,
-      },
-      {
-        source: '/pages/privacy',
-        destination: '/privacy',
-        permanent: true,
-      },
-      {
-        source: '/pages/terms',
-        destination: '/terms',
-        permanent: true,
-      },
-      {
-        source: '/pages/about',
-        destination: '/about',
-        permanent: true,
-      },
-      {
-        source: '/calculators/car-fuel-cost',
-        destination: '/calculators/fuel-cost',
-        permanent: true,
-      },
-      {
-        source: '/:country/car-fuel-cost',
-        destination: '/:country/fuel-cost',
-        permanent: true,
-      },
-      // Somali routes removed 2026-11-18: no official fuel prices, so the pages could not show
-      // costs and stayed thin. Old links go to the Somalia hub.
-      ...['mogadishu-afgooye', 'mogadishu-merca', 'mogadishu-jowhar', 'hargeisa-berbera', 'mogadishu-baidoa'].map((route) => ({
-        source: `/so/trip-cost/${route}`,
-        destination: '/so',
-        permanent: true,
-      })),
+      ...LEGACY_REDIRECTS.map((r) => ({ ...r, permanent: true })),
     ];
   },
+};
+
+const nextConfig: NextConfig = {
+  reactStrictMode: true,
+  poweredByHeader: false,
+  compress: true,
+  trailingSlash: false,
+  ...(STATIC_EXPORT
+    ? { output: 'export', images: { unoptimized: true } }
+    : { images: { formats: ['image/avif', 'image/webp'] }, ...vercelOnly }),
 };
 
 export default nextConfig;
