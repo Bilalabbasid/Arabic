@@ -86,7 +86,7 @@ export default function AboutPage() {
           </div>
         </div>
         <div className="pt-2">
-          <Link
+          <Link prefetch={false}
             href="/methodology"
             className="text-xs font-bold text-emerald-600 hover:text-emerald-700 inline-flex items-center gap-1.5"
           >
@@ -118,7 +118,7 @@ export default function AboutPage() {
       {/* 6. Contact CTA */}
       <div className="text-center pt-4 space-y-2">
         <p className="text-sm text-slate-600">هل لديك مقترح أو استفسار أو تصحيح لأحد الأرقام؟</p>
-        <Link
+        <Link prefetch={false}
           href="/contact"
           className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition-colors shadow-md shadow-emerald-600/20"
         >

@@ -151,7 +151,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
                 </p>
               </div>
 
-              <Link
+              <Link prefetch={false}
                 href={`/calculators/${relatedCalc.slug}`}
                 className="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors shrink-0 shadow-md shadow-emerald-600/20"
               >

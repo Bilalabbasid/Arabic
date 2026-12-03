@@ -24,7 +24,7 @@ export default function FuelPriceLinks() {
       </h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {items.map(({ cc, seo }) => (
-          <Link
+          <Link prefetch={false}
             key={cc}
             href={`/${cc}/fuel-cost`}
             className="bg-white rounded-xl p-3 border border-slate-200/80 hover:border-emerald-400 hover:shadow-sm transition-all text-sm font-bold text-slate-800"

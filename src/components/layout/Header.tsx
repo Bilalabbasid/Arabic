@@ -25,7 +25,7 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-4">
           {/* Logo & Brand */}
           <div className="flex items-center gap-4 sm:gap-6 shrink-0">
-            <Link href="/" className="flex items-center gap-2 group shrink-0">
+            <Link prefetch={false} href="/" className="flex items-center gap-2 group shrink-0">
               <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center text-white shadow-md shadow-emerald-500/20 group-hover:scale-105 transition-transform shrink-0">
                 <Calculator className="w-5 h-5" />
               </div>
@@ -47,7 +47,7 @@ export default function Header() {
               {navLinks.map((link) => {
                 const isActive = pathname === link.href || (link.href !== '/' && pathname.startsWith(link.href));
                 return (
-                  <Link
+                  <Link prefetch={false}
                     key={link.href}
                     href={link.href}
                     className={`px-3 py-1.5 rounded-lg text-sm font-semibold transition-colors ${
@@ -97,7 +97,7 @@ export default function Header() {
             {navLinks.map((link) => {
               const isActive = pathname === link.href || (link.href !== '/' && pathname.startsWith(link.href));
               return (
-                <Link
+                <Link prefetch={false}
                   key={link.href}
                   href={link.href}
                   onClick={() => setIsMobileMenuOpen(false)}

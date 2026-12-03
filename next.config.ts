@@ -8,8 +8,25 @@ const nextConfig: NextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
   },
+  async headers() {
+    return [
+      {
+        // Keep *.vercel.app preview deployments out of search results.
+        source: '/:path*',
+        has: [{ type: 'host', value: '(?<preview>.*)\\.vercel\\.app' }],
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
+    ];
+  },
   async redirects() {
     return [
+      {
+        // Bare domain to the canonical www host (was done in middleware on every request).
+        source: '/:path*',
+        has: [{ type: 'host', value: 'lsayartk.com' }],
+        destination: 'https://www.lsayartk.com/:path*',
+        permanent: true,
+      },
       {
         source: '/pages/contact',
         destination: '/contact',

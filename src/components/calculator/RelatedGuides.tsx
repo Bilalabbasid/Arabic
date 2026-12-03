@@ -23,7 +23,7 @@ export default function RelatedGuides({
           <BookOpen className="w-5 h-5 text-emerald-600" />
           <h2>{title}</h2>
         </div>
-        <Link
+        <Link prefetch={false}
           href="/guides"
           className="text-xs font-semibold text-emerald-700 hover:text-emerald-800 hover:underline flex items-center gap-1"
         >
@@ -34,7 +34,7 @@ export default function RelatedGuides({
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {guides.map((guide) => (
-          <Link
+          <Link prefetch={false}
             key={guide.slug}
             href={`/guides/${guide.slug}`}
             className="group block p-4 sm:p-5 rounded-2xl bg-slate-50 hover:bg-emerald-50/50 border border-slate-200/70 hover:border-emerald-300 transition-all space-y-2.5"

@@ -46,7 +46,7 @@ export default function ArabFuelPricesTable() {
               <tr key={r.code}>
                 <td className="p-3 font-bold">
                   {r.linkable ? (
-                    <Link href={`/${r.code}/fuel-cost`} className="text-emerald-700 hover:underline">
+                    <Link prefetch={false} href={`/${r.code}/fuel-cost`} className="text-emerald-700 hover:underline">
                       {r.name}
                     </Link>
                   ) : (

@@ -88,7 +88,7 @@ export default function CountryFuelInsights({ ins, countryCode }: { ins: Insight
           <ul className="text-sm text-slate-600 space-y-1.5 list-disc list-inside">
             {ins.routes.map((r) => (
               <li key={r.id}>
-                <Link href={`/${cc}/trip-cost/${r.id}`} className="font-bold text-emerald-700 hover:underline">
+                <Link prefetch={false} href={`/${cc}/trip-cost/${r.id}`} className="font-bold text-emerald-700 hover:underline">
                   {r.label}
                 </Link>
                 {`: ${r.km} كم، نحو ${f2(r.cost)} ${s} بنزين للذهاب بسعر ${ins.regular.nameAr}.`}

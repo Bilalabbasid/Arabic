@@ -35,7 +35,7 @@ export default function CalculatorsIndexPage() {
       {/* Grid of calculators */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {ALL_CALCULATORS.map((calc) => (
-          <Link
+          <Link prefetch={false}
             key={calc.slug}
             href={`/calculators/${calc.slug}`}
             className="group bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all flex flex-col justify-between"

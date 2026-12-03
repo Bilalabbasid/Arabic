@@ -45,7 +45,7 @@ export default function MethodologyPage() {
             تتبع المنصة هيكلية موحدة تفصل بين منطق المعادلات الرياضية (Universal Physics & Math) والمتغيرات التنظيمية المحلية الخاصة بكل دولة. تُعرف جميع النسب والتعرفات القانونية داخل ملفات مركزية في مسار <code>src/data/rules/</code>، وترتبط مباشرة بالموقع الرسمي للجهة الحكومية المختصة وتاريخ المراجعة.
           </p>
           <div className="pt-2">
-            <Link
+            <Link prefetch={false}
               href="/sources"
               className="text-xs font-bold text-emerald-600 hover:text-emerald-700 inline-flex items-center gap-1.5"
             >
@@ -179,7 +179,7 @@ export default function MethodologyPage() {
             إذا لاحظت أي اختلاف بين النتائج والتعرفات المحلية المطبقة في مدينتك، أو صدر قرار حكومي جديد لم يتم تحديثه، يرجى مراسلتنا فوراً عبر البريد الإلكتروني المباشر <a href="mailto:info@lsayartk.com" className="text-emerald-400 font-mono font-bold hover:underline" dir="ltr">info@lsayartk.com</a> أو من خلال صفحة الاتصال، وسيقوم فريق التحرير بمراجعة المصدر وتحديث الحاسبة خلال 24–48 ساعة.
           </p>
           <div className="pt-2">
-            <Link
+            <Link prefetch={false}
               href="/contact"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs transition-colors"
             >

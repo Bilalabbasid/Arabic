@@ -228,7 +228,7 @@ export default async function CountryHubPage({ params }: PageProps) {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {localizedCalculators.map((calc) => (
-              <Link
+              <Link prefetch={false}
                 key={calc.slug}
                 href={`/${country.countryCode.toLowerCase()}/${calc.slug}`}
                 className="group bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all flex flex-col justify-between"
@@ -268,7 +268,7 @@ export default async function CountryHubPage({ params }: PageProps) {
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
               المسافة بين مدن {country.nameAr} بالسيارة وتكلفة السفر
             </h2>
-            <Link
+            <Link prefetch={false}
               href={`/${country.countryCode.toLowerCase()}/fuel-cost`}
               className="text-xs font-bold text-emerald-600 hover:underline"
             >
@@ -278,7 +278,7 @@ export default async function CountryHubPage({ params }: PageProps) {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {countryData.routes.map((route) => (
-              <Link
+              <Link prefetch={false}
                 key={route.id}
                 href={`/${country.countryCode.toLowerCase()}/trip-cost/${route.id}`}
                 className="group bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs hover:border-emerald-400 hover:shadow-md transition-all flex items-center justify-between"
@@ -315,7 +315,7 @@ export default async function CountryHubPage({ params }: PageProps) {
                     {longestRoutes.map((r) => (
                       <tr key={r.id}>
                         <td className="p-2 font-bold">
-                          <Link href={`/${country.countryCode.toLowerCase()}/trip-cost/${r.id}`} className="text-emerald-700 hover:underline">
+                          <Link prefetch={false} href={`/${country.countryCode.toLowerCase()}/trip-cost/${r.id}`} className="text-emerald-700 hover:underline">
                             {r.fromCityAr} – {r.toCityAr}
                           </Link>
                         </td>
@@ -345,14 +345,14 @@ export default async function CountryHubPage({ params }: PageProps) {
           <h2 className="text-lg sm:text-xl font-bold text-slate-800">
             حاسبات عامة تدعم الحساب بالعملة المحلية ({country.currencySymbolAr})
           </h2>
-          <Link href="/calculators" className="text-xs font-bold text-emerald-600 hover:underline">
+          <Link prefetch={false} href="/calculators" className="text-xs font-bold text-emerald-600 hover:underline">
             كل الحاسبات &larr;
           </Link>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {universalCalculators.map((calc) => (
-            <Link
+            <Link prefetch={false}
               key={calc.slug}
               href={`/calculators/${calc.slug}`}
               className="group bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between"

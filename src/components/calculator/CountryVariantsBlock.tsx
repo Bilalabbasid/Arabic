@@ -51,7 +51,7 @@ export default function CountryVariantsBlock({
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2.5">
         {/* On country pages, link back to generic universal version */}
         {currentCountryCode && (
-          <Link
+          <Link prefetch={false}
             href={`/calculators/${normSlug}`}
             className="flex items-center gap-2 p-2.5 rounded-xl bg-white hover:bg-emerald-50 border border-slate-200/80 hover:border-emerald-300 transition-all text-xs font-bold text-slate-700 hover:text-emerald-700 shadow-xs group"
           >
@@ -61,7 +61,7 @@ export default function CountryVariantsBlock({
         )}
 
         {otherCountries.map((c) => (
-          <Link
+          <Link prefetch={false}
             key={c.countryCode}
             href={`/${c.countryCode.toLowerCase()}/${normSlug}`}
             className="flex items-center gap-2.5 p-2.5 rounded-xl bg-white hover:bg-emerald-50 border border-slate-200/80 hover:border-emerald-300 transition-all text-xs font-semibold text-slate-700 hover:text-emerald-700 shadow-xs group"

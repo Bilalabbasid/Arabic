@@ -26,11 +26,14 @@ describe('Phase 9: Technical SEO Verification', () => {
   it('robots.txt points to SITE_URL/sitemap.xml and disallows /api/', () => {
     const rob = robots();
     expect(rob.sitemap).toBe(`${SITE_URL}/sitemap.xml`);
-    expect(rob.rules).toEqual({
-      userAgent: '*',
-      allow: '/',
-      disallow: ['/api/'],
-    });
+    const rules = Array.isArray(rob.rules) ? rob.rules : [rob.rules];
+    expect(rules).toContainEqual({ userAgent: '*', allow: '/', disallow: ['/api/'] });
+    // Search engines are never in the blocked list.
+    const blocked = rules.filter((r) => r.disallow === '/').flatMap((r) => [r.userAgent].flat());
+    for (const bot of ['Googlebot', 'Bingbot', '*', 'OAI-SearchBot', 'Applebot']) {
+      expect(blocked).not.toContain(bot);
+    }
+    expect(blocked).toContain('Bytespider');
   });
 
   it('sitemap contains only valid canonical URLs with real lastmod and no changefreq/priority', () => {

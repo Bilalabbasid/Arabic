@@ -274,7 +274,7 @@ export default async function CountryCalculatorPage({ params }: PageProps) {
               <Fuel className="w-4 h-4 text-emerald-600 shrink-0" />
               <span>هل تبحث عن أسعار الوقود الرسمية المحدثة لهذا الشهر في {country.nameAr}؟</span>
             </div>
-            <Link
+            <Link prefetch={false}
               href="/calculators/fuel-prices"
               className="text-xs font-bold text-emerald-700 hover:text-emerald-800 hover:underline shrink-0"
             >

@@ -71,7 +71,7 @@ export default function CountryHubFacts({ countryCode, countryNameAr }: { countr
                 : `${fuel.pricingModel ? `في ${countryNameAr} ${fuel.pricingModel}.` : ''}`}{' '}
             {`ومن يقود 1,500 كم شهرياً بسيارة تستهلك 8 لترات لكل 100 كم يدفع نحو ${money(fuel.monthly)} ${fuel.symbol} في الشهر بسعر ${fuel.regular.nameAr}.`}{' '}
             {isIndexable({ countryCode: cc, calculatorSlug: 'fuel-cost' }) && (
-              <Link href={`/${cc}/fuel-cost`} className="font-bold text-emerald-700 hover:underline">
+              <Link prefetch={false} href={`/${cc}/fuel-cost`} className="font-bold text-emerald-700 hover:underline">
                 احسب تكلفة مشوارك بهذه الأسعار
               </Link>
             )}
@@ -95,7 +95,7 @@ export default function CountryHubFacts({ countryCode, countryNameAr }: { countr
             </ul>
           )}
           {isIndexable({ countryCode: cc, calculatorSlug: 'vat-calculator' }) && (
-            <Link href={`/${cc}/vat-calculator`} className="inline-block text-sm font-bold text-emerald-700 hover:underline">
+            <Link prefetch={false} href={`/${cc}/vat-calculator`} className="inline-block text-sm font-bold text-emerald-700 hover:underline">
               احسب الضريبة لأي مبلغ ←
             </Link>
           )}

@@ -32,7 +32,7 @@ export default function GuidesIndexPage() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {GUIDES.map((guide) => (
-          <Link
+          <Link prefetch={false}
             key={guide.slug}
             href={`/guides/${guide.slug}`}
             className="group bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all flex flex-col justify-between"

@@ -91,7 +91,7 @@ export function ArabVatRatesTable() {
               <tr key={r.code}>
                 <td className="p-3 font-bold">
                   {isIndexable({ countryCode: r.code.toLowerCase(), calculatorSlug: 'vat-calculator' }) ? (
-                    <Link href={`/${r.code.toLowerCase()}/vat-calculator`} className="text-emerald-700 hover:underline">
+                    <Link prefetch={false} href={`/${r.code.toLowerCase()}/vat-calculator`} className="text-emerald-700 hover:underline">
                       {r.name}
                     </Link>
                   ) : (

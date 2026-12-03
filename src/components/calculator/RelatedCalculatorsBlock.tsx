@@ -30,7 +30,7 @@ export default function RelatedCalculatorsBlock({
           <Sparkles className="w-4 h-4 text-emerald-600" />
           <h3 className="text-base font-bold text-slate-900">حاسبات مرتبطة وموصى بها</h3>
         </div>
-        <Link href="/calculators" className="text-xs font-bold text-emerald-600 hover:underline">
+        <Link prefetch={false} href="/calculators" className="text-xs font-bold text-emerald-600 hover:underline">
           عرض كل الحاسبات &larr;
         </Link>
       </div>
@@ -50,7 +50,7 @@ export default function RelatedCalculatorsBlock({
             : `/calculators/${item.slug}`;
 
           return (
-            <Link
+            <Link prefetch={false}
               key={item.slug}
               href={targetUrl}
               className="group p-4 bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-emerald-300 transition-all flex flex-col justify-between"

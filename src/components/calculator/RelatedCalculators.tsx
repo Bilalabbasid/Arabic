@@ -17,7 +17,7 @@ export default function RelatedCalculators({ calculators, currentCountryCode, cl
     <div className={`space-y-4 ${className}`}>
       <div className="flex items-center justify-between">
         <h3 className="text-base font-bold text-slate-900">حاسبات ذات صلة قد تهمك</h3>
-        <Link href="/calculators" className="text-xs font-bold text-emerald-600 hover:underline">
+        <Link prefetch={false} href="/calculators" className="text-xs font-bold text-emerald-600 hover:underline">
           عرض كل الحاسبات &larr;
         </Link>
       </div>
@@ -29,7 +29,7 @@ export default function RelatedCalculators({ calculators, currentCountryCode, cl
             : `/calculators/${calc.slug}`;
 
           return (
-            <Link
+            <Link prefetch={false}
               key={calc.slug}
               href={href}
               className="group p-5 bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-emerald-300 transition-all flex flex-col justify-between"

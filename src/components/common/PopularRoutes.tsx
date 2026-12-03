@@ -30,7 +30,7 @@ export default function PopularRoutes({ title = 'أكثر المسافات بي�
       </h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
         {items.map(({ country, route }) => (
-          <Link
+          <Link prefetch={false}
             key={`${country}-${route.id}`}
             href={`/${country}/trip-cost/${route.id}`}
             className="bg-white rounded-xl p-3 border border-slate-200/80 hover:border-emerald-400 hover:shadow-sm transition-all"

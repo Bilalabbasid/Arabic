@@ -47,14 +47,14 @@ export default function NotFound() {
 
       {/* Primary Navigation Actions */}
       <div className="flex flex-wrap items-center justify-center gap-4">
-        <Link
+        <Link prefetch={false}
           href="/"
           className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md shadow-emerald-600/20 transition-all hover:scale-[1.02]"
         >
           <Home className="w-4 h-4" />
           <span>العودة للصفحة الرئيسية</span>
         </Link>
-        <Link
+        <Link prefetch={false}
           href="/calculators"
           className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm transition-all hover:scale-[1.02]"
         >
@@ -70,7 +70,7 @@ export default function NotFound() {
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           {topCalculators.map((calc, idx) => (
-            <Link
+            <Link prefetch={false}
               key={idx}
               href={calc.href}
               className="p-3.5 rounded-xl bg-white border border-slate-200/80 hover:border-emerald-300 hover:bg-emerald-50/30 text-xs sm:text-sm font-semibold text-slate-800 flex items-center justify-between group transition-all"

@@ -84,8 +84,26 @@ export function middleware(request: NextRequest) {
   return response;
 }
 
+// Run only on the retired shop paths. Running on every request (including Next.js link prefetches)
+// counted every page view many times against Vercel's Hobby limits and got the deployment paused
+// (Dec 2026). The host redirect and the preview noindex header now live in next.config.ts.
 export const config = {
   matcher: [
-    '/((?!_next/static|_next/image|favicon.ico|icon.svg).*)',
+    '/cart/:path*',
+    '/account/:path*',
+    '/checkouts/:path*',
+    '/policies/:path*',
+    '/products/:path*',
+    '/collections/:path*',
+    '/pages/faq',
+    '/pages/shipping',
+    '/pages/returns',
+    '/pages/warranty',
+    '/pages/track-order',
+    '/pages/data-sharing-opt-out',
+    '/sitemap_products_1.xml',
+    '/sitemap_collections_1.xml',
+    '/sitemap_pages_1.xml',
+    '/sitemap_blogs_1.xml',
   ],
 };

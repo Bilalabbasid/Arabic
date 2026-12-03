@@ -515,7 +515,7 @@ export default async function TripRoutePage({ params }: PageProps) {
             <ul className="text-sm text-slate-600 space-y-1.5 list-disc list-inside">
               {ins.nearby.map((n) => (
                 <li key={n.route.id}>
-                  <Link href={`/${country.countryCode.toLowerCase()}/trip-cost/${n.route.id}`} className="font-bold text-emerald-700 hover:underline">
+                  <Link prefetch={false} href={`/${country.countryCode.toLowerCase()}/trip-cost/${n.route.id}`} className="font-bold text-emerald-700 hover:underline">
                     {n.route.fromCityAr} – {n.route.toCityAr}
                   </Link>
                   {`: ${n.route.distanceKm} كم، ${
@@ -538,7 +538,7 @@ export default async function TripRoutePage({ params }: PageProps) {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
             {relatedRoutes.map((otherRoute) => (
-                <Link
+                <Link prefetch={false}
                   key={otherRoute.id}
                   href={`/${country.countryCode.toLowerCase()}/trip-cost/${otherRoute.id}`}
                   className="p-3 bg-slate-50 hover:bg-emerald-50/60 rounded-xl border border-slate-200 hover:border-emerald-300 text-xs font-bold text-slate-700 hover:text-emerald-800 transition-colors shadow-2xs"
@@ -555,7 +555,7 @@ export default async function TripRoutePage({ params }: PageProps) {
         <h3 className="text-base font-bold text-slate-800">روابط ذات صلة بهذا المسار</h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
           {reverseRoute ? (
-            <Link
+            <Link prefetch={false}
               href={`/${country.countryCode.toLowerCase()}/trip-cost/${reverseRoute.id}`}
               className="flex items-center gap-2 p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-300 text-xs font-bold text-slate-700 hover:text-emerald-700 transition-colors shadow-xs"
             >
@@ -563,7 +563,7 @@ export default async function TripRoutePage({ params }: PageProps) {
               <span>المسار العكسي: {route.toCityAr} إلى {route.fromCityAr}</span>
             </Link>
           ) : (
-            <Link
+            <Link prefetch={false}
               href={`/${country.countryCode.toLowerCase()}/trip-cost`}
               className="flex items-center gap-2 p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-300 text-xs font-bold text-slate-700 hover:text-emerald-700 transition-colors shadow-xs"
             >
@@ -572,7 +572,7 @@ export default async function TripRoutePage({ params }: PageProps) {
             </Link>
           )}
 
-          <Link
+          <Link prefetch={false}
             href={
               isIndexable({ countryCode: country.countryCode.toLowerCase(), calculatorSlug: 'fuel-cost' })
                 ? `/${country.countryCode.toLowerCase()}/fuel-cost`
@@ -584,7 +584,7 @@ export default async function TripRoutePage({ params }: PageProps) {
             <span>أسعار الوقود في {country.nameAr} لمشوار {from} – {to}</span>
           </Link>
 
-          <Link
+          <Link prefetch={false}
             href={`/${country.countryCode.toLowerCase()}/fuel-cost`}
             className="flex items-center gap-2 p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-300 text-xs font-bold text-slate-700 hover:text-emerald-700 transition-colors shadow-xs"
           >

@@ -255,7 +255,7 @@ export default function ChangelogPage() {
                   <span>الحاسبات المتأثرة:</span>
                   <div className="flex flex-wrap gap-1">
                     {entry.impactOnCalculators.map((slug) => (
-                      <Link
+                      <Link prefetch={false}
                         key={slug}
                         href={`/calculators/${slug}`}
                         className="text-emerald-600 dark:text-emerald-400 hover:underline font-mono bg-emerald-50 dark:bg-emerald-950/40 px-1.5 py-0.5 rounded"
@@ -287,7 +287,7 @@ export default function ChangelogPage() {
             <p className="font-semibold">سياسة حداثة وموثوقية البيانات:</p>
             <p className="leading-relaxed">
               إذا لاحظت صدور مرسوم أو قرار وزاري جديد لم يُدرج بعد في جداولنا، يُرجى مراسلتنا عبر صفحة{' '}
-              <Link href="/contact" className="underline font-semibold hover:text-blue-700 dark:hover:text-blue-300">
+              <Link prefetch={false} href="/contact" className="underline font-semibold hover:text-blue-700 dark:hover:text-blue-300">
                 اتصل بنا
               </Link>{' '}
               مع إرفاق رابط المصدر الرسمي في الجريدة الرسمية أو الموقع الحكومي المختص لمراجعته وتحديثه فوراً.

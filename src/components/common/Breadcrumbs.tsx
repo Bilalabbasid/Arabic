@@ -17,7 +17,7 @@ export default function Breadcrumbs({ items, className = '' }: Props) {
     <nav aria-label="فتات الخبز" className={`flex items-center text-xs text-slate-500 overflow-x-auto py-2 ${className}`}>
       <ol className="flex items-center gap-1.5 whitespace-nowrap">
         <li>
-          <Link href="/" className="flex items-center gap-1 hover:text-emerald-600 transition-colors">
+          <Link prefetch={false} href="/" className="flex items-center gap-1 hover:text-emerald-600 transition-colors">
             <Home className="w-3.5 h-3.5" />
             <span>الرئيسية</span>
           </Link>
@@ -33,7 +33,7 @@ export default function Breadcrumbs({ items, className = '' }: Props) {
                   {item.label}
                 </span>
               ) : (
-                <Link href={item.href} className="hover:text-emerald-600 transition-colors">
+                <Link prefetch={false} href={item.href} className="hover:text-emerald-600 transition-colors">
                   {item.label}
                 </Link>
               )}

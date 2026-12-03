@@ -17,7 +17,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
           {/* Brand Info */}
           <div className="lg:col-span-2 space-y-4">
-            <Link href="/" className="flex items-center gap-2.5">
+            <Link prefetch={false} href="/" className="flex items-center gap-2.5">
               <div className="w-9 h-9 rounded-xl bg-emerald-500 flex items-center justify-center text-white font-bold">
                 <Calculator className="w-5 h-5" />
               </div>
@@ -40,13 +40,13 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-slate-400">
               {indexableCategories.map((cat) => (
                 <li key={cat.slug}>
-                  <Link href={`/categories/${cat.slug}`} className="hover:text-emerald-400 transition-colors">
+                  <Link prefetch={false} href={`/categories/${cat.slug}`} className="hover:text-emerald-400 transition-colors">
                     {cat.nameAr}
                   </Link>
                 </li>
               ))}
               <li>
-                <Link href="/categories" className="text-emerald-400 font-medium hover:underline">
+                <Link prefetch={false} href="/categories" className="text-emerald-400 font-medium hover:underline">
                   أقسام الحاسبات ({indexableCategories.length}) &larr;
                 </Link>
               </li>
@@ -59,7 +59,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-slate-400">
               {indexableCountries.map((c) => (
                 <li key={c.countryCode}>
-                  <Link href={`/${c.countryCode.toLowerCase()}`} className="hover:text-emerald-400 transition-colors flex items-center gap-2">
+                  <Link prefetch={false} href={`/${c.countryCode.toLowerCase()}`} className="hover:text-emerald-400 transition-colors flex items-center gap-2">
                     <CountryFlag
                       countryCode={c.countryCode}
                       nameAr={c.nameAr}
@@ -78,37 +78,37 @@ export default function Footer() {
             <h4 className="text-sm font-bold text-white uppercase tracking-wider">عن المنصة والشفافية</h4>
             <ul className="space-y-2 text-sm text-slate-400">
               <li>
-                <Link href="/about" className="hover:text-emerald-400 transition-colors">
+                <Link prefetch={false} href="/about" className="hover:text-emerald-400 transition-colors">
                   من نحن ورؤيتنا
                 </Link>
               </li>
               <li>
-                <Link href="/methodology" className="hover:text-emerald-400 transition-colors">
+                <Link prefetch={false} href="/methodology" className="hover:text-emerald-400 transition-colors">
                   منهجية الحساب والمعايير
                 </Link>
               </li>
               <li>
-                <Link href="/sources" className="hover:text-emerald-400 transition-colors">
+                <Link prefetch={false} href="/sources" className="hover:text-emerald-400 transition-colors">
                   المصادر الرسمية والجهات
                 </Link>
               </li>
               <li>
-                <Link href="/changelog" className="hover:text-emerald-400 transition-colors">
+                <Link prefetch={false} href="/changelog" className="hover:text-emerald-400 transition-colors">
                   سجل التحديثات التشريعية
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-emerald-400 transition-colors">
+                <Link prefetch={false} href="/contact" className="hover:text-emerald-400 transition-colors">
                   اتصل بنا والمقترحات
                 </Link>
               </li>
               <li>
-                <Link href="/privacy" className="hover:text-emerald-400 transition-colors">
+                <Link prefetch={false} href="/privacy" className="hover:text-emerald-400 transition-colors">
                   سياسة الخصوصية
                 </Link>
               </li>
               <li>
-                <Link href="/terms" className="hover:text-emerald-400 transition-colors">
+                <Link prefetch={false} href="/terms" className="hover:text-emerald-400 transition-colors">
                   شروط الاستخدام وإخلاء المسؤولية
                 </Link>
               </li>

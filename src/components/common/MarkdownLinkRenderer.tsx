@@ -7,7 +7,7 @@ interface MarkdownLinkRendererProps {
 }
 
 /**
- * Parses inline markdown links [Label](url) and renders them as Next.js <Link> components.
+ * Parses inline markdown links [Label](url) and renders them as Next.js <Link prefetch={false}> components.
  */
 export default function MarkdownLinkRenderer({
   text,
@@ -46,7 +46,7 @@ export default function MarkdownLinkRenderer({
       );
     } else {
       parts.push(
-        <Link
+        <Link prefetch={false}
           key={match.index}
           href={url}
           className="text-emerald-700 hover:text-emerald-800 font-semibold underline underline-offset-2 transition-colors"

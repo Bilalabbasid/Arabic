@@ -117,7 +117,7 @@ export default function SearchModal({ isOpen, onClose }: Props) {
             </div>
           ) : (
             results.map((calc) => (
-              <Link
+              <Link prefetch={false}
                 key={calc.slug}
                 href={`/calculators/${calc.slug}`}
                 onClick={onClose}

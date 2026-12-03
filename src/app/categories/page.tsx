@@ -36,7 +36,7 @@ export default function CategoriesIndexPage() {
         {indexableCategories.map((cat) => {
           const calcs = getCalculatorsByCategory(cat.id);
           return (
-            <Link
+            <Link prefetch={false}
               key={cat.slug}
               href={`/categories/${cat.slug}`}
               className="group bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all flex flex-col justify-between"

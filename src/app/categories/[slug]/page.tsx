@@ -155,7 +155,7 @@ export default async function CategoryDetailPage({ params }: PageProps) {
         {calculators.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {calculators.map((calc) => (
-              <Link
+              <Link prefetch={false}
                 key={calc.slug}
                 href={`/calculators/${calc.slug}`}
                 className="group bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all flex flex-col justify-between"
@@ -192,7 +192,7 @@ export default async function CategoryDetailPage({ params }: PageProps) {
             <p className="text-sm text-slate-500 max-w-md mx-auto">
               لم يتم تفعيل حاسبات مخصصة لهذا التصنيف بعد. يمكنك استعراض كافة حاسباتنا المتاحة حالياً من الدليل العام.
             </p>
-            <Link
+            <Link prefetch={false}
               href="/calculators"
               className="inline-flex items-center gap-2 text-xs font-bold text-emerald-600 hover:text-emerald-700 mt-2"
             >
@@ -211,14 +211,14 @@ export default async function CategoryDetailPage({ params }: PageProps) {
               <BookOpen className="w-5 h-5 text-emerald-600" />
               <span>أدلة وإرشادات تخصصية مرتبطة بهذا القسم</span>
             </h2>
-            <Link href="/guides" className="text-xs font-bold text-emerald-600 hover:underline">
+            <Link prefetch={false} href="/guides" className="text-xs font-bold text-emerald-600 hover:underline">
               عرض جميع الأدلة &larr;
             </Link>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {relatedGuides.map((guide) => (
-              <Link
+              <Link prefetch={false}
                 key={guide.slug}
                 href={`/guides/${guide.slug}`}
                 className="group bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-emerald-300 transition-all flex flex-col justify-between"

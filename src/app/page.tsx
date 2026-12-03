@@ -82,7 +82,7 @@ export default function HomePage() {
           {/* Quick Category Chips */}
           <div className="pt-4 flex flex-wrap items-center justify-center gap-2 max-w-3xl mx-auto">
             {popularCalculators.map((c) => (
-              <Link
+              <Link prefetch={false}
                 key={c.slug}
                 href={`/calculators/${c.slug}`}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-emerald-500/20 text-slate-200 hover:text-white border border-white/10 text-xs font-medium transition-all"
@@ -108,7 +108,7 @@ export default function HomePage() {
                 بوابات مخصصة للدول المدعومة بأنظمة عمل وضرائب وتعرفة كهرباء موثقة.
               </p>
             </div>
-            <Link
+            <Link prefetch={false}
               href="/calculators"
               className="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition-colors shrink-0 shadow-md shadow-emerald-600/20"
             >
@@ -118,7 +118,7 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6">
             {indexableCountries.map((c) => (
-              <Link
+              <Link prefetch={false}
                 key={c.countryCode}
                 href={`/${c.countryCode.toLowerCase()}`}
                 className="flex items-center gap-3 p-4 rounded-2xl border border-slate-100 hover:border-emerald-300 hover:bg-emerald-50/50 transition-all text-sm font-semibold text-slate-700 group shadow-xs"
@@ -151,7 +151,7 @@ export default function HomePage() {
               حاسبات يومية يحتاجها كل مواطن ومقيم
             </h2>
           </div>
-          <Link href="/calculators" className="text-sm font-bold text-emerald-600 hover:underline hidden sm:inline-flex items-center gap-1">
+          <Link prefetch={false} href="/calculators" className="text-sm font-bold text-emerald-600 hover:underline hidden sm:inline-flex items-center gap-1">
             <span>عرض الكل</span>
             <ArrowLeft className="w-4 h-4" />
           </Link>
@@ -159,7 +159,7 @@ export default function HomePage() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {popularCalculators.map((calc) => (
-            <Link
+            <Link prefetch={false}
               key={calc.slug}
               href={`/calculators/${calc.slug}`}
               className="group bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all flex flex-col justify-between"
@@ -215,7 +215,7 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
             {featuredCategories.map((cat) => (
-              <Link
+              <Link prefetch={false}
                 key={cat.slug}
                 href={`/categories/${cat.slug}`}
                 className="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-emerald-400 transition-all group"
@@ -235,7 +235,7 @@ export default function HomePage() {
           </div>
 
           <div className="text-center pt-4">
-            <Link
+            <Link prefetch={false}
               href="/categories"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm transition-colors"
             >
