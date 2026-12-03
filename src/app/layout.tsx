@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Cairo } from 'next/font/google';
+import Script from 'next/script';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import {
@@ -18,6 +19,10 @@ const cairo = Cairo({
   variable: '--font-arabic',
   display: 'swap',
 });
+
+/** Google Tag Manager container (GA4 is configured inside it). Not loaded on Vercel preview builds. */
+const GTM_ID = 'GTM-MWQN396T';
+const LOAD_GTM = process.env.NODE_ENV === 'production' && process.env.VERCEL_ENV !== 'preview';
 
 export const viewport: Viewport = {
   themeColor: '#059669',
@@ -100,6 +105,21 @@ export default function RootLayout({
         />
       </head>
       <body className="flex flex-col min-h-screen antialiased bg-slate-50 text-slate-900 overflow-x-clip">
+        {LOAD_GTM && (
+          <>
+            <Script id="gtm" strategy="afterInteractive">
+              {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}
+            </Script>
+            <noscript>
+              <iframe
+                src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+                height="0"
+                width="0"
+                style={{ display: 'none', visibility: 'hidden' }}
+              />
+            </noscript>
+          </>
+        )}
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
