@@ -135,21 +135,37 @@ export const COUNTRY_DATA_MR: CountryData = {
       "grades": {
         "gasoil": {
           "nameAr": "مازوت (Gasoil / ديزل)",
-          "pricePerLiter": 49.96,
+          "pricePerLiter": 62.13,
           "unitAr": "أ.م/لتر"
         },
         "essence": {
           "nameAr": "بنزين (Essence)",
-          "pricePerLiter": 56.64,
+          "pricePerLiter": 65.02,
           "unitAr": "أ.م/لتر"
         }
       },
+      "priceHistory": [
+        {
+          "date": "2026-06-02",
+          "prices": {
+            "gasoil": 62.13,
+            "essence": 65.02
+          }
+        },
+        {
+          "date": "2026-05-01",
+          "prices": {
+            "gasoil": 59.17,
+            "essence": 61.92
+          }
+        }
+      ],
       "updateCadenceDays": 30
     },
     "law": "التعريفة الرسمية الصادرة بمقررات وزارة البترول والمعادن والطاقة",
     "authority": "وزارة البترول والمعادن والطاقة / اللجنة الوطنية للمحروقات",
-    "sourceUrl": "http://www.petrole.gov.mr",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://saharamedias.net/264872/",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

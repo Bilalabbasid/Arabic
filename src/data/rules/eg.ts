@@ -68,6 +68,6 @@ export const EG_RULES: CountryLegalRules = {
     sourceUrl: 'https://www.petroleum.gov.eg',
     validFrom: '2024-10-18',
     verified: true,
-    checkedAt: '2026-10-01',
+    checkedAt: '2026-12-04',
   },
 };

@@ -92,15 +92,15 @@ describe('Phase 16: Multi-Country Regression & Isolation Suite (SA, AE, EG, KW, 
       expect(res.primary.value).toBeCloseTo(8.5, 3);
     });
 
-    it('applies Qatar official gasoline 91 pricing (1.90 QAR)', () => {
+    it('applies Qatar official gasoline 91 pricing (2.05 QAR)', () => {
       const res = calculateCarFuelCost({
         distanceKm: 200,
         fuelConsumption: 10, // 20 liters
         country: 'QA',
         fuelType: 'octane91',
       });
-      // 20 L * 1.90 = 38 QAR
-      expect(res.primary.value).toBeCloseTo(38, 2);
+      // 20 L * 2.05 = 41 QAR (December 2026)
+      expect(res.primary.value).toBeCloseTo(41, 2);
     });
 
     it('enables custom price entry for countries without official fixed price feeds (e.g. Jordan, Morocco)', () => {

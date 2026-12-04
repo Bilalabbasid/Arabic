@@ -122,32 +122,52 @@ export const COUNTRY_DATA_BH: CountryData = {
       "grades": {
         "jayyid91": {
           "nameAr": "بنزين جيد 91",
-          "pricePerLiter": 0.235,
+          "pricePerLiter": 0.218,
           "unitAr": "د.ب/لتر"
         },
         "mumtaz95": {
           "nameAr": "بنزين ممتاز 95",
-          "pricePerLiter": 0.277,
+          "pricePerLiter": 0.238,
           "unitAr": "د.ب/لتر"
         },
         "super98": {
           "nameAr": "بنزين سوبر 98",
-          "pricePerLiter": 0.41,
+          "pricePerLiter": 0.378,
           "unitAr": "د.ب/لتر"
         },
         "diesel": {
           "nameAr": "ديزل",
-          "pricePerLiter": 0.26,
+          "pricePerLiter": 0.245,
           "unitAr": "د.ب/لتر"
         }
       },
+      "priceHistory": [
+        {
+          "date": "2026-12-02",
+          "prices": {
+            "jayyid91": 0.218,
+            "mumtaz95": 0.238,
+            "super98": 0.378,
+            "diesel": 0.245
+          }
+        },
+        {
+          "date": "2026-11-02",
+          "prices": {
+            "jayyid91": 0.235,
+            "mumtaz95": 0.277,
+            "super98": 0.41,
+            "diesel": 0.26
+          }
+        }
+      ],
       "updateCadenceDays": 30
     },
     "law": "قرارات لجنة تسعير ومراقبة الوقود الشهرية (منذ 30 ديسمبر 2025)",
     "authority": "لجنة تسعير ومراقبة الوقود / بابكو إنرجيز",
-    "sourceUrl": "https://www.alayam.com/online/Economy/1150433/News.html",
-    "validFrom": "2026-11-02",
-    "checkedAt": "2026-11-05",
+    "sourceUrl": "https://edgeconsultancykw.com/bahrains-december-fuel-prices-run-up-to-14-1-percent-cheaper-mumtaz/",
+    "validFrom": "2026-12-02",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

@@ -118,27 +118,28 @@ export const COUNTRY_DATA_YE: CountryData = {
     }
   },
   "fuel": {
-    "status": "verified",
+    "status": "no_official_source",
+    "note": "لا توجد في اليمن تسعيرة وقود موحدة: تختلف الأسعار بين مناطق الحكومة في عدن ومناطق صنعاء، وتتغير مع سعر الصرف وشحنات الاستيراد. الأسعار المدرجة استرشادية من نشرة أسعار عدن في 1 ديسمبر 2026، بينما بلغ البنزين المستورد في صنعاء نحو 570 ريالاً للتر في اليوم نفسه.",
     "value": {
-      "pricingModel": "monthly_adjusted",
+      "pricingModel": "liberalised",
       "grades": {
         "petrol": {
-          "nameAr": "بنزين (محطات شركة النفط)",
-          "pricePerLiter": 1250,
+          "nameAr": "بنزين محلي (عدن)",
+          "pricePerLiter": 1550,
           "unitAr": "ر.ي/لتر"
         },
         "diesel": {
-          "nameAr": "ديزل",
-          "pricePerLiter": 1200,
+          "nameAr": "ديزل مستورد (عدن)",
+          "pricePerLiter": 1930,
           "unitAr": "ر.ي/لتر"
         }
       },
       "updateCadenceDays": 30
     },
-    "law": "التعرفة الرسمية الصادرة عن شركة النفط اليمنية (تختلف بحسب المحافظة وسعر الصرف)",
+    "law": "تسعيرة شركة النفط اليمنية وأسعار السوق، وتختلف بحسب المحافظة وسعر الصرف",
     "authority": "شركة النفط اليمنية (YPC)",
-    "sourceUrl": "http://www.ypcye.com",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://sah24.co/show772617479.html",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

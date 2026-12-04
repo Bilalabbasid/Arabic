@@ -130,12 +130,12 @@ export const COUNTRY_DATA_IQ: CountryData = {
         },
         "super95": {
           "nameAr": "بنزين محسن (عالي الأوكتان)",
-          "pricePerLiter": 650,
+          "pricePerLiter": 850,
           "unitAr": "د.ع/لتر"
         },
         "premium": {
           "nameAr": "بنزين سوبر مستورد 95",
-          "pricePerLiter": 1000,
+          "pricePerLiter": 1250,
           "unitAr": "د.ع/لتر"
         },
         "gasoil": {

@@ -130,28 +130,39 @@ export const COUNTRY_DATA_SY: CountryData = {
     "value": {
       "pricingModel": "subsidised_cap",
       "grades": {
-        "subsidised90": {
-          "nameAr": "بنزين أوكتان 90 مدعوم (بطاقة ذكية)",
-          "pricePerLiter": 9500,
-          "unitAr": "ل.س/لتر"
+        "octane90": {
+          "nameAr": "بنزين أوكتان 90",
+          "pricePerLiter": 185,
+          "unitAr": "ل.س جديدة/لتر"
         },
-        "free95": {
-          "nameAr": "بنزين أوكتان 95 حر",
-          "pricePerLiter": 14290,
-          "unitAr": "ل.س/لتر"
+        "octane95": {
+          "nameAr": "بنزين أوكتان 95",
+          "pricePerLiter": 195,
+          "unitAr": "ل.س جديدة/لتر"
         },
         "mazout": {
-          "nameAr": "مازوت تدفئة ونقل مدعوم",
-          "pricePerLiter": 2000,
-          "unitAr": "ل.س/لتر"
+          "nameAr": "مازوت (ديزل) للنقل",
+          "pricePerLiter": 150,
+          "unitAr": "ل.س جديدة/لتر"
         }
       },
+      "priceHistory": [
+        {
+          "date": "2026-11-15",
+          "prices": {
+            "octane90": 185,
+            "octane95": 195,
+            "mazout": 150
+          }
+        }
+      ],
       "updateCadenceDays": 30
     },
-    "law": "قرارات وزارة التجارة الداخلية وحماية المستهلك بتعديل أسعار المشتقات النفطية",
-    "authority": "وزارة التجارة الداخلية وحماية المستهلك / شركة سادكوب",
-    "sourceUrl": "http://www.mitcp.gov.sy",
-    "checkedAt": "2026-11-01",
+    "law": "نشرة اللجنة الدائمة لتسعير المشتقات النفطية (الأسعار بالليرة السورية الجديدة بعد حذف صفرين من العملة في 1 يناير 2026)",
+    "authority": "اللجنة الدائمة لتسعير المشتقات النفطية / وزارة الطاقة السورية",
+    "sourceUrl": "https://www.rudawarabia.net/arabic/categories/syria/1369255",
+    "validFrom": "2026-11-15",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

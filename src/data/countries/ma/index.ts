@@ -146,19 +146,19 @@ export const COUNTRY_DATA_MA: CountryData = {
     "status": "no_official_source",
     "note": "أسعار الوقود في المغرب محررة بالكامل منذ أواخر عام 2015؛ وتحددها شركات التوزيع ومحطات الوقود الخاصة (أفريقيا، شل، طوطال، وينكسو) بحرية وفق أسعار النفط العالمية وتكاليف النقل.",
     "authority": "وزارة الانتقال الطاقي والتنمية المستدامة / مجلس المنافسة",
-    "sourceUrl": "https://www.mted.gov.ma",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://fr.le360.ma/economie/carburants-voici-les-prix-affiches-dans-le-centre-de-casablanca-apres-la-baisse-du-1er-decembre_5KDLQXOAIBGI5LFJC4QTNW55UE/",
+    "checkedAt": "2026-12-04",
     "value": {
       "pricingModel": "liberalised",
       "grades": {
         "sansPlomb": {
           "nameAr": "بنزين بدون رصاص (Sans Plomb)",
-          "pricePerLiter": 14.5,
+          "pricePerLiter": 14.25,
           "unitAr": "د.م./لتر"
         },
         "gasoil": {
           "nameAr": "غازوال (ديزل ممتاز)",
-          "pricePerLiter": 12.8,
+          "pricePerLiter": 15.7,
           "unitAr": "د.م./لتر"
         }
       }

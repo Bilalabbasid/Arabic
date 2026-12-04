@@ -144,26 +144,36 @@ export const COUNTRY_DATA_DZ: CountryData = {
       "grades": {
         "sansPlomb": {
           "nameAr": "بنزين بدون رصاص (Super Sans Plomb)",
-          "pricePerLiter": 45.62,
+          "pricePerLiter": 47,
           "unitAr": "د.ج/لتر"
         },
         "gasoil": {
           "nameAr": "مازوت (Gasoil / ديزل)",
-          "pricePerLiter": 29.01,
+          "pricePerLiter": 31,
           "unitAr": "د.ج/لتر"
         },
         "gpl": {
           "nameAr": "غاز البترول المميع (سيرغاز GPL)",
-          "pricePerLiter": 9,
+          "pricePerLiter": 12,
           "unitAr": "د.ج/لتر"
         }
       },
+      "priceHistory": [
+        {
+          "date": "2026-01-01",
+          "prices": {
+            "sansPlomb": 47,
+            "gasoil": 31,
+            "gpl": 12
+          }
+        }
+      ],
       "updateCadenceDays": 365
     },
     "law": "التسعيرة الرسمية المقننة لمنتجات المحروقات عبر محطات نفطال المعتمدة بقوانين المالية",
     "authority": "سلطة ضبط المحروقات (ARH) / شركة نفطال (Naftal)",
-    "sourceUrl": "https://www.naftal.dz",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://www.tsa-algerie.com/algerie-nouvelle-hausse-des-carburants-voici-les-nouveaux-prix/",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 90
   },
   "electricity": {

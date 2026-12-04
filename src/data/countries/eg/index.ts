@@ -200,9 +200,9 @@ export const COUNTRY_DATA_EG: CountryData = {
     },
     "law": "قرارات لجنة التسعير التلقائي للمنتجات البترولية الصادرة عن مجلس الوزراء",
     "authority": "وزارة البترول والثروة المعدنية",
-    "sourceUrl": "https://gate.ahram.org.eg/News/5565403.aspx",
+    "sourceUrl": "https://www.cairomubasher.com/261394",
     "validFrom": "2026-03-10",
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

@@ -157,8 +157,8 @@ export const COUNTRY_DATA_TN: CountryData = {
     },
     "law": "التعريفة الرسمية الشهرية المقررة من وزارة الصناعة والمناجم والطاقة التونسية",
     "authority": "وزارة الصناعة والمناجم والطاقة / الشركة التونسية لصناعات التكرير (ستير STIR)",
-    "sourceUrl": "http://www.energiemines.gov.tn",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://www.lapresse.tn/2026/11/18/carburants-pas-de-hausse-des-prix-prevue-en-tunisie-en-2027/",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

@@ -145,27 +145,45 @@ export const COUNTRY_DATA_LB: CountryData = {
       "pricingModel": "monthly_adjusted",
       "grades": {
         "octane95": {
-          "nameAr": "بنزين 95 أوكتان (صفيحة 20 لتر)",
-          "pricePerLiter": 75000,
+          "nameAr": "بنزين 95 أوكتان",
+          "pricePerLiter": 106050,
           "unitAr": "ل.ل/لتر"
         },
         "octane98": {
           "nameAr": "بنزين 98 أوكتان",
-          "pricePerLiter": 77000,
+          "pricePerLiter": 106950,
           "unitAr": "ل.ل/لتر"
         },
         "diesel": {
           "nameAr": "مازوت أخضر",
-          "pricePerLiter": 71000,
+          "pricePerLiter": 110900,
           "unitAr": "ل.ل/لتر"
         }
       },
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "prices": {
+            "octane95": 106050,
+            "octane98": 106950,
+            "diesel": 110900
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "prices": {
+            "octane95": 106750,
+            "octane98": 107650,
+            "diesel": 112950
+          }
+        }
+      ],
       "updateCadenceDays": 7
     },
     "law": "جدول تركيب أسعار المحروقات الأسبوعي الصادر عن المديرية العامة للنفط",
     "authority": "وزارة الطاقة والمياه - المديرية العامة للنفط",
-    "sourceUrl": "https://energyandwater.gov.lb",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://www.saidaonline.com/322543",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 14
   },
   "electricity": {

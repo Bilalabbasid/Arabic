@@ -18,7 +18,7 @@ describe('resolveFuelGrade: generic form choice → country grade', () => {
     expect(key('ae', 'octane95')).toBe('special95');
     expect(key('bh', 'octane95')).toBe('mumtaz95');
     expect(key('jo', 'octane91')).toBe('octane90');
-    expect(key('sy', 'octane91')).toBe('subsidised90');
+    expect(key('sy', 'octane91')).toBe('octane90');
   });
 
   it('finds the diesel grade under local names', () => {

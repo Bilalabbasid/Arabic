@@ -144,26 +144,44 @@ export const COUNTRY_DATA_PS: CountryData = {
       "grades": {
         "gasoline95": {
           "nameAr": "بنزين 95 أوكتان",
-          "pricePerLiter": 7.15,
+          "pricePerLiter": 7.53,
           "unitAr": "₪/لتر"
         },
         "gasoline98": {
           "nameAr": "بنزين 98 أوكتان",
-          "pricePerLiter": 8.1,
+          "pricePerLiter": 9.59,
           "unitAr": "₪/لتر"
         },
         "solar": {
           "nameAr": "سولار (ديزل)",
-          "pricePerLiter": 6.3,
+          "pricePerLiter": 8.49,
           "unitAr": "₪/لتر"
         }
       },
+      "priceHistory": [
+        {
+          "date": "2026-12-01",
+          "prices": {
+            "gasoline95": 7.53,
+            "gasoline98": 9.59,
+            "solar": 8.49
+          }
+        },
+        {
+          "date": "2026-11-01",
+          "prices": {
+            "gasoline95": 7.27,
+            "gasoline98": 9.33,
+            "solar": 8.99
+          }
+        }
+      ],
       "updateCadenceDays": 30
     },
     "law": "التسعيرة الشهرية الرسمية الصادرة عن الهيئة العامة للبترول بوزارة المالية",
     "authority": "الهيئة العامة للبترول - وزارة المالية",
-    "sourceUrl": "http://www.pmof.ps",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://attaqa.net/?p=656983",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

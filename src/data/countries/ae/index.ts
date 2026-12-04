@@ -137,26 +137,35 @@ export const COUNTRY_DATA_AE: CountryData = {
       "grades": {
         "super98": {
           "nameAr": "سوبر 98 ممتاز",
-          "pricePerLiter": 4.16,
+          "pricePerLiter": 3.28,
           "unitAr": "د.إ/لتر"
         },
         "special95": {
           "nameAr": "خصوصي 95",
-          "pricePerLiter": 4.04,
+          "pricePerLiter": 3.16,
           "unitAr": "د.إ/لتر"
         },
         "eplus91": {
           "nameAr": "إي بلس 91",
-          "pricePerLiter": 3.97,
+          "pricePerLiter": 3.09,
           "unitAr": "د.إ/لتر"
         },
         "diesel": {
           "nameAr": "ديزل",
-          "pricePerLiter": 4.75,
+          "pricePerLiter": 4.24,
           "unitAr": "د.إ/لتر"
         }
       },
       "priceHistory": [
+        {
+          "date": "2026-12-01",
+          "prices": {
+            "super98": 3.28,
+            "special95": 3.16,
+            "eplus91": 3.09,
+            "diesel": 4.24
+          }
+        },
         {
           "date": "2026-11-01",
           "prices": {
@@ -180,9 +189,9 @@ export const COUNTRY_DATA_AE: CountryData = {
     },
     "law": "قرار تحرير أسعار الوقود الصادر عن مجلس الوزراء بربط الأسعار بالمتوسط العالمي",
     "authority": "لجنة متابعة أسعار الوقود / وزارة الطاقة والبنية التحتية",
-    "sourceUrl": "https://www.wam.ae/en/article/17i2n96-uae-fuel-prices-for-november-2026-announced",
+    "sourceUrl": "https://www.thenationalnews.com/business/energy/2026/11/30/uae-slashes-petrol-prices-by-more-than-20-for-december/",
     "validFrom": "2015-08-01",
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

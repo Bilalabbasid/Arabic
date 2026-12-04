@@ -25,9 +25,9 @@ export const BH_RULES: CountryLegalRules = {
   ],
   fuelPrices: {
     value: {
-      octane91: 0.140,
-      octane95: 0.200,
-      diesel: 0.160,
+      octane91: 0.218,
+      octane95: 0.238,
+      diesel: 0.245,
       pricingModel: 'أسعار مدعومة ومحددة بقرارات حكومية رسمية',
     },
     unit: 'دينار/لتر',
@@ -36,6 +36,6 @@ export const BH_RULES: CountryLegalRules = {
     sourceUrl: 'https://www.bapcoenergies.com',
     validFrom: '2020-01-01',
     verified: true,
-    checkedAt: '2026-10-01',
+    checkedAt: '2026-12-04',
   },
 };

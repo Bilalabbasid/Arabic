@@ -141,7 +141,7 @@ export const COUNTRY_DATA_DJ: CountryData = {
         },
         "gasoil": {
           "nameAr": "مازوت / غازوال (Gasoil)",
-          "pricePerLiter": 275,
+          "pricePerLiter": 285,
           "unitAr": "ف.ج/لتر"
         }
       },

@@ -55,9 +55,9 @@ export const AE_RULES: CountryLegalRules = {
   },
   fuelPrices: {
     value: {
-      octane91: 4.20,
-      octane95: 4.28,
-      diesel: 4.80,
+      octane91: 3.09,
+      octane95: 3.16,
+      diesel: 4.24,
       pricingModel: 'تسعيرة معلنة شهرياً ترتبط بالأسعار العالمية للنفط',
     },
     unit: 'درهم/لتر',
@@ -66,6 +66,6 @@ export const AE_RULES: CountryLegalRules = {
     sourceUrl: 'https://www.moei.gov.ae/ar/services/fuel-prices.aspx',
     validFrom: '2026-10-01',
     verified: true,
-    checkedAt: '2026-10-01',
+    checkedAt: '2026-12-04',
   },
 };

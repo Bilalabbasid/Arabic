@@ -10,7 +10,7 @@ export const QA_RULES: CountryLegalRules = {
   vatStandardRate: undefined,
   fuelPrices: {
     value: {
-      octane91: 1.90,
+      octane91: 2.05,
       octane95: 2.10,
       diesel: 2.05,
       pricingModel: 'تسعيرة وقود معلنة شهرياً من قبل قطر للطاقة',
@@ -21,6 +21,6 @@ export const QA_RULES: CountryLegalRules = {
     sourceUrl: 'https://www.qatarenergy.qa',
     validFrom: '2026-10-01',
     verified: true,
-    checkedAt: '2026-10-01',
+    checkedAt: '2026-12-04',
   },
 };

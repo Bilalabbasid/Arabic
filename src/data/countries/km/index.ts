@@ -135,21 +135,37 @@ export const COUNTRY_DATA_KM: CountryData = {
       "grades": {
         "essence": {
           "nameAr": "بنزين (Essence)",
-          "pricePerLiter": 700,
+          "pricePerLiter": 825,
           "unitAr": "ف.ق/لتر"
         },
         "gasoil": {
           "nameAr": "مازوت / ديزل (Gasoil)",
-          "pricePerLiter": 600,
+          "pricePerLiter": 750,
           "unitAr": "ف.ق/لتر"
         }
       },
+      "priceHistory": [
+        {
+          "date": "2026-11-19",
+          "prices": {
+            "essence": 825,
+            "gasoil": 750
+          }
+        },
+        {
+          "date": "2026-05-16",
+          "prices": {
+            "essence": 750,
+            "gasoil": 650
+          }
+        }
+      ],
       "updateCadenceDays": 30
     },
     "law": "التسعيرة الرسمية الصادرة عن الشركة الوطنية للمحروقات في جزر القمر",
     "authority": "الشركة القمرية للمحروقات (SCH - Société Comorienne des Hydrocarbures)",
-    "sourceUrl": "https://dgid.km",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://www.habarizacomores.com/2026/11/comores-vers-une-hausse-imminente-des.html",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

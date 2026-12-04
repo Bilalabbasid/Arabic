@@ -27,7 +27,7 @@ export const OM_RULES: CountryLegalRules = {
     value: {
       octane91: 0.229,
       octane95: 0.239,
-      diesel: 0.258,
+      diesel: 0.444,
       pricingModel: 'سقف سعري رسمي للبنزين 91 بأمر سامٍ كريم',
     },
     unit: 'ريال/لتر',
@@ -36,6 +36,6 @@ export const OM_RULES: CountryLegalRules = {
     sourceUrl: 'https://www.mem.gov.om',
     validFrom: '2021-11-01',
     verified: true,
-    checkedAt: '2026-10-01',
+    checkedAt: '2026-12-04',
   },
 };

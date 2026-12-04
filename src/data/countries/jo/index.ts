@@ -146,27 +146,45 @@ export const COUNTRY_DATA_JO: CountryData = {
       "grades": {
         "octane90": {
           "nameAr": "بنزين أوكتان 90",
-          "pricePerLiter": 0.915,
+          "pricePerLiter": 1.03,
           "unitAr": "د.أ/لتر"
         },
         "octane95": {
           "nameAr": "بنزين أوكتان 95",
-          "pricePerLiter": 1.155,
+          "pricePerLiter": 1.325,
           "unitAr": "د.أ/لتر"
         },
         "diesel": {
           "nameAr": "ديزل (سولار)",
-          "pricePerLiter": 0.725,
+          "pricePerLiter": 0.9,
           "unitAr": "د.أ/لتر"
         }
       },
+      "priceHistory": [
+        {
+          "date": "2026-12-01",
+          "prices": {
+            "octane90": 1.03,
+            "octane95": 1.325,
+            "diesel": 0.9
+          }
+        },
+        {
+          "date": "2026-11-01",
+          "prices": {
+            "octane90": 1.08,
+            "octane95": 1.375,
+            "diesel": 0.9
+          }
+        }
+      ],
       "updateCadenceDays": 30
     },
     "law": "تسعيرة لجنة تسعير المشتقات النفطية الشهرية بوزارة الطاقة والثروة المعدنية",
     "authority": "وزارة الطاقة والثروة المعدنية (MEMR)",
-    "sourceUrl": "https://www.memr.gov.jo",
-    "validFrom": "2026-11-01",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://edgeconsultancykw.com/uae-jordan-qatar-december-2026-fuel-prices/",
+    "validFrom": "2026-12-01",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

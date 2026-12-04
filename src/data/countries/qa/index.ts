@@ -112,7 +112,7 @@ export const COUNTRY_DATA_QA: CountryData = {
         },
         "premium91": {
           "nameAr": "بنزين ممتاز 91",
-          "pricePerLiter": 1.95,
+          "pricePerLiter": 2.05,
           "unitAr": "ر.ق/لتر"
         },
         "diesel": {
@@ -122,6 +122,14 @@ export const COUNTRY_DATA_QA: CountryData = {
         }
       },
       "priceHistory": [
+        {
+          "date": "2026-12-01",
+          "prices": {
+            "super95": 2.1,
+            "premium91": 2.05,
+            "diesel": 2.05
+          }
+        },
         {
           "date": "2026-11-01",
           "prices": {
@@ -143,9 +151,9 @@ export const COUNTRY_DATA_QA: CountryData = {
     },
     "law": "التسعيرة الشهرية الرسمية المعلنة من قطر للطاقة",
     "authority": "قطر للطاقة (QatarEnergy)",
-    "sourceUrl": "https://www.qatarenergy.qa",
-    "validFrom": "2026-11-01",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://qna.org.qa/en/News-Area/News/2026-11/30/qatarenergy-sets-fuel-prices-for-december-2026",
+    "validFrom": "2026-12-01",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

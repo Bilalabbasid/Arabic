@@ -130,7 +130,7 @@ export const COUNTRY_DATA_LY: CountryData = {
     "law": "التسعيرة الرسمية المدعومة المعتمدة بقرارات مجلس الوزراء وشركة البريقة لتسويق النفط",
     "authority": "شركة البريقة لتسويق النفط / المؤسسة الوطنية للنفط (NOC)",
     "sourceUrl": "https://brega.ly",
-    "checkedAt": "2026-11-01",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 180
   },
   "electricity": {

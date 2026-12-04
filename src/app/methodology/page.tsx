@@ -141,6 +141,12 @@ export default function MethodologyPage() {
               </thead>
               <tbody className="divide-y divide-slate-100 text-slate-600">
                 <tr>
+                  <td className="p-3 font-mono text-slate-900 whitespace-nowrap">2026-12-04</td>
+                  <td className="p-3 font-semibold text-slate-800">تكلفة وقود السيارة</td>
+                  <td className="p-3">مراجعة أسعار الوقود في 22 دولة عربية لشهر ديسمبر 2026: تحديث الإمارات وقطر والبحرين والأردن وفلسطين ولبنان وسوريا (بالليرة الجديدة) والعراق والجزائر والمغرب وموريتانيا وجزر القمر، وإضافة سعر الديزل في عُمان دون بطاقة الدعم الوطنية، واعتبار أسعار اليمن والسودان استرشادية لتعددها بحسب المنطقة.</td>
+                  <td className="p-3">لجان تسعير الوقود ووكالات الأنباء الرسمية</td>
+                </tr>
+                <tr>
                   <td className="p-3 font-mono text-slate-900 whitespace-nowrap">2026-11-02</td>
                   <td className="p-3 font-semibold text-slate-800">ضريبة القيمة المضافة</td>
                   <td className="p-3">تحديث صفحات الكويت وقطر لتوضيح عدم فرض ضريبة القيمة المضافة حالياً وتوفير حاسبة استرشادية حرة.</td>

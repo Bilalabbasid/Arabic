@@ -133,18 +133,48 @@ export const COUNTRY_DATA_OM: CountryData = {
           "unitAr": "ر.ع/لتر"
         },
         "diesel": {
-          "nameAr": "ديزل",
+          "nameAr": "ديزل (السعر دون بطاقة الدعم الوطني)",
+          "pricePerLiter": 0.444,
+          "unitAr": "ر.ع/لتر"
+        },
+        "m98": {
+          "nameAr": "بنزين سوبر 98 (ألتيماكس)",
+          "pricePerLiter": 0.399,
+          "unitAr": "ر.ع/لتر"
+        },
+        "dieselCard": {
+          "nameAr": "ديزل ببطاقة دعم الديزل الوطنية (للمركبات العمانية المؤهلة)",
           "pricePerLiter": 0.258,
           "unitAr": "ر.ع/لتر"
         }
       },
+      "priceHistory": [
+        {
+          "date": "2026-12-01",
+          "prices": {
+            "m91": 0.229,
+            "m95": 0.239,
+            "diesel": 0.444,
+            "m98": 0.399,
+            "dieselCard": 0.258
+          }
+        },
+        {
+          "date": "2026-11-01",
+          "prices": {
+            "m91": 0.229,
+            "m95": 0.239,
+            "diesel": 0.258
+          }
+        }
+      ],
       "updateCadenceDays": 30
     },
     "law": "التوجيهات السامية بتثبيت سقف أسعار وقود المركبات وفق أسعار أكتوبر 2021 دعماً للمواطنين",
     "authority": "وزارة الطاقة والمعادن / شركة النفط العمانية للتسويق",
-    "sourceUrl": "https://www.mem.gov.om",
+    "sourceUrl": "https://www.omanobserver.om/article/1200470/business/markets/diesel-to-cost-444-baisas-without-national-subsidy-card",
     "validFrom": "2021-11-01",
-    "checkedAt": "2026-11-01",
+    "checkedAt": "2026-12-04",
     "staleAfterDays": 35
   },
   "electricity": {

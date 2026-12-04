@@ -127,28 +127,24 @@ export const COUNTRY_DATA_SD: CountryData = {
     "staleAfterDays": 365
   },
   "fuel": {
-    "status": "verified",
+    "status": "no_official_source",
+    "note": "لا توجد في السودان تسعيرة وقود وطنية موحدة منذ الحرب: تحدد كل ولاية أسعارها وفق كلفة الشحنات المستوردة، وتتغير كل أسبوعين تقريباً. السعر المدرج استرشادي لولاية الخرطوم مطلع ديسمبر 2026 (13,900 جنيه للتر، أي 62,550 جنيهاً للجالون)، وبلغ في ولاية النيل الأبيض 16,809 جنيهات وفي الجزيرة 16,430 جنيهاً للتر.",
     "value": {
-      "pricingModel": "monthly_adjusted",
+      "pricingModel": "liberalised",
       "grades": {
         "gasoline": {
-          "nameAr": "بنزين (حر)",
-          "pricePerLiter": 1550,
-          "unitAr": "ج.س/لتر"
-        },
-        "diesel": {
-          "nameAr": "جازولين (ديزل)",
-          "pricePerLiter": 1450,
+          "nameAr": "بنزين (الخرطوم)",
+          "pricePerLiter": 13900,
           "unitAr": "ج.س/لتر"
         }
       },
-      "updateCadenceDays": 30
+      "updateCadenceDays": 14
     },
-    "law": "الأسعار الرسمية المعتمدة الصادرة عن وزارة الطاقة والنفط السودانية",
-    "authority": "وزارة الطاقة والنفط السودانية / المؤسسة السودانية للنفط",
-    "sourceUrl": "http://www.mop.gov.sd",
-    "checkedAt": "2026-11-01",
-    "staleAfterDays": 35
+    "law": "قرارات حكومات الولايات بتسعير الوقود المستورد",
+    "authority": "وزارة الطاقة والنفط السودانية / حكومات الولايات",
+    "sourceUrl": "https://www.dabangasudan.org/ar/all-news/article/زيادة-جديدة-في-سعر-البنزين-بنسبة-تتجاو",
+    "checkedAt": "2026-12-04",
+    "staleAfterDays": 14
   },
   "electricity": {
     "status": "verified",
