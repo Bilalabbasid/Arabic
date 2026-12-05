@@ -37,6 +37,30 @@ export function isGonePath(pathname: string): boolean {
   return GONE_PREFIX_PATHS.some((prefix) => pathname.startsWith(prefix));
 }
 
+/**
+ * Calculators that are the same everywhere (countryMode UNIVERSAL) live only at /calculators/{slug}.
+ * An older layout had /{country}/{slug} copies that Google still crawls (e.g. /bh/length-converter);
+ * those get a 301 to the single page. Kept in sync with the calculator data by a test.
+ */
+export const UNIVERSAL_CALCULATOR_SLUGS = [
+  'zakat-wealth', 'bmi-calculator', 'percentage-calculator', 'length-converter', 'time-converter',
+  'fuel-consumption-converter', 'tire-size', 'car-depreciation', 'hijri-converter', 'hijri-age',
+  'ramadan-countdown', 'gpa-calculator', 'weighted-percentage', 'discount-calculator', 'date-difference',
+  'ideal-weight', 'pregnancy-calculator', 'calorie-calculator', 'ovulation-calculator', 'gold-calculator',
+];
+
+export const COUNTRY_CODES = [
+  'sa', 'ae', 'kw', 'qa', 'bh', 'om', 'eg', 'jo', 'lb', 'sy', 'iq',
+  'ye', 'ps', 'sd', 'ma', 'dz', 'tn', 'ly', 'mr', 'so', 'dj', 'km',
+];
+
+/** Target for an old /{country}/{universal-calculator} URL, or null. */
+export function universalCalculatorRedirect(pathname: string): string | null {
+  const m = pathname.match(/^\/([a-z]{2})\/([a-z0-9-]+)\/?$/);
+  if (!m || !COUNTRY_CODES.includes(m[1]) || !UNIVERSAL_CALCULATOR_SLUGS.includes(m[2])) return null;
+  return `/calculators/${m[2]}`;
+}
+
 export const GONE_HTML = `<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
