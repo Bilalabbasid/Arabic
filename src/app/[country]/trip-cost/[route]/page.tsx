@@ -13,7 +13,7 @@ import { formatDateAr } from '@/lib/formatters';
 import { getRelatedRoutes } from '@/lib/routes';
 import { isIndexable } from '@/lib/seo/gating';
 import { computeRouteInsights, BREAK_LENGTH_MIN, EV_KWH_PER_100, TANK_LITERS } from '@/lib/route-insights';
-import { COST_FIRST_TITLE_ROUTES, costFirstRouteTitle } from '@/lib/seo/route-title-test';
+import { routeTitle, routeH1, usesQuestionForm } from '@/lib/seo/route-title';
 
 interface PageProps {
   params: Promise<{ country: string; route: string }>;
@@ -131,17 +131,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const duration = formatDriveDuration(driveMinutes);
   const ins = computeRouteInsights(route, driveMinutes, countryData, getRelatedRoutes(countryData.routes, route, 3));
   const sym = country.currencySymbolAr;
-  // Searchers ask "كم كيلو" / "كم ساعة" / "كم تبعد": distance and time stay in the title; the fuel cost
-  // (which the title does not answer) is the reason to click, so it leads the description.
-  const fullTitle = `المسافة بين ${route.fromCityAr} و${route.toCityAr} ${route.distanceKm} كم (${duration}) وتكلفة البنزين`;
-  const inCostFirstTest =
-    country.countryCode.toLowerCase() === 'sa' && COST_FIRST_TITLE_ROUTES.has(route.id) && ins.costOneWay !== undefined;
+  // Title repeats the searcher's own wording (question form in the Gulf) plus the fuel cost; see route-title.ts.
   const title = formatMetaTitle(
-    inCostFirstTest
-      ? costFirstRouteTitle(route.fromCityAr, route.toCityAr, route.distanceKm, duration, ins.costOneWay!, 'ريال')
-      : fullTitle.length <= 65
-        ? fullTitle
-        : `المسافة بين ${route.fromCityAr} و${route.toCityAr} ${route.distanceKm} كم (${duration} بالسيارة)`
+    routeTitle({
+      countryCode: country.countryCode,
+      routeId: route.id,
+      from: route.fromCityAr,
+      to: route.toCityAr,
+      km: route.distanceKm,
+      duration,
+      costOneWay: ins.costOneWay,
+      currencyWord: countryData.basics.currency.nameAr.split(' ')[0],
+    })
   );
   const tankText =
     ins.tank.refuelsRound === 0
@@ -149,10 +150,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       : ins.tank.refuelsOneWay === 0
         ? 'ويكفي خزان واحد للذهاب'
         : `وتحتاج للتزود بالوقود ${ins.tank.refuelsOneWay === 1 ? 'مرة' : `${ins.tank.refuelsOneWay} مرات`} في الطريق`;
+  // The title already asks the Gulf question form, so the description opens with the other common phrasing.
+  const lead = usesQuestionForm(country.countryCode)
+    ? `المسافة بين ${route.fromCityAr} و${route.toCityAr} ${route.distanceKm} كم بالسيارة ونحو ${duration}.`
+    : `كم تبعد ${route.toCityAr} عن ${route.fromCityAr}؟ ${route.distanceKm} كم بالسيارة ونحو ${duration}.`;
   const description =
     ins.costOneWay !== undefined
-      ? `كم تبعد ${route.toCityAr} عن ${route.fromCityAr}؟ ${route.distanceKm} كم بالسيارة ونحو ${duration}. بنزين الذهاب لسيارة سيدان ${f2(ins.costOneWay)} ${sym} و${f2(ins.costOneWay * 2)} ${sym} ذهاباً وإياباً، ${tankText}. قارن تكلفة سيارتك.`
-      : `كم تبعد ${route.toCityAr} عن ${route.fromCityAr}؟ ${route.distanceKm} كم بالسيارة ونحو ${duration}. يحتاج الذهاب نحو ${ins.liters} لتر بنزين لسيارة سيدان و${ins.byCar[2].liters} لتر لسيارة SUV، ${tankText}.`;
+      ? `${lead} بنزين الذهاب لسيارة سيدان ${f2(ins.costOneWay)} ${sym} و${f2(ins.costOneWay * 2)} ${sym} ذهاباً وإياباً، ${tankText}. قارن تكلفة سيارتك.`
+      : `${lead} يحتاج الذهاب نحو ${ins.liters} لتر بنزين لسيارة سيدان و${ins.byCar[2].liters} لتر لسيارة SUV، ${tankText}.`;
   const canonical = constructCanonicalUrl(`/${country.countryCode.toLowerCase()}/trip-cost/${route.id}`);
 
   return {
@@ -302,7 +307,7 @@ export default async function TripRoutePage({ params }: PageProps) {
         </div>
 
         <h1 className="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight">
-          المسافة بين {route.fromCityAr} و{route.toCityAr} بالسيارة وتكلفة البنزين
+          {routeH1(country.countryCode, route.id, route.fromCityAr, route.toCityAr)}
         </h1>
 
         {/* Direct Answer Box */}

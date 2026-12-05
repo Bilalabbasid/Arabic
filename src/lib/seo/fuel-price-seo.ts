@@ -136,7 +136,13 @@ export function getFuelPriceSeo(calcSlug: string, countryCode: string, now: Date
     fresh && regular
       ? `سعر البنزين في ${name} اليوم: ${octane ?? regular.grade.nameAr} بـ ${titlePrice(regular.grade.pricePerLiter, code, data.basics.currency.nameAr)}${monthYear ? ` (${monthYear})` : ''}`
       : `سعر البنزين في ${name} اليوم للتر`;
+  // Saudis search neighbours' prices "بالريال السعودي" (Search Console, Dec 2026), so pegged currencies lead with it.
+  const sarLead =
+    sarRate && regular
+      ? `سعر البنزين في ${name} بالريال السعودي: ${octane ?? regular.grade.nameAr} ≈ ${(regular.grade.pricePerLiter * sarRate).toFixed(2)} ريال للتر. `
+      : '';
   const description =
+    sarLead +
     `أسعار البنزين والمحروقات الرسمية في ${name}${monthSuffix} للتر: ${priceList}. ` +
     `احسب تكلفة مشوارك وكم لتر تحتاج سيارتك.`;
   const h1 = `سعر البنزين في ${name} اليوم${monthSuffix} وحاسبة تكلفة الوقود`;
