@@ -53,12 +53,11 @@ describe('SEO On-Page & Schema.org Validation', () => {
     }
   });
 
-  it('Schema.org WebSite: includes valid SearchAction (test)', () => {
+  it('Schema.org WebSite: names the site, no SearchAction for a search page that does not exist (test)', () => {
     const website = generateWebSiteSchema();
     expect(website['@type']).toBe('WebSite');
     expect(website.name).toBe('لِسيارتك');
-    expect(website.potentialAction['@type']).toBe('SearchAction');
-    expect(website.potentialAction.target.urlTemplate).toContain('{search_term_string}');
+    expect('potentialAction' in website).toBe(false);
   });
 
   it('Schema.org Organization: includes required transparency properties (test)', () => {

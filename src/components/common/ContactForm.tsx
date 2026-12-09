@@ -3,12 +3,30 @@
 import React, { useState } from 'react';
 import { Send, CheckCircle2, AlertCircle } from 'lucide-react';
 
+const CONTACT_EMAIL = 'info@lsayartk.com';
+
+const CHANNEL_LABELS: Record<string, string> = {
+  corrections: 'تدقيق وتصحيح خطأ حسابي',
+  advertising: 'الإعلانات والشراكات',
+  feedback: 'مقترحات وملاحظات عامة',
+};
+
+/**
+ * The site is static (no server), so the form opens the visitor's email app with the message
+ * pre-filled instead of pretending to send it. The confirmation says exactly that.
+ */
 export default function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
   const [channel, setChannel] = useState('corrections');
+  const [name, setName] = useState('');
+  const [email, setEmail] = useState('');
+  const [subject, setSubject] = useState('');
+  const [message, setMessage] = useState('');
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    const body = `${message}\n\n— ${name}\n${email}\n(${CHANNEL_LABELS[channel]})`;
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`[${CHANNEL_LABELS[channel]}] ${subject}`)}&body=${encodeURIComponent(body)}`;
     setSubmitted(true);
   };
 
@@ -24,10 +42,22 @@ export default function ContactForm() {
       {submitted ? (
         <div className="p-8 text-center space-y-3">
           <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto" />
-          <h3 className="text-lg font-bold text-slate-900">شكراً لتواصلك معنا!</h3>
+          <h3 className="text-lg font-bold text-slate-900">جهّزنا رسالتك في تطبيق البريد</h3>
           <p className="text-xs sm:text-sm text-slate-500 max-w-md mx-auto">
-            وصلتنا رسالتك وسيقوم فريق العمل بمراجعتها والرد عليك عبر البريد الإلكتروني خلال 48 ساعة عمل.
+            فتحنا تطبيق البريد الإلكتروني على جهازك وفيه رسالتك جاهزة؛ اضغط «إرسال» هناك لتصلنا. إذا لم يُفتح التطبيق
+            فأرسل رسالتك مباشرة إلى{' '}
+            <a href={`mailto:${CONTACT_EMAIL}`} className="font-bold text-emerald-700 hover:underline" dir="ltr">
+              {CONTACT_EMAIL}
+            </a>
+            ، ونرد عادة خلال 48 ساعة عمل.
           </p>
+          <button
+            type="button"
+            onClick={() => setSubmitted(false)}
+            className="text-xs font-bold text-emerald-700 hover:underline"
+          >
+            العودة إلى النموذج
+          </button>
         </div>
       ) : (
         <form onSubmit={handleSubmit} className="space-y-5">
@@ -101,6 +131,8 @@ export default function ContactForm() {
               <input
                 type="text"
                 required
+                value={name}
+                onChange={(e) => setName(e.target.value)}
                 placeholder="أدخل اسمك"
                 className="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 text-sm"
               />
@@ -113,6 +145,8 @@ export default function ContactForm() {
               <input
                 type="email"
                 required
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
                 placeholder="name@example.com"
                 className="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 text-sm font-sans text-start"
               />
@@ -126,6 +160,8 @@ export default function ContactForm() {
             <input
               type="text"
               required
+              value={subject}
+              onChange={(e) => setSubject(e.target.value)}
               placeholder={channel === 'corrections' ? 'مثال: تحديث سعر بنزين 95 في عمان لشهر نوفمبر' : 'اكتب موضوع الرسالة هنا'}
               className="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 text-sm"
             />
@@ -138,6 +174,8 @@ export default function ContactForm() {
             <textarea
               rows={5}
               required
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
               placeholder="اكتب التفاصيل الكاملة هنا. في حال الإبلاغ عن تعديل نظامي، يرجى تزويدنا برابط القرار أو الجريدة الرسمية..."
               className="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 text-sm"
             />
@@ -148,7 +186,7 @@ export default function ContactForm() {
             className="w-full sm:w-auto px-8 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition-colors shadow-md shadow-emerald-600/20 flex items-center justify-center gap-2"
           >
             <Send className="w-4 h-4" />
-            <span>إرسال الرسالة</span>
+            <span>إرسال عبر البريد الإلكتروني</span>
           </button>
         </form>
       )}

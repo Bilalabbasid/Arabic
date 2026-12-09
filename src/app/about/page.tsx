@@ -5,6 +5,14 @@ import Breadcrumbs from '@/components/common/Breadcrumbs';
 import { Calculator, Target, Shield, Heart, CheckCircle2, ArrowLeft, Mail, Scale } from 'lucide-react';
 import { formatMetaTitle, constructCanonicalUrl } from '@/lib/seo/metadata';
 
+import { LISTED_CALCULATORS } from '@/data/calculators';
+import { GUIDES } from '@/data/guides';
+import { ALL_COUNTRIES_DATA } from '@/data/countries';
+
+const ROUTE_LISTS = Object.values(ALL_COUNTRIES_DATA).map((c) => c.routes.length);
+const ROUTE_COUNT = ROUTE_LISTS.reduce((a, b) => a + b, 0);
+const ROUTE_COUNTRIES = ROUTE_LISTS.filter((n) => n > 0).length;
+
 export const metadata: Metadata = {
   title: formatMetaTitle('عن منصة لِسيارتك ورؤيتنا التحريرية'),
   description: 'تعرف على قصة ومنهجية منصة لِسيارتك (lsayartk.com)، المنصة العربية المتخصصة في تقديم حاسبات مالية ويومية دقيقة وموثوقة.',
@@ -51,7 +59,7 @@ export default function AboutPage() {
           <h2>قصة المنصة وحجم المحتوى الفعلي</h2>
         </div>
         <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-          انطلقت المنصة استجابة للحاجة الماسة إلى أدوات حسابية عربية دقيقة، سريعة، وخالية من الإعلانات المزعجة والحسابات الخاطئة. تضم المنصة حالياً <strong>26 حاسبة متخصصة</strong> تم بناؤها واختبارها برمجياً لتغطي مجالات السيارات وتكلفة الوقود، والتمويل الشخصي، وضريبة القيمة المضافة، وفواتير الكهرباء، ومكافأة نهاية الخدمة، ومحولات القياس القياسية.
+          انطلقت المنصة استجابة للحاجة الماسة إلى أدوات حسابية عربية دقيقة، سريعة، وخالية من الإعلانات المزعجة والحسابات الخاطئة. تضم المنصة حالياً <strong>{LISTED_CALCULATORS.length} حاسبة متخصصة</strong> تم بناؤها واختبارها برمجياً لتغطي مجالات السيارات وتكلفة الوقود، والتمويل الشخصي، وضريبة القيمة المضافة، وفواتير الكهرباء، ومكافأة نهاية الخدمة، ومحولات القياس، إلى جانب <strong>{ROUTE_COUNT} صفحة لمسارات السفر بالسيارة</strong> بين مدن {ROUTE_COUNTRIES} دولة عربية تحسب المسافة والمدة وتكلفة الوقود بالأسعار الرسمية، و<strong>{GUIDES.length} دليلاً</strong> يشرح طرق الحساب بالأمثلة.
         </p>
         <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
           نفضل الجودة والدقة على الكمية؛ فلا نقوم بنشر حاسبات شكلية أو مكررة، بل تخضع كل أداة جديدة لدورة تدقيق واختبار صارمة قبل الإتاحة للجمهور.

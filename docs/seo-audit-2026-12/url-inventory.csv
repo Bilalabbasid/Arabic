@@ -1,0 +1,375 @@
+﻿url,kind,noindex,in_sitemap,words,inbound,impr_14d,clicks_14d,pos,coverage,title,action,reason
+/,home,False,True,800,372,8,0,4.4,,لِسيارتك | منصة الحاسبات العربية المتكاملة,KEEP,Receives impressions
+/about,static,False,True,306,372,0,0,,,عن منصة لِسيارتك ورؤيتنا التحريرية,KEEP,Essential/trust page
+/ae,country-hub,False,True,1021,372,2,0,3.5,,حاسبات الإمارات العربية المتحدة: الضريبة والوقود والرواتب,KEEP,Receives impressions
+/ae/electricity-bill,country-calculator,False,True,938,5,58,1,7.8,,حاسبة فاتورة الكهرباء في الإمارات (ديوا وأدك) | لِسيارتك,KEEP,Receives impressions
+/ae/end-of-service-reward,country-calculator,False,True,977,4,0,0,,,حساب مكافأة نهاية الخدمة في الإمارات (قانون 33/2021),IMPROVE,"High-demand query, 0 impressions, 4 internal links: check indexing; add links"
+/ae/fuel-cost,country-calculator,False,True,1433,29,14,0,7.6,,سعر البنزين في الإمارات اليوم: 91 بـ 3.09 درهم (ديسمبر 2026),KEEP,Receives impressions
+/ae/trip-cost/abudhabi-ajman,route,False,True,886,15,131,0,4.5,,كم تبعد عجمان عن أبوظبي؟ 181 كم (ساعتين)، بنزين 45 درهم,KEEP,Receives impressions
+/ae/trip-cost/abudhabi-alain,route,False,True,897,13,696,2,5.8,,كم تبعد العين عن أبوظبي؟ 160 كم (ساعة و30 دقيقة)، بنزين 40 درهم,KEEP,Receives impressions
+/ae/trip-cost/abudhabi-fujairah,route,False,True,905,8,124,0,5.2,,كم تبعد الفجيرة عن أبوظبي؟ 263 كم، بنزين 65 درهم | لِسيارتك,KEEP,Receives impressions
+/ae/trip-cost/abudhabi-rasalkhaimah,route,False,True,939,9,136,0,3.8,,كم تبعد رأس الخيمة عن أبوظبي؟ 243 كم، بنزين 60 درهم,KEEP,Receives impressions
+/ae/trip-cost/abudhabi-sharjah,route,False,True,898,17,98,0,5.4,,كم تبعد الشارقة عن أبوظبي؟ 161 كم (ساعة و50 دقيقة)، بنزين 40 درهم,KEEP,Receives impressions
+/ae/trip-cost/alain-sharjah,route,False,True,897,12,151,0,5.1,,كم تبعد الشارقة عن العين؟ 151 كم (ساعة و40 دقيقة)، بنزين 37 درهم,KEEP,Receives impressions
+/ae/trip-cost/dubai-abudhabi,route,False,True,900,18,578,0,6.4,,كم تبعد أبوظبي عن دبي؟ 140 كم (ساعة و30 دقيقة)، بنزين 35 درهم,KEEP,Receives impressions
+/ae/trip-cost/dubai-ajman,route,False,True,884,16,149,0,7.6,,كم تبعد عجمان عن دبي؟ 45 كم (40 دقيقة)، بنزين 11 درهم,KEEP,Receives impressions
+/ae/trip-cost/dubai-alain,route,False,True,896,13,100,0,8.7,,كم تبعد العين عن دبي؟ 135 كم (ساعة و30 دقيقة)، بنزين 33 درهم,KEEP,Receives impressions
+/ae/trip-cost/dubai-fujairah,route,False,True,898,14,134,0,6.0,,كم تبعد الفجيرة عن دبي؟ 120 كم (ساعة و30 دقيقة)، بنزين 30 درهم,KEEP,Receives impressions
+/ae/trip-cost/dubai-hatta,route,False,True,894,15,8,0,7.1,crawled-not-indexed,كم تبعد حتا عن دبي؟ 110 كم (ساعة و25 دقيقة)، بنزين 27 درهم,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/ae/trip-cost/dubai-khorfakkan,route,False,True,896,12,48,2,5.7,,كم تبعد خورفكان عن دبي؟ 132 كم (ساعة و40 دقيقة)، بنزين 33 درهم,KEEP,Receives impressions
+/ae/trip-cost/dubai-rasalkhaimah,route,False,True,930,13,369,1,5.3,,كم تبعد رأس الخيمة عن دبي؟ 110 كم (ساعة و15 دقيقة)، بنزين 27 درهم,KEEP,Receives impressions
+/ae/trip-cost/dubai-sharjah,route,False,True,884,15,305,1,5.4,,كم تبعد الشارقة عن دبي؟ 25 كم (15 دقيقة)، بنزين 6.18 درهم,KEEP,Receives impressions
+/ae/trip-cost/dubai-ummalquwain,route,False,True,914,16,54,1,6.6,,كم تبعد أم القيوين عن دبي؟ 65 كم (55 دقيقة)، بنزين 16 درهم,KEEP,Receives impressions
+/ae/trip-cost/sharjah-ajman,route,False,True,883,11,106,0,6.8,,كم تبعد عجمان عن الشارقة؟ 13.9 كم (15 دقيقة)، بنزين 3.44 درهم,KEEP,Receives impressions
+/ae/trip-cost/sharjah-fujairah,route,False,True,895,11,105,0,5.0,,كم تبعد الفجيرة عن الشارقة؟ 105 كم، بنزين 26 درهم | لِسيارتك,KEEP,Receives impressions
+/ae/trip-cost/sharjah-rasalkhaimah,route,False,True,918,11,76,0,6.5,,كم تبعد رأس الخيمة عن الشارقة؟ 82 كم (ساعة)، بنزين 20 درهم,KEEP,Receives impressions
+/ae/vat-calculator,country-calculator,False,True,1144,14,0,0,,,حاسبة ضريبة القيمة المضافة 5% في الإمارات | لِسيارتك,IMPROVE,"High-demand query, 0 impressions: check indexing; deepen content and links"
+/bh,country-hub,True,False,844,7,0,0,,noindex,حاسبات البحرين: الضريبة والوقود والرواتب | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/bh/fuel-cost,country-calculator,False,True,1412,16,327,3,8.6,,سعر البنزين في البحرين اليوم: 91 بـ 218 فلساً (ديسمبر 2026),KEEP,Receives impressions
+/bh/trip-cost/manama-causeway,route,False,True,967,6,43,0,6.5,,كم تبعد جسر الملك فهد (الحدود السعودية) عن المنامة؟ 25 كم,KEEP,Receives impressions
+/bh/trip-cost/manama-hamadtown,route,False,True,873,6,49,0,6.2,,كم تبعد مدينة حمد عن المنامة؟ 22 كم (20 دقيقة)، بنزين 0.38 دينار,KEEP,Receives impressions
+/bh/trip-cost/manama-muharraq,route,False,True,845,6,52,0,6.3,,كم تبعد المحرق عن المنامة؟ 8 كم (15 دقيقة)، بنزين 0.14 دينار,KEEP,Receives impressions
+/bh/trip-cost/manama-riffa,route,False,True,844,6,36,0,6.5,,كم تبعد الرفاع عن المنامة؟ 18 كم (20 دقيقة)، بنزين 0.31 دينار,KEEP,Receives impressions
+/bh/trip-cost/manama-zallaq,route,False,True,836,6,40,0,7.0,,كم تبعد الزلاق عن المنامة؟ 30 كم (25 دقيقة)، بنزين 0.52 دينار,KEEP,Receives impressions
+/bh/vat-calculator,country-calculator,False,True,958,13,2,0,1.0,,حاسبة ضريبة القيمة المضافة 10% في البحرين | لِسيارتك,KEEP,Receives impressions
+/calculators,static,False,True,1199,372,4,0,5.2,,دليل كافة الحاسبات العربية المتاحة | لِسيارتك,KEEP,Essential/trust page
+/calculators/bmi-calculator,calculator,False,True,752,28,0,0,,,حاسبة كتلة الجسم BMI والوزن المثالي | لِسيارتك,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/calculators/calorie-calculator,calculator,False,True,1191,26,46,0,11.8,crawled-not-indexed,حساب السعرات الحرارية اليومية لإنقاص الوزن: حاسبة دقيقة,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/car-affordability,calculator,False,True,714,41,2,0,7.0,,كم سعر السيارة المناسب لراتبي؟ حاسبة ميزانية السيارة,KEEP,Receives impressions
+/calculators/car-depreciation,calculator,False,True,706,31,3,0,6.7,crawled-not-indexed,حاسبة انخفاض قيمة السيارة وإهلاكها السنوي | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/car-finance,calculator,False,True,745,35,13,0,57.7,crawled-not-indexed,حاسبة تمويل السيارات: القسط الشهري والدفعة الأخيرة,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/car-import-customs,calculator,False,True,744,42,30,0,9.9,4xx,حاسبة جمارك السيارات ورسوم الاستيراد | لِسيارتك,KEEP,Receives impressions
+/calculators/date-difference,calculator,False,True,1013,31,70,0,9.6,crawled-not-indexed,حساب الايام بين تاريخين وأيام العمل والهجري | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/discount-calculator,calculator,False,True,794,40,10,0,12.9,crawled-not-indexed,حساب الخصم والسعر بعد الخصم مع ضريبة 15% | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/electricity-bill,calculator,False,True,1055,40,51,0,25.3,,حاسبة فاتورة الكهرباء وشرائح الاستهلاك | لِسيارتك,KEEP,Receives impressions
+/calculators/end-of-service-reward,calculator,False,True,1110,30,18,0,83.3,redirect,حاسبة مكافأة نهاية الخدمة في السعودية والإمارات | لِسيارتك,KEEP,Receives impressions
+/calculators/ev-vs-petrol,calculator,False,True,798,40,26,0,3.0,,السيارة الكهربائية أم البنزين؟ حاسبة التوفير والتكلفة,KEEP,Receives impressions
+/calculators/fuel-consumption-converter,calculator,False,True,674,37,4,0,9.2,,محول استهلاك الوقود: لتر/100كم وكم/لتر وMPG | لِسيارتك,KEEP,Receives impressions
+/calculators/fuel-cost,calculator,False,True,1170,123,67,1,7.0,,حاسبة استهلاك البنزين وتكلفة الكيلومتر للسيارة | لِسيارتك,KEEP,Receives impressions
+/calculators/fuel-prices,calculator,False,True,741,121,0,0,,,أسعار البنزين والديزل الرسمية اليوم وتكلفة التعبئة,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/calculators/gold-calculator,calculator,False,True,1281,38,19,0,17.5,4xx,حاسبة الذهب: سعر غرام الذهب اليوم عيار 21 و24 و18 | لِسيارتك,KEEP,Receives impressions
+/calculators/gpa-calculator,calculator,False,True,1067,26,28,0,44.0,crawled-not-indexed,حساب المعدل التراكمي بنظام 5 و4 مع التقدير | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/hijri-age,calculator,False,True,653,29,3,0,49.7,crawled-not-indexed,حساب العمر بالهجري والميلادي باليوم والشهر | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/hijri-converter,calculator,False,True,722,31,20,0,52.8,crawled-not-indexed,تحويل التاريخ من هجري إلى ميلادي وبالعكس (أم القرى),IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/ideal-weight,calculator,False,True,846,28,82,0,8.0,,حساب الوزن المثالي حسب الطول للرجال والنساء | لِسيارتك,KEEP,Receives impressions
+/calculators/lease-vs-buy,calculator,False,True,691,31,2,0,54.0,crawled-not-indexed,شراء السيارة نقداً أم بالتقسيط أم التأجير؟ حاسبة مقارنة,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/length-converter,calculator,False,True,673,31,243,0,11.3,,تحويل وحدات الطول: سم وإنش ومتر وقدم | لِسيارتك,KEEP,Receives impressions
+/calculators/loan-calculator,calculator,False,True,1030,37,122,0,9.5,,حاسبة القروض والأقساط الشهرية والفوائد | لِسيارتك,KEEP,Receives impressions
+/calculators/net-salary,calculator,False,True,753,36,0,0,,crawled-not-indexed,حاسبة صافي الراتب بعد التأمينات والضريبة | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/ovulation-calculator,calculator,False,True,1135,25,16,0,19.1,crawled-not-indexed,حاسبة التبويض: موعد التبويض وأيام الخصوبة للحمل | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/percentage-calculator,calculator,False,True,684,56,250,0,9.8,,حساب النسبة المئوية من المبلغ والزيادة والنقصان | لِسيارتك,KEEP,Receives impressions
+/calculators/pregnancy-calculator,calculator,False,True,1127,27,69,1,18.4,crawled-not-indexed,حاسبة الحمل وموعد الولادة: عمر الحمل بالأسابيع والشهور,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/ramadan-countdown,calculator,False,True,728,30,0,0,,,كم باقي على رمضان؟ عداد تنازلي بالأيام | لِسيارتك,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/calculators/time-converter,calculator,False,True,728,31,64,0,5.3,,تحويل الوقت: الساعات إلى أيام ودقائق وثوانٍ | لِسيارتك,KEEP,Receives impressions
+/calculators/tire-size,calculator,False,True,667,27,4,0,8.5,crawled-not-indexed,حاسبة مقاس الإطارات وفرق عداد السرعة | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/traffic-fines,calculator,False,True,795,26,8,0,8.6,crawled-not-indexed,جدول المخالفات المرورية وقيم الغرامات | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/trip-cost,calculator,False,True,921,290,3,0,7.3,,حاسبة تكلفة السفر بالسيارة بين المدن | لِسيارتك,KEEP,Receives impressions
+/calculators/vat-calculator,calculator,False,True,977,35,59,0,9.0,,حاسبة الضريبة: استخراج أصل المبلغ وإضافة القيمة المضافة,KEEP,Receives impressions
+/calculators/vehicle-fees,calculator,False,True,659,27,76,2,8.2,crawled-not-indexed,حاسبة رسوم تجديد الاستمارة والرخصة والفحص الدوري | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/calculators/weighted-percentage,calculator,False,True,780,26,0,0,,4xx,حساب النسبة الموزونة: ثانوي وقدرات وتحصيلي | لِسيارتك,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/calculators/zakat-wealth,calculator,False,True,1033,46,63,0,54.4,redirect,حساب الزكاة: زكاة المال والنصاب وعروض التجارة | لِسيارتك,KEEP,Receives impressions
+/categories,static,False,False,268,372,1,0,11.0,,أقسام وتصنيفات الحاسبات | لِسيارتك,KEEP,Essential/trust page
+/categories/business-profitability,category,True,False,65,0,0,0,,noindex,حاسبات الأرباح ونقطة التعادل وROI | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/categories/cars-transportation,category,False,True,1232,372,9,0,61.8,,حاسبات السيارات: البنزين والتمويل والجمارك | لِسيارتك,KEEP,Category hub for navigation
+/categories/construction-renovation,category,True,False,63,0,0,0,,noindex,حاسبات البناء: الخرسانة والدهان والبلاط | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/categories/cooking-household,category,True,False,70,0,0,0,,,حاسبات الطبخ وتعديل المقادير | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/categories/dates-time,category,False,True,667,372,0,0,,discovered-not-indexed,حاسبات التاريخ والعمر بالهجري والميلادي | لِسيارتك,KEEP (wait),"Discovered, not crawled yet"
+/categories/e-commerce,category,True,False,108,0,0,0,,,حاسبات التجارة الإلكترونية وعمولات الدفع | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/categories/electricity-energy,category,True,False,228,1,0,0,,noindex,حاسبات فاتورة الكهرباء واستهلاك الطاقة | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/categories/finance-savings,category,False,True,1406,372,0,0,,,حاسبات المال والادخار والعائد المركب | لِسيارتك,KEEP,Category hub for navigation
+/categories/health-fitness,category,False,True,682,372,0,0,,,حاسبات الصحة: السعرات والوزن المثالي والحمل | لِسيارتك,KEEP,Category hub for navigation
+/categories/loans-installments,category,False,True,688,372,3,0,14.3,,حاسبات القروض والتقسيط والقسط الشهري | لِسيارتك,KEEP,Category hub for navigation
+/categories/mathematics-percentages,category,False,True,675,372,0,0,,,حاسبات النسبة المئوية والرياضيات | لِسيارتك,KEEP,Category hub for navigation
+/categories/mobile-internet,category,True,False,66,0,0,0,,noindex,حاسبة سرعة الإنترنت ووقت التحميل | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/categories/real-estate,category,True,False,64,0,0,0,,noindex,حاسبات العقارات والعائد الإيجاري | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/categories/salary-employment,category,True,False,207,2,0,0,,,حاسبات الرواتب ومكافأة نهاية الخدمة | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/categories/shipping-customs,category,True,False,69,0,0,0,,noindex,حاسبات الشحن والوزن الحجمي والجمارك | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/categories/statistics-science,category,True,False,64,0,0,0,,,حاسبات الإحصاء: المتوسط والوسيط والانحراف | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/categories/taxation,category,False,True,636,372,0,0,,,حاسبات ضريبة القيمة المضافة والزكاة | لِسيارتك,KEEP,Category hub for navigation
+/categories/unit-conversion,category,False,True,659,372,9,0,31.6,,حاسبات تحويل الوحدات: الطول والوزن والحرارة | لِسيارتك,KEEP,Category hub for navigation
+/changelog,static,False,True,615,372,0,0,,,سجل التحديثات التشريعية والضريبية واللوائح الرسمية,KEEP,Essential/trust page
+/contact,static,False,True,95,372,2,0,5.0,,اتصل بنا ومركز الدعم والمقترحات | لِسيارتك,KEEP,Essential/trust page
+/dj,country-hub,True,False,672,5,0,0,,noindex,حاسبات جمهورية جيبوتي: الضريبة والوقود والرواتب | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/dj/trip-cost/djibouti-alisabieh,route,False,True,907,5,8,0,6.6,,المسافة بين جيبوتي العاصمة وعلي صبيح 95 كم | لِسيارتك,KEEP,Receives impressions
+/dj/trip-cost/djibouti-arta,route,False,True,866,5,0,0,,,المسافة بين جيبوتي العاصمة وعرتا 40 كم (25 دقيقة) وتكلفة البنزين,REVIEW (possible REMOVE),0 impressions in 14 days while comparable routes get thousands; decide with 90-day data
+/dj/trip-cost/djibouti-dikhil,route,False,True,880,5,2,0,3.0,,المسافة بين جيبوتي العاصمة ودخيل 120 كم (ساعة و20 دقيقة بالسيارة),KEEP,Receives impressions
+/dj/trip-cost/djibouti-galafi,route,False,True,956,5,2,0,7.0,,المسافة بين جيبوتي العاصمة وغلافي (الحدود الإثيوبية) 190 كم,KEEP,Receives impressions
+/dj/trip-cost/djibouti-tadjourah,route,False,True,878,5,4,0,5.8,,المسافة بين جيبوتي العاصمة وتاجورة 175 كم | لِسيارتك,KEEP,Receives impressions
+/dz,country-hub,True,False,828,6,3,0,8.0,,حاسبات الجمهورية الجزائرية: الضريبة والوقود والرواتب,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/dz/trip-cost/algiers-annaba,route,False,True,900,5,127,0,7.7,,المسافة بين الجزائر العاصمة وعنابة 540 كم | لِسيارتك,KEEP,Receives impressions
+/dz/trip-cost/algiers-constantine,route,False,True,900,5,131,0,7.2,,المسافة بين الجزائر العاصمة وقسنطينة 400 كم | لِسيارتك,KEEP,Receives impressions
+/dz/trip-cost/algiers-oran,route,False,True,899,5,329,0,7.0,,المسافة بين الجزائر العاصمة ووهران 415 كم | لِسيارتك,KEEP,Receives impressions
+/dz/trip-cost/algiers-setif,route,False,True,897,5,130,0,9.0,,المسافة بين الجزائر العاصمة وسطيف 300 كم | لِسيارتك,KEEP,Receives impressions
+/dz/trip-cost/oran-tlemcen,route,False,True,859,5,67,0,9.6,,المسافة بين وهران وتلمسان 140 كم (ساعة و35 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/dz/vat-calculator,country-calculator,False,True,991,13,15,0,4.6,,حاسبة الرسم على القيمة المضافة 19% في الجزائر TVA | لِسيارتك,KEEP,Receives impressions
+/eg,country-hub,False,True,1063,372,42,0,7.4,,حاسبات جمهورية مصر العربية: الضريبة والوقود والرواتب,KEEP,Receives impressions
+/eg/electricity-bill,country-calculator,False,True,1228,6,389,4,8.1,,حساب فاتورة الكهرباء في مصر بأسعار الشرائح الجديدة 2026,KEEP,Receives impressions
+/eg/fuel-cost,country-calculator,False,True,1282,38,57,0,23.3,,سعر البنزين في مصر اليوم: 92 بـ 22.25 جنيه (ديسمبر 2026),IMPROVE,Position ~23: deepen with grade history and price-decision context
+/eg/trip-cost/alexandria-dabaa,route,False,True,898,7,495,0,4.4,,المسافة بين الإسكندرية والضبعة 169 كم (ساعتين و25 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/alexandria-matruh,route,False,True,930,7,1006,0,8.3,,المسافة بين الإسكندرية ومرسى مطروح 291 كم | لِسيارتك,KEEP,Receives impressions
+/eg/trip-cost/asyut-sohag,route,False,True,888,6,11,0,2.8,,المسافة بين أسيوط وسوهاج 97 كم (ساعة و30 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/eg/trip-cost/cairo-alexandria,route,False,True,899,19,52,0,5.2,,المسافة بين القاهرة والإسكندرية 215 كم | لِسيارتك,KEEP,Receives impressions
+/eg/trip-cost/cairo-aswan,route,False,True,918,23,942,1,6.7,,المسافة بين القاهرة وأسوان 850 كم (10 ساعات و30 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-asyut,route,False,True,909,15,53,0,6.2,,المسافة بين القاهرة وأسيوط 385 كم (4 ساعات و25 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-beni-suef,route,False,True,924,12,261,0,7.2,,المسافة بين القاهرة وبني سويف 122 كم (ساعة و30 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-dahab,route,False,True,905,13,28,0,6.0,,المسافة بين القاهرة ودهب 539 كم (6 ساعات و45 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-fayoum,route,False,True,888,17,1333,1,5.7,,المسافة بين القاهرة والفيوم 100 كم (ساعة و15 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-hurghada,route,False,True,905,20,6,0,7.8,,المسافة بين القاهرة والغردقة 460 كم (5 ساعات و15 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-ismailia,route,False,True,892,12,18,0,4.9,,المسافة بين القاهرة والإسماعيلية 126 كم (ساعة و35 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-luxor,route,False,True,908,19,29,1,6.2,,المسافة بين القاهرة والأقصر 640 كم (8 ساعات) وتكلفة البنزين,KEEP,Receives impressions
+/eg/trip-cost/cairo-mansoura,route,False,True,894,17,7,0,5.1,,المسافة بين القاهرة والمنصورة 128 كم (ساعة و50 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-marsa-alam,route,False,True,946,12,386,1,5.8,,المسافة بين القاهرة ومرسى علم 738 كم (8 ساعات و20 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-matruh,route,False,True,941,16,28,0,5.1,,المسافة بين القاهرة ومرسى مطروح 461 كم | لِسيارتك,KEEP,Receives impressions
+/eg/trip-cost/cairo-minya,route,False,True,901,12,127,0,5.9,,المسافة بين القاهرة والمنيا 254 كم (3 ساعات و5 دقائق بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-north-coast,route,False,True,972,13,20,0,6.8,,المسافة بين القاهرة والساحل الشمالي (العلمين) 260 كم,KEEP,Receives impressions
+/eg/trip-cost/cairo-port-said,route,False,True,902,17,26,0,5.6,,المسافة بين القاهرة وبورسعيد 197 كم (ساعتين و25 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-ras-sudr,route,False,True,932,12,48,0,6.1,,المسافة بين القاهرة ورأس سدر 199 كم (ساعتين و30 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-sadat-city,route,False,True,919,13,634,0,5.4,,المسافة بين القاهرة ومدينة السادات 90 كم (ساعة و5 دقائق بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-sharm,route,False,True,938,20,13,0,3.1,,المسافة بين القاهرة وشرم الشيخ 500 كم | لِسيارتك,KEEP,Receives impressions
+/eg/trip-cost/cairo-sokhna,route,False,True,921,13,49,0,8.4,,المسافة بين القاهرة والعين السخنة 130 كم | لِسيارتك,KEEP,Receives impressions
+/eg/trip-cost/cairo-suez,route,False,True,894,19,127,0,5.7,,المسافة بين القاهرة والسويس 130 كم (ساعة و30 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/cairo-tanta,route,False,True,889,15,110,0,7.3,,المسافة بين القاهرة وطنطا 98 كم (ساعة و15 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/eg/trip-cost/luxor-aswan,route,False,True,898,3,1011,4,4.4,,المسافة بين الأقصر وأسوان 213 كم (ساعتين و35 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/tanta-alexandria,route,False,True,889,7,785,1,6.2,,المسافة بين طنطا والإسكندرية 124 كم (ساعة و45 دقيقة بالسيارة),KEEP,Receives impressions
+/eg/trip-cost/tanta-mansoura,route,False,True,875,5,762,0,7.4,,المسافة بين طنطا والمنصورة 55 كم (50 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/eg/vat-calculator,country-calculator,False,True,1114,14,107,0,8.2,,حاسبة ضريبة القيمة المضافة 14% في مصر | لِسيارتك,KEEP,Receives impressions
+/google4e3facc496f919cf,static,False,False,0,0,0,0,,,,KEEP,Search Console verification file
+/guides,static,False,True,820,63,0,0,,,الأدلة والشروحات الحسابية | لِسيارتك,KEEP,Essential/trust page
+/guides/ac-electricity-consumption-guide,guide,False,True,780,7,5,0,6.4,,حساب استهلاك المكيف للكهرباء وتكلفته الشهرية | لِسيارتك,KEEP,Receives impressions
+/guides/ac-sizing-guide,guide,False,True,756,7,0,0,,discovered-not-indexed,كيف تختار حجم المكيف المناسب؟ حساب الطن وBTU | لِسيارتك,KEEP (wait),"Discovered, not crawled yet"
+/guides/arab-fuel-prices-december-2026,guide,False,True,1222,11,42,0,6.8,crawled-not-indexed,أسعار البنزين في الدول العربية ديسمبر 2026 | لِسيارتك,KEEP (new),Published Dec 2026; too new to judge
+/guides/bmi-healthy-weight-guide,guide,False,True,727,3,0,0,,,دليل مؤشر كتلة الجسم BMI والوزن الصحي | لِسيارتك,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/guides/car-finance-installment-guide,guide,False,True,1221,5,1,0,1.0,4xx,قسط تمويل السيارة: النسبة الثابتة والمتناقصة والبالون,KEEP,Receives impressions
+/guides/ecommerce-profit-calculation-guide,guide,False,True,725,5,3,0,4.3,,حساب ربح المتجر الإلكتروني بعد الإعلانات والعمولات,KEEP,Receives impressions
+/guides/egypt-electricity-bill-calculation-guide,guide,False,True,931,7,0,0,,,طريقة حساب فاتورة الكهرباء في مصر بالكيلو وات 2026,KEEP (new),Published Dec 2026; too new to judge
+/guides/gulf-fuel-prices-in-saudi-riyal,guide,False,True,757,3,0,0,,,سعر البنزين في الخليج بالريال السعودي ديسمبر 2026 | لِسيارتك,KEEP (new),Published Dec 2026; too new to judge
+/guides/hijri-gregorian-date-conversion-guide,guide,False,True,1065,3,2,0,7.0,,تحويل التاريخ من هجري إلى ميلادي: الطريقة والمعادلة,KEEP,Receives impressions
+/guides/how-to-calculate-car-fuel-cost,guide,False,True,810,11,7,0,5.0,,طريقة حساب استهلاك وقود السيارة وتكلفة المشاوير | لِسيارتك,KEEP,Receives impressions
+/guides/loan-installment-calculation-guide,guide,False,True,740,4,4,0,9.0,,حساب القسط الشهري: الفائدة المتناقصة مقابل الثابتة,KEEP,Receives impressions
+/guides/saudi-end-of-service-gratuity-guide,guide,False,True,797,6,0,0,,,مكافأة نهاية الخدمة في السعودية: المادتان 84 و85 بالأمثلة,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/guides/trip-fuel-cost-guide,guide,False,True,761,4,17,0,4.6,,حساب تكلفة البنزين للسفر البري بين المدن | لِسيارتك,KEEP,Receives impressions
+/guides/uae-end-of-service-gratuity-guide,guide,False,True,1045,6,0,0,,,مكافأة نهاية الخدمة في الإمارات: طريقة الحساب بالأمثلة,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/guides/vat-calculation-guide,guide,False,True,810,16,11,0,34.2,,استخراج أصل المبلغ من الضريبة 15% و5%: المعادلة بالأمثلة,KEEP,Receives impressions
+/guides/zakat-wealth-calculation-guide,guide,False,True,777,4,15,0,67.3,,طريقة حساب زكاة المال والمدخرات والذهب | لِسيارتك,KEEP,Receives impressions
+/iq,country-hub,True,False,684,5,0,0,,noindex,حاسبات جمهورية العراق: الضريبة والوقود والرواتب | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/iq/trip-cost/baghdad-basra,route,False,True,876,5,538,0,7.8,,المسافة بين بغداد والبصرة 545 كم (5 ساعات و50 دقيقة بالسيارة),KEEP,Receives impressions
+/iq/trip-cost/baghdad-erbil,route,False,True,872,5,66,0,8.3,crawled-not-indexed,المسافة بين بغداد وأربيل 360 كم (4 ساعات و30 دقيقة بالسيارة),IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/iq/trip-cost/baghdad-karbala,route,False,True,891,5,19,0,9.1,discovered-not-indexed,المسافة بين بغداد وكربلاء المقدسة 105 كم | لِسيارتك,KEEP (wait),"Discovered, not crawled yet"
+/iq/trip-cost/baghdad-mosul,route,False,True,877,5,68,0,8.1,crawled-not-indexed,المسافة بين بغداد والموصل 400 كم (4 ساعات و50 دقيقة بالسيارة),IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/iq/trip-cost/baghdad-najaf,route,False,True,902,5,1336,2,6.9,,المسافة بين بغداد والنجف الأشرف 160 كم (ساعتين و5 دقائق بالسيارة),KEEP,Receives impressions
+/jo,country-hub,True,False,827,6,0,0,,noindex,حاسبات المملكة الأردنية الهاشمية: الضريبة والوقود والرواتب,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/jo/trip-cost/amman-aqaba,route,False,True,851,5,75,0,7.9,,المسافة بين عَمّان والعقبة 330 كم (4 ساعات) وتكلفة البنزين,KEEP,Receives impressions
+/jo/trip-cost/amman-deadsea,route,False,True,867,5,72,0,6.4,,المسافة بين عَمّان والبحر الميت 55 كم (45 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/jo/trip-cost/amman-irbid,route,False,True,846,5,536,0,7.4,,المسافة بين عَمّان وإربد 85 كم (ساعة و5 دقائق) وتكلفة البنزين,KEEP,Receives impressions
+/jo/trip-cost/amman-karak,route,False,True,849,5,483,0,7.2,,المسافة بين عَمّان والكرك 125 كم (ساعة و40 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/jo/trip-cost/amman-zarqa,route,False,True,839,5,330,0,7.5,,المسافة بين عَمّان والزرقاء 25 كم (20 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/jo/vat-calculator,country-calculator,False,True,962,13,56,0,14.1,,حاسبة ضريبة المبيعات العامة 16% في الأردن | لِسيارتك,KEEP,Receives impressions
+/km,country-hub,True,False,683,5,0,0,,noindex,حاسبات الاتحاد القمري (جزر القمر): الضريبة والوقود والرواتب,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/km/trip-cost/moroni-airport,route,False,True,1004,5,0,0,,,المسافة بين موروني ومطار الأمير سعيد إبراهيم الدولي (هاهايا) 20 كم,REVIEW (possible REMOVE),0 impressions in 14 days while comparable routes get thousands; decide with 90-day data
+/km/trip-cost/moroni-foumbouni,route,False,True,884,5,0,0,,,المسافة بين موروني وفومبوني (الجنوب) 50 كم (35 دقيقة بالسيارة),REVIEW (possible REMOVE),0 impressions in 14 days while comparable routes get thousands; decide with 90-day data
+/km/trip-cost/moroni-mbeni,route,False,True,884,5,0,0,,,المسافة بين موروني ومبيني (الشرق) 35 كم (25 دقيقة) وتكلفة البنزين,REVIEW (possible REMOVE),0 impressions in 14 days while comparable routes get thousands; decide with 90-day data
+/km/trip-cost/moroni-mitsamiouli,route,False,True,948,5,0,0,,,المسافة بين موروني (القمر الكبرى) وميتساميولي (الشمال) 40 كم,REVIEW (possible REMOVE),0 impressions in 14 days while comparable routes get thousands; decide with 90-day data
+/km/trip-cost/mutsamudu-domoni,route,False,True,876,5,0,0,,,المسافة بين موتسامودو (أنجوان) ودوموني 30 كم (ساعة بالسيارة),REVIEW (possible REMOVE),0 impressions in 14 days while comparable routes get thousands; decide with 90-day data
+/kw,country-hub,True,False,806,7,7,0,31.7,,حاسبات الكويت: الضريبة والوقود والرواتب | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/kw/fuel-cost,country-calculator,False,True,1363,15,1025,5,7.4,,سعر البنزين في الكويت اليوم: 91 بـ 85 فلساً (نوفمبر 2026),KEEP,Receives impressions
+/kw/trip-cost/kuwait-abdali,route,False,True,960,6,29,0,7.1,,كم تبعد العبدلي (الحدود الشمالية) عن مدينة الكويت؟ 95 كم بالسيارة,KEEP,Receives impressions
+/kw/trip-cost/kuwait-ahmadi,route,False,True,881,6,36,0,7.1,,كم تبعد الأحمدي عن مدينة الكويت؟ 38 كم، بنزين 0.26 دينار,KEEP,Receives impressions
+/kw/trip-cost/kuwait-jahra,route,False,True,881,6,32,0,7.9,,كم تبعد الجهراء عن مدينة الكويت؟ 32 كم، بنزين 0.22 دينار,KEEP,Receives impressions
+/kw/trip-cost/kuwait-nuwaiseeb,route,False,True,964,6,29,1,6.1,,كم تبعد النويصيب (الحدود السعودية) عن مدينة الكويت؟ 105 كم,KEEP,Receives impressions
+/kw/trip-cost/kuwait-salmi,route,False,True,959,6,38,0,7.2,,كم تبعد السالمي (الحدود الغربية) عن مدينة الكويت؟ 125 كم بالسيارة,KEEP,Receives impressions
+/kw/vat-calculator,country-calculator,False,True,998,13,74,0,7.4,,هل توجد ضريبة القيمة المضافة في الكويت؟ حاسبة وشرح,KEEP,Receives impressions
+/lb,country-hub,True,False,821,6,0,0,,noindex,حاسبات الجمهورية اللبنانية: الضريبة والوقود والرواتب,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/lb/trip-cost/beirut-byblos,route,False,True,830,5,11,0,7.2,crawled-not-indexed,المسافة بين بيروت وجبيل 40 كم (35 دقيقة) وتكلفة البنزين,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/lb/trip-cost/beirut-sidon,route,False,True,830,5,159,0,7.6,,المسافة بين بيروت وصيدا 45 كم (35 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/lb/trip-cost/beirut-tripoli,route,False,True,836,5,109,0,8.8,,المسافة بين بيروت وطرابلس 80 كم (ساعة و5 دقائق) وتكلفة البنزين,KEEP,Receives impressions
+/lb/trip-cost/beirut-tyre,route,False,True,836,5,98,0,5.9,,المسافة بين بيروت وصور 80 كم (ساعة و5 دقائق) وتكلفة البنزين,KEEP,Receives impressions
+/lb/trip-cost/beirut-zahle,route,False,True,869,5,100,0,5.8,,المسافة بين بيروت وزحلة (البقاع) 55 كم (45 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/lb/vat-calculator,country-calculator,False,True,961,13,54,2,5.5,,حاسبة ضريبة القيمة المضافة 11% في لبنان TVA | لِسيارتك,KEEP,Receives impressions
+/ly,country-hub,True,False,653,5,0,0,,noindex,حاسبات دولة ليبيا: الضريبة والوقود والرواتب | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/ly/trip-cost/benghazi-tobruk,route,False,True,848,5,445,0,6.7,,المسافة بين بنغازي وطبرق 470 كم (5 ساعات و5 دقائق) وتكلفة البنزين,KEEP,Receives impressions
+/ly/trip-cost/tripoli-benghazi,route,False,True,862,5,506,0,7.5,,المسافة بين طرابلس وبنغازي 1000 كم (10 ساعات و25 دقيقة بالسيارة),KEEP,Receives impressions
+/ly/trip-cost/tripoli-misrata,route,False,True,844,5,582,2,6.1,,المسافة بين طرابلس ومصراتة 210 كم (ساعتين و15 دقيقة بالسيارة),KEEP,Receives impressions
+/ly/trip-cost/tripoli-sirte,route,False,True,847,5,340,0,6.7,,المسافة بين طرابلس وسرت 450 كم (4 ساعات و45 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ly/trip-cost/tripoli-zawiya,route,False,True,822,5,28,0,4.7,crawled-not-indexed,المسافة بين طرابلس والزاوية 45 كم (30 دقيقة) وتكلفة البنزين,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/ma,country-hub,True,False,840,19,0,0,,noindex,حاسبات المملكة المغربية: الضريبة والوقود والرواتب | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/ma/trip-cost/casablanca-agadir,route,False,True,725,12,252,0,8.0,,المسافة بين الدار البيضاء وأكادير 462 كم | لِسيارتك,KEEP,Receives impressions
+/ma/trip-cost/casablanca-el-jadida,route,False,True,712,10,496,0,8.7,,المسافة بين الدار البيضاء والجديدة 101 كم | لِسيارتك,KEEP,Receives impressions
+/ma/trip-cost/casablanca-fes,route,False,True,720,16,161,1,8.2,,المسافة بين الدار البيضاء وفاس 294 كم | لِسيارتك,KEEP,Receives impressions
+/ma/trip-cost/casablanca-marrakech,route,False,True,721,16,62,0,10.0,,المسافة بين الدار البيضاء ومراكش 240 كم | لِسيارتك,KEEP,Receives impressions
+/ma/trip-cost/casablanca-rabat,route,False,True,709,16,381,0,8.6,,المسافة بين الدار البيضاء والرباط 87 كم (ساعة و10 دقائق بالسيارة),KEEP,Receives impressions
+/ma/trip-cost/casablanca-tangier,route,False,True,726,15,143,0,9.9,,المسافة بين الدار البيضاء وطنجة 340 كم | لِسيارتك,KEEP,Receives impressions
+/ma/trip-cost/fes-meknes,route,False,True,667,12,132,0,10.1,,المسافة بين فاس ومكناس 66 كم (50 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ma/trip-cost/fes-tangier,route,False,True,691,13,56,0,8.6,,المسافة بين فاس وطنجة 398 كم (4 ساعات و30 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ma/trip-cost/laayoune-dakhla,route,False,True,694,7,552,0,7.6,,المسافة بين العيون والداخلة 540 كم (7 ساعات و5 دقائق بالسيارة),KEEP,Receives impressions
+/ma/trip-cost/marrakech-agadir,route,False,True,689,14,195,0,9.0,,المسافة بين مراكش وأكادير 260 كم (4 ساعات و10 دقائق بالسيارة),KEEP,Receives impressions
+/ma/trip-cost/marrakech-essaouira,route,False,True,689,11,68,0,9.5,,المسافة بين مراكش والصويرة 185 كم (ساعتين و40 دقيقة بالسيارة),KEEP,Receives impressions
+/ma/trip-cost/marrakech-fes,route,False,True,694,16,10,0,13.1,,المسافة بين مراكش وفاس 523 كم (5 ساعات و50 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ma/trip-cost/marrakech-ouarzazate,route,False,True,686,12,257,0,6.9,,المسافة بين مراكش وورزازات 195 كم (3 ساعات و45 دقيقة بالسيارة),KEEP,Receives impressions
+/ma/trip-cost/oujda-fes,route,False,True,696,12,84,0,9.4,,المسافة بين وجدة وفاس 328 كم (3 ساعات و40 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ma/trip-cost/rabat-fes,route,False,True,691,12,55,0,9.2,,المسافة بين الرباط وفاس 200 كم (ساعتين و20 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ma/trip-cost/rabat-marrakech,route,False,True,689,15,122,1,8.7,,المسافة بين الرباط ومراكش 320 كم (3 ساعات و40 دقيقة بالسيارة),KEEP,Receives impressions
+/ma/trip-cost/rabat-tangier,route,False,True,690,13,55,0,9.3,,المسافة بين الرباط وطنجة 245 كم (ساعتين و50 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ma/trip-cost/tangier-tetouan,route,False,True,679,12,387,0,9.2,,المسافة بين طنجة وتطوان 61 كم (ساعة و5 دقائق) وتكلفة البنزين,KEEP,Receives impressions
+/ma/vat-calculator,country-calculator,False,True,982,13,11,0,10.7,,حاسبة الضريبة على القيمة المضافة 20% في المغرب TVA,KEEP,Receives impressions
+/methodology,static,False,True,468,372,1,0,71.0,,المنهجية العلمية والشفافية وتحديث البيانات | لِسيارتك,KEEP,Essential/trust page
+/mr,country-hub,True,False,665,5,0,0,,noindex,حاسبات الجمهورية الإسلامية الموريتانية: الضريبة والوقود والرواتب,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/mr/trip-cost/nouakchott-atar,route,False,True,888,5,115,0,5.0,,المسافة بين نواكشوط وأطار (آدرار) 440 كم | لِسيارتك,KEEP,Receives impressions
+/mr/trip-cost/nouakchott-kaedi,route,False,True,852,5,71,3,5.7,,المسافة بين نواكشوط وكيهيدي 430 كم (5 ساعات و40 دقيقة بالسيارة),KEEP,Receives impressions
+/mr/trip-cost/nouakchott-kiffa,route,False,True,851,5,90,1,4.3,,المسافة بين نواكشوط وكيفه 600 كم (7 ساعات و45 دقيقة بالسيارة),KEEP,Receives impressions
+/mr/trip-cost/nouakchott-nouadhibou,route,False,True,844,5,71,0,5.7,,المسافة بين نواكشوط ونواذيبو 470 كم (6 ساعات) وتكلفة البنزين,KEEP,Receives impressions
+/mr/trip-cost/nouakchott-rosso,route,False,True,916,5,26,0,4.8,,المسافة بين نواكشوط وروصو (الحدود الجنوبية) 205 كم,KEEP,Receives impressions
+/om,country-hub,True,False,903,10,0,0,,noindex,حاسبات سلطنة عُمان: الضريبة والوقود والرواتب | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/om/fuel-cost,country-calculator,False,True,1680,19,531,0,7.5,,سعر البنزين في سلطنة عمان اليوم: 91 بـ 229 بيسة (ديسمبر 2026),KEEP,Receives impressions
+/om/trip-cost/muscat-haima,route,False,True,908,8,213,0,6.4,,كم تبعد هيماء عن مسقط؟ 525 كم، بنزين 9.62 ريال | لِسيارتك,KEEP,Receives impressions
+/om/trip-cost/muscat-ibri,route,False,True,904,9,408,2,6.0,,كم تبعد عبري عن مسقط؟ 290 كم (3 ساعات و10 دقائق)، بنزين 5.31 ريال,KEEP,Receives impressions
+/om/trip-cost/muscat-nizwa,route,False,True,896,9,202,0,6.1,,كم تبعد نزوى عن مسقط؟ 160 كم (ساعة و50 دقيقة)، بنزين 2.93 ريال,KEEP,Receives impressions
+/om/trip-cost/muscat-salalah,route,False,True,912,9,32,0,7.1,,كم تبعد صلالة عن مسقط؟ 1000 كم (11 ساعة)، بنزين 18 ريال,KEEP,Receives impressions
+/om/trip-cost/muscat-samail,route,False,True,882,8,274,0,7.0,,كم تبعد سمائل عن مسقط؟ 74 كم (55 دقيقة)، بنزين 1.36 ريال,KEEP,Receives impressions
+/om/trip-cost/muscat-sohar,route,False,True,903,9,569,2,6.6,,كم تبعد صحار عن مسقط؟ 210 كم (ساعتين و25 دقيقة)، بنزين 3.85 ريال,KEEP,Receives impressions
+/om/trip-cost/muscat-sur,route,False,True,904,9,315,0,6.3,,كم تبعد صور عن مسقط؟ 205 كم (ساعتين و30 دقيقة)، بنزين 3.76 ريال,KEEP,Receives impressions
+/om/trip-cost/salalah-taqah,route,False,True,882,8,5,0,4.8,discovered-not-indexed,كم تبعد طاقة عن صلالة؟ 37 كم (30 دقيقة)، بنزين 0.68 ريال,KEEP (wait),"Discovered, not crawled yet"
+/om/vat-calculator,country-calculator,False,True,996,13,34,0,8.3,,حاسبة ضريبة القيمة المضافة 5% في سلطنة عُمان | لِسيارتك,KEEP,Receives impressions
+/privacy,static,False,True,245,372,0,0,,,سياسة الخصوصية وحماية البيانات | لِسيارتك,KEEP,Essential/trust page
+/ps,country-hub,True,False,653,5,0,0,,noindex,حاسبات دولة فلسطين: الضريبة والوقود والرواتب | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/ps/trip-cost/ramallah-hebron,route,False,True,900,5,286,1,5.4,,المسافة بين رام الله والخليل 55 كم (ساعة) وتكلفة البنزين,KEEP,Receives impressions
+/ps/trip-cost/ramallah-jenin,route,False,True,900,5,205,1,4.9,,المسافة بين رام الله وجنين 75 كم (50 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ps/trip-cost/ramallah-jericho,route,False,True,899,5,129,0,5.0,,المسافة بين رام الله وأريحا 38 كم (40 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ps/trip-cost/ramallah-jerusalem,route,False,True,900,5,46,0,8.6,,المسافة بين رام الله والقدس 18 كم (10 دقائق) وتكلفة البنزين,KEEP,Receives impressions
+/ps/trip-cost/ramallah-nablus,route,False,True,901,5,151,0,5.5,,المسافة بين رام الله ونابلس 45 كم (50 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/qa,country-hub,True,False,787,8,0,0,,noindex,حاسبات قطر: الضريبة والوقود والرواتب | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/qa/fuel-cost,country-calculator,False,True,1295,16,4,0,5.5,,سعر البنزين في قطر اليوم: 91 بـ 2.05 ريال (ديسمبر 2026),KEEP,Receives impressions
+/qa/trip-cost/doha-abusamra,route,False,True,947,6,9,0,6.2,crawled-not-indexed,كم تبعد أبو سمرة (المنفذ الحدودي) عن الدوحة؟ 95 كم، بنزين 16 ريال,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/qa/trip-cost/doha-alkhor,route,False,True,841,7,4,0,8.8,crawled-not-indexed,كم تبعد الخور عن الدوحة؟ 50 كم (35 دقيقة)، بنزين 8.20 ريال,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/qa/trip-cost/doha-alruwais,route,False,True,921,7,6,0,4.3,crawled-not-indexed,كم تبعد الرويس (شمال قطر) عن الدوحة؟ 110 كم، بنزين 18 ريال,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/qa/trip-cost/doha-alwakrah,route,False,True,843,7,2,0,8.5,crawled-not-indexed,كم تبعد الوكرة عن الدوحة؟ 20 كم (20 دقيقة)، بنزين 3.28 ريال,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/qa/trip-cost/doha-dukhan,route,False,True,908,7,4,0,9.0,,كم تبعد دخان (الساحل الغربي) عن الدوحة؟ 80 كم، بنزين 13 ريال,KEEP,Receives impressions
+/qa/trip-cost/doha-mesaieed,route,False,True,844,7,1,0,5.0,,كم تبعد مسيعيد عن الدوحة؟ 45 كم (40 دقيقة)، بنزين 7.38 ريال,KEEP,Receives impressions
+/qa/vat-calculator,country-calculator,False,True,926,13,9,0,8.3,,هل توجد ضريبة القيمة المضافة في قطر؟ حاسبة وشرح | لِسيارتك,KEEP,Receives impressions
+/sa,country-hub,False,True,1564,372,42,0,9.5,,حاسبات المملكة العربية السعودية: الضريبة والوقود والرواتب,KEEP,Receives impressions
+/sa/electricity-bill,country-calculator,False,True,941,5,2,0,4.0,,حساب فاتورة الكهرباء في السعودية وشرائح الاستهلاك | لِسيارتك,KEEP,Receives impressions
+/sa/end-of-service-reward,country-calculator,False,True,1241,3,0,0,,,حاسبة نهاية الخدمة في السعودية: حساب المكافأة (المادة 84 و85),IMPROVE,"High-demand query (""حساب نهاية الخدمة""), 0 impressions and only 3 internal links: links added from guide; check indexing"
+/sa/fuel-cost,country-calculator,False,True,1458,106,525,0,20.9,,سعر البنزين في السعودية اليوم: 91 بـ 2.18 ريال (نوفمبر 2026),IMPROVE,"Position ~21 for broad Saudi fuel queries (""لتر البنزين في السعودية"", ""تسعيرة البنزين""): deepen content, monthly freshness"
+/sa/trip-cost/abha-baha,route,False,True,915,12,770,0,8.1,,كم تبعد الباحة عن أبها؟ 330 كم (4 ساعات و5 دقائق)، بنزين 58 ريال,KEEP,Receives impressions
+/sa/trip-cost/abha-bisha,route,False,True,910,15,1371,1,6.9,,كم تبعد بيشة عن أبها؟ 258 كم (3 ساعات و15 دقيقة)، بنزين 45 ريال,KEEP,Receives impressions
+/sa/trip-cost/abha-khamis-mushait,route,False,True,925,11,0,0,,discovered-not-indexed,كم تبعد خميس مشيط عن أبها؟ 30 كم (30 دقيقة)، بنزين 5.23 ريال,KEEP (wait),"Discovered, not crawled yet"
+/sa/trip-cost/abha-namas,route,False,True,902,11,0,0,,,كم تبعد النماص عن أبها؟ 144 كم (ساعة و45 دقيقة)، بنزين 25 ريال,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/sa/trip-cost/abha-taif,route,False,True,912,16,8,0,8.1,,كم تبعد الطائف عن أبها؟ 546 كم (6 ساعات و30 دقيقة)، بنزين 95 ريال,KEEP,Receives impressions
+/sa/trip-cost/ahsa-kharj,route,False,True,909,12,248,0,6.1,,كم تبعد الخرج عن الأحساء؟ 358 كم، بنزين 62 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/ahsa-nairyah,route,False,True,907,11,41,2,3.8,,كم تبعد النعيرية عن الأحساء؟ 299 كم، بنزين 52 ريال,KEEP,Receives impressions
+/sa/trip-cost/bisha-khamis-mushait,route,False,True,955,8,518,0,6.9,,كم تبعد خميس مشيط عن بيشة؟ 227 كم، بنزين 40 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/buraidah-rass,route,False,True,895,4,836,1,6.3,,كم تبعد الرس عن بريدة؟ 90 كم (ساعة و5 دقائق)، بنزين 16 ريال,KEEP,Receives impressions
+/sa/trip-cost/dammam-abqaiq,route,False,True,884,19,780,0,7.9,,كم تبعد بقيق عن الدمام؟ 84 كم (ساعة)، بنزين 15 ريال,KEEP,Receives impressions
+/sa/trip-cost/dammam-ahsa,route,False,True,899,15,213,0,7.1,,كم تبعد الأحساء عن الدمام؟ 150 كم (ساعة و45 دقيقة)، بنزين 26 ريال,KEEP,Receives impressions
+/sa/trip-cost/dammam-baha,route,False,True,919,15,138,2,10.8,,كم تبعد الباحة عن الدمام؟ 1316 كم، بنزين 230 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/dammam-bisha,route,False,True,926,20,42,0,6.3,crawled-not-indexed,كم تبعد بيشة عن الدمام؟ 1118 كم، بنزين 195 ريال | لِسيارتك,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/sa/trip-cost/dammam-hafar-albatin,route,False,True,946,18,105,0,6.7,,كم تبعد حفر الباطن عن الدمام؟ 484 كم، بنزين 84 ريال,KEEP,Receives impressions
+/sa/trip-cost/dammam-jubail,route,False,True,885,13,10,0,6.8,,كم تبعد الجبيل عن الدمام؟ 87 كم (ساعة)، بنزين 15 ريال,KEEP,Receives impressions
+/sa/trip-cost/dammam-khafji,route,False,True,910,12,767,0,8.3,,كم تبعد الخفجي عن الدمام؟ 297 كم، بنزين 52 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/dammam-khobar,route,False,True,886,17,8,0,6.2,,كم تبعد الخبر عن الدمام؟ 29 كم (25 دقيقة)، بنزين 5.06 ريال,KEEP,Receives impressions
+/sa/trip-cost/dammam-nairyah,route,False,True,907,18,1197,0,8.6,,كم تبعد النعيرية عن الدمام؟ 210 كم، بنزين 37 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/hail-qassim,route,False,True,953,9,183,0,5.6,,كم تبعد القصيم (بريدة) عن حائل؟ 267 كم، بنزين 47 ريال,KEEP,Receives impressions
+/sa/trip-cost/hail-tabuk,route,False,True,927,11,136,0,5.4,,كم تبعد تبوك عن حائل؟ 674 كم (8 ساعات و5 دقائق)، بنزين 118 ريال,KEEP,Receives impressions
+/sa/trip-cost/jeddah-airport-madinah,route,False,True,1050,15,52,0,16.6,,كم تبعد المدينة المنورة عن مطار جدة الدولي؟ 399 كم، بنزين 70 ريال,KEEP,Receives impressions
+/sa/trip-cost/jeddah-baha,route,False,True,908,13,481,0,6.7,,كم تبعد الباحة عن جدة؟ 383 كم (4 ساعات و30 دقيقة)، بنزين 67 ريال,KEEP,Receives impressions
+/sa/trip-cost/jeddah-lith,route,False,True,907,10,13,0,6.8,,كم تبعد الليث عن جدة؟ 207 كم (ساعتين و25 دقيقة)، بنزين 36 ريال,KEEP,Receives impressions
+/sa/trip-cost/jeddah-madinah,route,False,True,962,20,5,0,4.8,,كم تبعد المدينة المنورة عن جدة؟ 420 كم، بنزين 73 ريال,KEEP,Receives impressions
+/sa/trip-cost/jeddah-makkah,route,False,True,944,15,15,0,16.2,,كم تبعد مكة المكرمة عن جدة؟ 83 كم (ساعة)، بنزين 14 ريال,KEEP,Receives impressions
+/sa/trip-cost/jeddah-rabigh,route,False,True,901,7,42,0,6.4,,كم تبعد رابغ عن جدة؟ 161 كم (ساعة و50 دقيقة)، بنزين 28 ريال,KEEP,Receives impressions
+/sa/trip-cost/jeddah-taif,route,False,True,907,15,16,0,7.7,,كم تبعد الطائف عن جدة؟ 165 كم (ساعتين و5 دقائق)، بنزين 29 ريال,KEEP,Receives impressions
+/sa/trip-cost/jeddah-umluj,route,False,True,913,8,17,0,6.8,,كم تبعد أملج عن جدة؟ 482 كم (5 ساعات و25 دقيقة)، بنزين 84 ريال,KEEP,Receives impressions
+/sa/trip-cost/jeddah-yanbu,route,False,True,913,8,41,0,6.6,,كم تبعد ينبع عن جدة؟ 336 كم (3 ساعات و45 دقيقة)، بنزين 59 ريال,KEEP,Receives impressions
+/sa/trip-cost/khafji-kuwait,route,False,True,931,6,960,0,7.8,,كم تبعد الخفجي عن مدينة الكويت؟ 123 كم، بنزين 21 ريال,KEEP,Receives impressions
+/sa/trip-cost/kharj-muzahmiyah,route,False,True,900,11,111,0,7.1,,كم تبعد المزاحمية عن الخرج؟ 135 كم، بنزين 24 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/khobar-abqaiq,route,False,True,889,7,50,0,5.7,,كم تبعد بقيق عن الخبر؟ 84 كم (ساعة)، بنزين 15 ريال,KEEP,Receives impressions
+/sa/trip-cost/khobar-ahsa,route,False,True,899,14,1129,0,8.0,,كم تبعد الخبر عن الأحساء؟ 153 كم (ساعة و45 دقيقة)، بنزين 27 ريال,KEEP,Receives impressions
+/sa/trip-cost/khobar-jubail,route,False,True,894,9,792,1,6.3,,كم تبعد الجبيل عن الخبر؟ 105 كم (ساعة و10 دقائق)، بنزين 18 ريال,KEEP,Receives impressions
+/sa/trip-cost/khobar-nairyah,route,False,True,910,8,99,0,6.1,,كم تبعد النعيرية عن الخبر؟ 235 كم، بنزين 41 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/madinah-airport-makkah,route,False,True,1069,14,1,0,1.0,crawled-not-indexed,كم تبعد مكة المكرمة عن مطار المدينة المنورة الدولي؟ 456 كم,IMPROVE,"Google crawled but did not index (low perceived value): add original, page-specific content"
+/sa/trip-cost/madinah-airport-masjid-nabawi,route,False,True,1055,6,8,0,9.1,,كم تبعد المسجد النبوي عن مطار المدينة المنورة الدولي؟ 18.7 كم,KEEP,Receives impressions
+/sa/trip-cost/madinah-alula,route,False,True,954,14,150,0,5.0,,كم تبعد العلا عن المدينة المنورة؟ 339 كم، بنزين 59 ريال,KEEP,Receives impressions
+/sa/trip-cost/madinah-dammam,route,False,True,955,21,102,0,6.9,,كم تبعد الدمام عن المدينة المنورة؟ 1225 كم، بنزين 214 ريال,KEEP,Receives impressions
+/sa/trip-cost/madinah-dhul-hulayfah,route,False,True,1114,6,326,2,6.9,,كم تبعد ميقات ذي الحليفة (أبيار علي) عن المسجد النبوي؟ 13.9 كم,KEEP,Receives impressions
+/sa/trip-cost/madinah-hail,route,False,True,954,19,3201,0,8.5,,كم تبعد حائل عن المدينة المنورة؟ 429 كم، بنزين 75 ريال,KEEP,Receives impressions
+/sa/trip-cost/madinah-hanakiyah,route,False,True,948,13,803,0,7.6,,كم تبعد الحناكية عن المدينة المنورة؟ 122 كم، بنزين 21 ريال,KEEP,Receives impressions
+/sa/trip-cost/madinah-qassim,route,False,True,997,15,75,0,5.2,,كم تبعد القصيم (بريدة) عن المدينة المنورة؟ 500 كم، بنزين 87 ريال,KEEP,Receives impressions
+/sa/trip-cost/madinah-tabuk,route,False,True,962,25,1131,2,9.8,,كم تبعد تبوك عن المدينة المنورة؟ 689 كم، بنزين 120 ريال,KEEP,Receives impressions
+/sa/trip-cost/madinah-taif,route,False,True,951,18,497,0,8.5,,كم تبعد الطائف عن المدينة المنورة؟ 523 كم، بنزين 91 ريال,KEEP,Receives impressions
+/sa/trip-cost/madinah-tayma,route,False,True,949,18,377,0,5.8,,كم تبعد تيماء عن المدينة المنورة؟ 426 كم (5 ساعات)، بنزين 74 ريال,KEEP,Receives impressions
+/sa/trip-cost/madinah-yanbu,route,False,True,953,15,875,2,9.4,,كم تبعد ينبع عن المدينة المنورة؟ 240 كم، بنزين 42 ريال,KEEP,Receives impressions
+/sa/trip-cost/makkah-abha,route,False,True,971,18,24,0,5.5,,كم تبعد أبها عن مكة المكرمة؟ 675 كم، بنزين 118 ريال,KEEP,Receives impressions
+/sa/trip-cost/makkah-arafat,route,False,True,1055,5,25,0,7.7,,كم تبعد عرفات عن مكة المكرمة (المسجد الحرام)؟ 22 كم (25 دقيقة),KEEP,Receives impressions
+/sa/trip-cost/makkah-dammam,route,False,True,957,24,278,0,10.1,,كم تبعد الدمام عن مكة المكرمة؟ 1278 كم، بنزين 223 ريال,KEEP,Receives impressions
+/sa/trip-cost/makkah-jeddah-airport,route,False,True,1060,13,0,0,,,كم تبعد مطار جدة الدولي عن مكة المكرمة؟ 98 كم، بنزين 17 ريال,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/sa/trip-cost/makkah-juhfah,route,False,True,1025,15,49,0,9.9,,كم تبعد ميقات الجحفة عن مكة المكرمة؟ 190 كم، بنزين 33 ريال,KEEP,Receives impressions
+/sa/trip-cost/makkah-madinah,route,False,True,987,18,8,0,3.7,,كم تبعد المدينة المنورة عن مكة المكرمة؟ 436 كم، بنزين 76 ريال,KEEP,Receives impressions
+/sa/trip-cost/makkah-mina,route,False,True,1055,6,77,0,7.7,,كم تبعد منى عن مكة المكرمة (المسجد الحرام)؟ 9 كم، بنزين 1.57 ريال,KEEP,Receives impressions
+/sa/trip-cost/makkah-muzdalifah,route,False,True,1055,4,3,0,9.3,,كم تبعد مزدلفة عن مكة المكرمة (المسجد الحرام)؟ 15 كم (25 دقيقة),KEEP,Receives impressions
+/sa/trip-cost/makkah-qarn-almanazil,route,False,True,1109,16,5,1,6.6,,كم تبعد ميقات قرن المنازل (السيل الكبير) عن مكة المكرمة؟ 83 كم,KEEP,Receives impressions
+/sa/trip-cost/makkah-taif,route,False,True,942,15,54,0,8.7,,كم تبعد الطائف عن مكة المكرمة؟ 89 كم، بنزين 16 ريال,KEEP,Receives impressions
+/sa/trip-cost/makkah-wadi-aldawasir,route,False,True,1010,16,559,0,5.7,,كم تبعد وادي الدواسر عن مكة المكرمة؟ 685 كم، بنزين 119 ريال,KEEP,Receives impressions
+/sa/trip-cost/mina-arafat,route,False,True,954,5,12,0,6.8,,كم تبعد عرفات عن منى؟ 15.6 كم (15 دقيقة)، بنزين 2.72 ريال,KEEP,Receives impressions
+/sa/trip-cost/qassim-zulfi,route,False,True,896,4,0,0,,,كم تبعد الزلفي عن بريدة؟ 101 كم (ساعة و5 دقائق)، بنزين 18 ريال,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/sa/trip-cost/riyadh-abha,route,False,True,924,20,416,0,9.5,,كم تبعد أبها عن الرياض؟ 960 كم، بنزين 167 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-afif,route,False,True,915,11,235,0,8.4,,كم تبعد عفيف عن الرياض؟ 487 كم (5 ساعات و40 دقيقة)، بنزين 85 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-aflaj,route,False,True,911,10,98,0,7.1,,كم تبعد الأفلاج عن الرياض؟ 293 كم، بنزين 51 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-ahsa,route,False,True,907,14,65,0,6.0,,كم تبعد الأحساء عن الرياض؟ 326 كم، بنزين 57 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-alula,route,False,True,926,14,950,2,8.5,,كم تبعد العلا عن الرياض؟ 1035 كم، بنزين 181 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-bisha,route,False,True,926,17,68,0,5.9,,كم تبعد بيشة عن الرياض؟ 711 كم، بنزين 124 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-dammam,route,False,True,915,26,4,0,2.0,,كم تبعد الدمام عن الرياض؟ 400 كم، بنزين 70 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-dawadmi,route,False,True,907,15,456,0,8.6,,كم تبعد الدوادمي عن الرياض؟ 316 كم، بنزين 55 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-doha,route,False,True,950,17,986,1,11.2,,كم تبعد الدوحة (قطر) عن الرياض؟ 582 كم، بنزين 102 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-hafar-albatin,route,False,True,940,9,136,0,7.4,,كم تبعد حفر الباطن عن الرياض؟ 499 كم، بنزين 87 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-hail,route,False,True,914,14,44,0,8.9,,كم تبعد حائل عن الرياض؟ 614 كم، بنزين 107 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-huraymila,route,False,True,886,9,45,0,5.8,,كم تبعد حريملاء عن الرياض؟ 88 كم (ساعة)، بنزين 15 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-jeddah,route,False,True,931,25,21,0,8.0,,كم تبعد جدة عن الرياض؟ 950 كم، بنزين 166 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-kharj,route,False,True,895,14,194,0,7.4,,كم تبعد الخرج عن الرياض؟ 95 كم (ساعة و25 دقيقة)، بنزين 17 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-khobar,route,False,True,903,15,4,0,12.3,,كم تبعد الخبر عن الرياض؟ 424 كم (4 ساعات)، بنزين 74 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-madinah,route,False,True,972,19,60,0,7.7,,كم تبعد المدينة المنورة عن الرياض؟ 826 كم، بنزين 144 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-majmaah,route,False,True,898,14,672,0,9.1,,كم تبعد المجمعة عن الرياض؟ 195 كم (ساعة و55 دقيقة)، بنزين 34 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-makkah,route,False,True,982,18,1,0,6.0,,كم تبعد مكة المكرمة عن الرياض؟ 871 كم، بنزين 152 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-muzahmiyah,route,False,True,888,12,222,0,7.3,,كم تبعد المزاحمية عن الرياض؟ 59 كم (45 دقيقة)، بنزين 10 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-qassim,route,False,True,954,19,78,0,7.8,,كم تبعد القصيم (بريدة) عن الرياض؟ 330 كم، بنزين 58 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-quwayiyah,route,False,True,899,10,0,0,,,كم تبعد القويعية عن الرياض؟ 172 كم، بنزين 30 ريال | لِسيارتك,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/sa/trip-cost/riyadh-rumah,route,False,True,901,10,126,0,5.4,,كم تبعد رماح عن الرياض؟ 127 كم (ساعة و35 دقيقة)، بنزين 22 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-shaqra,route,False,True,908,9,0,0,,,كم تبعد شقراء عن الرياض؟ 191 كم (ساعتين و10 دقائق)، بنزين 33 ريال,KEEP (watch),No impressions in 14 days; recheck with 90-day data
+/sa/trip-cost/riyadh-tabuk,route,False,True,921,16,116,0,8.0,,كم تبعد تبوك عن الرياض؟ 1351 كم، بنزين 236 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-taif,route,False,True,927,20,2082,1,8.7,,كم تبعد الطائف عن الرياض؟ 788 كم، بنزين 137 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/riyadh-wadi-aldawasir,route,False,True,948,9,107,0,5.2,,كم تبعد وادي الدواسر عن الرياض؟ 619 كم، بنزين 108 ريال,KEEP,Receives impressions
+/sa/trip-cost/riyadh-zulfi,route,False,True,901,10,29,0,8.2,,كم تبعد الزلفي عن الرياض؟ 270 كم، بنزين 47 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/tabuk-alula,route,False,True,912,17,1785,0,9.2,,كم تبعد العلا عن تبوك؟ 450 كم (5 ساعات و50 دقيقة)، بنزين 78 ريال,KEEP,Receives impressions
+/sa/trip-cost/tabuk-haql,route,False,True,910,11,748,1,9.3,,كم تبعد حقل عن تبوك؟ 229 كم (3 ساعات و15 دقيقة)، بنزين 40 ريال,KEEP,Receives impressions
+/sa/trip-cost/tabuk-khamis-mushait,route,False,True,957,18,182,1,10.8,,كم تبعد خميس مشيط عن تبوك؟ 1691 كم، بنزين 295 ريال,KEEP,Receives impressions
+/sa/trip-cost/tabuk-tayma,route,False,True,912,16,1315,0,7.6,,كم تبعد تيماء عن تبوك؟ 265 كم (3 ساعات و10 دقائق)، بنزين 46 ريال,KEEP,Receives impressions
+/sa/trip-cost/tabuk-umluj,route,False,True,903,14,839,1,8.7,,كم تبعد أملج عن تبوك؟ 509 كم (6 ساعات)، بنزين 89 ريال,KEEP,Receives impressions
+/sa/trip-cost/taif-airport-makkah,route,False,True,1025,12,24,0,25.4,,كم تبعد مكة المكرمة عن مطار الطائف الدولي؟ 113 كم، بنزين 20 ريال,KEEP,Receives impressions
+/sa/trip-cost/taif-baha,route,False,True,905,13,73,0,6.7,,كم تبعد الباحة عن الطائف؟ 218 كم، بنزين 38 ريال | لِسيارتك,KEEP,Receives impressions
+/sa/trip-cost/taif-ranyah,route,False,True,920,9,69,0,5.1,,كم تبعد رنية عن الطائف؟ 366 كم (4 ساعات و20 دقيقة)، بنزين 64 ريال,KEEP,Receives impressions
+/sa/vat-calculator,country-calculator,False,True,1397,14,0,0,,,حساب الضريبة 15% في السعودية: حاسبة القيمة المضافة,IMPROVE,"High-demand query (""حاسبة ضريبة القيمة المضافة""), 0 impressions: check indexing in URL Inspection; deepen content and links"
+/sd,country-hub,True,False,584,5,0,0,,noindex,حاسبات جمهورية السودان: الضريبة والوقود والرواتب | لِسيارتك,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/sd/trip-cost/khartoum-atbara,route,False,True,684,5,1030,2,7.1,,المسافة بين الخرطوم وعطبرة 310 كم (3 ساعات و25 دقيقة بالسيارة),KEEP,Receives impressions
+/sd/trip-cost/khartoum-kassala,route,False,True,690,5,260,2,5.0,,المسافة بين الخرطوم وكسلا 600 كم (7 ساعات و5 دقائق بالسيارة),KEEP,Receives impressions
+/sd/trip-cost/khartoum-kosti,route,False,True,683,5,353,3,4.5,,المسافة بين الخرطوم وكوستي 320 كم (3 ساعات و35 دقيقة بالسيارة),KEEP,Receives impressions
+/sd/trip-cost/khartoum-portsudan,route,False,True,703,5,680,1,7.2,,المسافة بين الخرطوم وبورتسودان 800 كم | لِسيارتك,KEEP,Receives impressions
+/sd/trip-cost/khartoum-wadmadani,route,False,True,711,5,537,1,7.6,,المسافة بين الخرطوم وود مدني 180 كم (ساعتين و10 دقائق بالسيارة),KEEP,Receives impressions
+/so,country-hub,True,False,467,0,0,0,,noindex,حاسبات جمهورية الصومال الفيدرالية: الضريبة والوقود والرواتب,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/sources,static,False,True,981,372,0,0,,,المصادر والجهات الرسمية المعتمدة | لِسيارتك,KEEP,Essential/trust page
+/sy,country-hub,True,False,669,5,0,0,,noindex,حاسبات الجمهورية العربية السورية: الضريبة والوقود والرواتب,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/sy/trip-cost/damascus-aleppo,route,False,True,860,6,1150,0,7.5,,المسافة بين دمشق وحلب 355 كم (4 ساعات و10 دقائق) وتكلفة البنزين,KEEP,Receives impressions
+/sy/trip-cost/damascus-daraa,route,False,True,846,5,740,0,7.1,,المسافة بين دمشق ودرعا 105 كم (ساعة و20 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/sy/trip-cost/damascus-homs,route,False,True,849,5,1036,2,8.2,,المسافة بين دمشق وحمص 160 كم (ساعة و55 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/sy/trip-cost/damascus-latakia,route,False,True,863,6,979,1,7.9,,المسافة بين دمشق واللاذقية 345 كم (4 ساعات و5 دقائق بالسيارة),KEEP,Receives impressions
+/sy/trip-cost/homs-hama,route,False,True,835,5,668,2,8.0,,المسافة بين حمص وحماة 45 كم (35 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/terms,static,False,True,118,372,0,0,,redirect,شروط الاستخدام وإخلاء المسؤولية | لِسيارتك,KEEP,Essential/trust page
+/tn,country-hub,True,False,837,6,0,0,,noindex,حاسبات الجمهورية التونسية: الضريبة والوقود والرواتب,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/tn/trip-cost/tunis-bizerte,route,False,True,882,5,120,0,5.7,,المسافة بين تونس العاصمة وبنزرت 65 كم (50 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/tn/trip-cost/tunis-gabes,route,False,True,907,5,190,2,6.9,,المسافة بين تونس العاصمة وقابس 400 كم | لِسيارتك,KEEP,Receives impressions
+/tn/trip-cost/tunis-kairouan,route,False,True,902,5,291,0,7.2,,المسافة بين تونس العاصمة والقيروان 160 كم | لِسيارتك,KEEP,Receives impressions
+/tn/trip-cost/tunis-sfax,route,False,True,902,5,418,0,7.6,,المسافة بين تونس العاصمة وصفاقس 270 كم | لِسيارتك,KEEP,Receives impressions
+/tn/trip-cost/tunis-sousse,route,False,True,895,5,512,0,7.2,,المسافة بين تونس العاصمة وسوسة 145 كم (ساعة و50 دقيقة بالسيارة),KEEP,Receives impressions
+/tn/vat-calculator,country-calculator,False,True,1007,13,6,0,5.5,,حاسبة الأداء على القيمة المضافة 19% في تونس TVA | لِسيارتك,KEEP,Receives impressions
+/ye,country-hub,True,False,582,5,0,0,,noindex,حاسبات الجمهورية اليمنية: الضريبة والوقود والرواتب,KEEP (noindex),"Thin navigation hub; noindexed on purpose, stays crawlable for links"
+/ye/trip-cost/aden-mukalla,route,False,True,726,5,383,0,7.8,,المسافة بين عدن والمكلا (حضرموت) 620 كم | لِسيارتك,KEEP,Receives impressions
+/ye/trip-cost/aden-taiz,route,False,True,687,5,167,4,5.5,,المسافة بين عدن وتعز 180 كم (ساعتين و40 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ye/trip-cost/sanaa-aden,route,False,True,694,5,622,1,6.0,,المسافة بين صنعاء وعدن 360 كم (4 ساعات و25 دقيقة) وتكلفة البنزين,KEEP,Receives impressions
+/ye/trip-cost/sanaa-hodeidah,route,False,True,689,5,551,4,6.6,,المسافة بين صنعاء والحديدة 225 كم (3 ساعات و35 دقيقة بالسيارة),KEEP,Receives impressions
+/ye/trip-cost/sanaa-taiz,route,False,True,689,5,337,1,5.5,,المسافة بين صنعاء وتعز 260 كم (3 ساعات و50 دقيقة) وتكلفة البنزين,KEEP,Receives impressions

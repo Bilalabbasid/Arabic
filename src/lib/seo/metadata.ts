@@ -265,14 +265,8 @@ export function generateWebSiteSchema() {
     alternateName: ['Lsayartk', 'lsayartk.com', 'منصة لِسيارتك', 'حاسبات لِسيارتك'],
     url: SITE_URL,
     inLanguage: 'ar',
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: `${SITE_URL}/calculators/?q={search_term_string}`,
-      },
-      'query-input': 'required name=search_term_string',
-    },
+    // No SearchAction: the site has no search results page (/calculators ignores ?q=), and Google
+    // retired the sitelinks search box it was for.
   };
 }
 

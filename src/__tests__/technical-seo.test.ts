@@ -51,12 +51,11 @@ describe('Phase 9: Technical SEO Verification', () => {
     }
   });
 
-  it('generateWebSiteSchema conforms to Google SearchAction standard', () => {
+  it('generateWebSiteSchema names the site and declares no search page that does not exist', () => {
     const schema = generateWebSiteSchema();
     expect(schema['@type']).toBe('WebSite');
     expect(schema.url).toBe(SITE_URL);
-    expect(schema.potentialAction['@type']).toBe('SearchAction');
-    expect(schema.potentialAction.target.urlTemplate).toContain(SITE_URL);
+    expect((schema as Record<string, unknown>).potentialAction).toBeUndefined();
   });
 
   it('generateOrganizationSchema conforms to publisher guidelines', () => {
