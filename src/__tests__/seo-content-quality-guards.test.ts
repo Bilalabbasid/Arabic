@@ -69,8 +69,8 @@ describe('SEO Content Quality & Programmatic Guards', () => {
     }
   });
 
-  it('Minimum words: all 14 guides must have >= 800 words (test)', () => {
-    expect(GUIDES.length).toBe(14);
+  it('Minimum words: all 16 guides must have >= 800 words (test)', () => {
+    expect(GUIDES.length).toBe(16);
     for (const g of GUIDES) {
       const text = [
         g.titleAr,
