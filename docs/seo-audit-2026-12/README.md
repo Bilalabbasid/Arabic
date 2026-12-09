@@ -2,7 +2,7 @@
 
 Full URL list with metrics and the proposed action for every page: [url-inventory.csv](url-inventory.csv).
 
-**Data used:** the static build (every page), the sitemap, Search Console Performance exports for 26 Nov–2 Dec and 1–7 Dec 2026 (pages and top 1,000 queries), and the Search Console coverage drilldowns of 9 Dec. **Not yet available:** a 90-day Pages export, so "zero impressions" below means zero in those 14 days. Google Analytics was not connected.
+**Data used:** the static build (every page), the sitemap, Search Console Performance for the last 3 months (to 7 Dec 2026: 134 clicks, 98,169 impressions, 338 URLs) and the two 7-day exports, plus the coverage drilldowns of 9 Dec. Google Analytics was not connected.
 
 ## 1. URLs audited
 
@@ -19,27 +19,31 @@ Full URL list with metrics and the proposed action for every page: [url-inventor
 
 Sitemap: 343 URLs, all of them real indexable pages; no noindexed page is in it. Old URLs (car-fuel-cost, /pages/…, retired shop URLs, old country calculator URLs) redirect (301) or return 410.
 
-## 2. Pages with zero impressions (14 days)
+## 2. Pages with zero impressions (90 days)
 
-39 of 345 indexable pages. Most have a clear reason:
+22 of 345 indexable pages had no impressions in the last 3 months:
 
-- 7 static/legal pages (About, Privacy, Terms, Changelog, Sources, Guides index, Search Console verification file): normal.
-- 5 category hubs and 4 articles: navigation pages, or published/discovered recently.
-- 2 articles published 9 Dec.
-- **4 high-demand country calculators: /sa/vat-calculator, /ae/vat-calculator, /sa/end-of-service-reward, /ae/end-of-service-reward.** These target searches with thousands of monthly queries, so zero impressions points to an indexing or quality problem, not a lack of demand.
-- 6 routes in Comoros and Djibouti, 5 other Saudi routes, and 3 calculators (BMI, fuel-prices, Ramadan countdown).
+- **Published or discovered recently (8):** the two 9-Dec articles, the AC-sizing guide and the dates-time category (discovered, not crawled yet), and four Saudi routes added in late November.
+- **Navigation and static pages (7):** Changelog, Guides index, Terms, and the finance, health and tax category hubs.
+- **Calculators (3):** BMI, net salary (crawled, not indexed) and weighted percentage.
+- **/ae/end-of-service-reward:** zero on a high-demand query, so check its indexing.
+- **Comoros routes (5):** /km/trip-cost/moroni-airport, moroni-foumbouni, moroni-mbeni, moroni-mitsamiouli and mutsamudu-domoni. No impressions at all, while routes in every other country get some.
+
+A further 65 indexable pages had under 20 impressions and no clicks. Most are small-town routes, legal pages and general calculators; see the CSV.
+
+The Saudi VAT and end-of-service pages are indexed but rank very deep: /sa/vat-calculator at position 62 (86 impressions) and /sa/end-of-service-reward at position 92 (27 impressions).
 
 ## 3. Proposed actions
 
 | Action | Pages | What |
 |---|---|---|
-| KEEP | 287 | Receive impressions or have a clear purpose |
+| KEEP | 295 | Receive impressions or have a clear purpose |
 | KEEP (noindex) | 29 | 19 thin country hubs and 10 category hubs, noindexed on purpose; they stay crawlable for their links |
-| KEEP (new / wait / watch) | 20 | Too new, not crawled yet, or no impressions yet; recheck with 90-day data |
+| KEEP (new / wait / watch) | 13 | Too new, not crawled yet, or no impressions yet |
 | IMPROVE | 32 | See below |
 | MERGE | 0 | No overlapping pages found: no duplicate titles or H1s, and no 8-word phrase repeated between articles |
-| REVIEW (possible REMOVE) | 6 | /km/trip-cost/* (5) and /dj/trip-cost/djibouti-arta |
-| REMOVE now | 0 | Nothing removed without the 90-day data |
+| REMOVE (proposed) | 5 | /km/trip-cost/* : 0 impressions in 90 days |
+| REMOVE now | 0 | Waiting for your OK |
 
 **IMPROVE (32):**
 - 4 high-demand country calculators: Saudi/UAE VAT and end-of-service.
@@ -49,7 +53,7 @@ Sitemap: 343 URLs, all of them real indexable pages; no noindexed page is in it.
 
 "Crawled – currently not indexed" means Google saw the page and judged it not worth indexing yet. These need page-specific content (worked examples, country rules, FAQs that aren't on any other page), not more of the same template.
 
-**REVIEW (6):** Comoros and Djibouti route pages had no impressions while routes in other countries get thousands. Proposed: if the 90-day export also shows ~0, remove them with 410 Gone (or 301 to the country hub) and drop them from the sitemap. Waiting for your OK and the data.
+**REMOVE (proposed, 5):** the Comoros route pages had zero impressions in 90 days. Proposed: drop them from the route data (which removes them from the sitemap and internal links) and 301 each URL to /calculators/trip-cost, so any visitor or old link still lands on the trip calculator. Djibouti–Arta had 3 impressions, so it stays. Waiting for your OK.
 
 ## 4. Articles published (Dec 2026)
 
@@ -69,6 +73,15 @@ Each article is checked before publishing: 800+ words, no 8-word phrase shared w
 - **Topic clusters:** the Saudi end-of-service, VAT and AC-electricity guides now link to /sa/end-of-service-reward, /sa/vat-calculator, /ae/vat-calculator and /sa/electricity-bill (they only linked to the generic calculators).
 - **About page:** said 26 calculators; it now shows live counts (35 calculators, 247 route pages, 16 guides).
 - **Terms page:** expanded from 118 to 397 words, adding data accuracy, acceptable use, external links and ads, and changes to the terms.
+- **7 calculators Google had crawled but not indexed**, rewritten so the text matches what the calculator actually computes, with figures checked against the calculator (now 784–969 words each):
+  - **Car depreciation:** the formula and both examples described a flat rate; the calculator uses declining yearly rates (18/12/10%…). The 3-year example said 63,500; the correct figure is 64,944.
+  - **Car finance:** the 120,000 SAR example said 1,745 SAR a month; at the stated 4.5% it is 1,544.16. New FAQs on the final balloon payment (lower instalment, about 2,554 SAR more profit) and instalment-to-salary limits.
+  - **Lease vs buy:** the page described cash vs investing, but the calculator compares financed buying (minus resale) with leasing. Rewritten, with three examples (buying wins twice, leasing wins once) and break-even lease payments.
+  - **Hijri age:** examples said "about 34 years" for someone born in 1990; recomputed for a stated date (36 Gregorian / 38 Hijri on 9 Dec 2026).
+  - **Hijri converter:** two duplicate FAQs replaced with Ramadan/Eid 1448 dates (Umm al-Qura) and why Hijri dates differ between countries.
+  - **Tire size:** an example of a change that exceeds the 3% limit, plus FAQs on DOT manufacture dates and fuel consumption.
+  - **Net salary:** the new Saudi GOSI rate (10.75%), the 45,000 SAR cap example, and UAE 5% vs 11%.
+  - **Not done yet:** traffic fines and vehicle fees. Their amounts are regulated and need checking against official sources before any expansion.
 
 ## 6. Technical issues found and fixed
 
@@ -116,10 +129,9 @@ Target: 55 clicks a day ≈ 6,500 impressions × 0.85% CTR, or 9,000 × 0.6%.
 
 ## 10. Next steps, in order
 
-1. Export Performance → Pages and Queries for the last 3 months, so the zero-impression list and the REVIEW decisions use 90-day data.
+1. Approve or reject removing the 5 Comoros routes.
 2. Use URL Inspection → "Request indexing" on /sa/vat-calculator, /sa/end-of-service-reward, /ae/vat-calculator and /ae/end-of-service-reward. Report what it says ("URL is not on Google" vs "indexed").
-3. Improve the 15 not-indexed calculators: add page-specific examples and FAQs.
+3. Improve the remaining not-indexed calculators: traffic fines and vehicle fees (verify the amounts first), then calorie, date difference, discount, GPA, ovulation and pregnancy, then the 11 not-indexed routes. Use URL Inspection → Request indexing on the 7 rewritten calculators.
 4. After 11 Dec: update Saudi fuel prices (Aramco review) on the Saudi fuel page and in the Gulf riyal article.
 5. On 1 Jan 2027: update the monthly fuel prices and publish the January fuel article.
-6. Decide the 6 REVIEW routes once the 90-day data is in.
 7. Apply for AdSense once "crawled – currently not indexed" falls below about 10 pages.
