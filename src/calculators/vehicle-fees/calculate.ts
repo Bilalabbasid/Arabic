@@ -56,6 +56,9 @@ export function calculateVehicleFees(inputs: VehicleFeesInputs, country?: Countr
       },
     ],
     details: [
+      ...(country?.vehicle.value?.feesVerified
+        ? []
+        : [{ label: 'تنبيه', value: 'لم نتحقق بعد من هذه الرسوم في مصدر رسمي حديث لهذه الدولة؛ اعتبرها تقديرية وراجع جهة المرور قبل الدفع.' }]),
       { label: 'المصطلح المحلي لرخصة السير', value: localRegTerm },
       { label: 'المصطلح المحلي للفحص الفني', value: localInspTerm },
       { label: 'الرسم السنوي لرخصة السير', value: `${fmt(regAnnual)} ${currencySymbol}/سنة` },

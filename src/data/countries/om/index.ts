@@ -209,7 +209,9 @@ export const COUNTRY_DATA_OM: CountryData = {
   "vehicle": {
     "status": "verified",
     "value": {
-      "registrationFeeAnnual": 20,
+      "finesVerified": false,
+      "feesVerified": true,
+      "registrationFeeAnnual": 23,
       "periodicInspectionFee": 5,
       "drivingLicenceRenewal10Yr": 20,
       "customsDutyPercent": 5,
@@ -244,8 +246,8 @@ export const COUNTRY_DATA_OM: CountryData = {
     },
     "law": "قانون المرور الصادر بالمرسوم السلطاني رقم 28/93 وتعديلاته بالمرسوم رقم 38/2016 ولائحته التنفيذية",
     "authority": "شرطة عمان السلطانية - الإدارة العامة للمرور",
-    "sourceUrl": "https://www.traffic.rop.gov.om",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://www.rop.gov.om/arabic/Vehicle_Registration_renewal.aspx",
+    "checkedAt": "2026-12-09",
     "staleAfterDays": 365
   },
   "zakat": {

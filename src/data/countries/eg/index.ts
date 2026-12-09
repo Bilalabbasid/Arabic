@@ -257,9 +257,11 @@ export const COUNTRY_DATA_EG: CountryData = {
   "vehicle": {
     "status": "verified",
     "value": {
+      "finesVerified": false,
+      "feesVerified": false,
       "registrationFeeAnnual": 750,
       "periodicInspectionFee": 250,
-      "drivingLicenceRenewal10Yr": 1200,
+      "drivingLicenceRenewal10Yr": 900,
       "customsDutyPercent": 40,
       "customsVatPercent": 14,
       "maxImportAgeYears": 0,
@@ -312,7 +314,7 @@ export const COUNTRY_DATA_EG: CountryData = {
     "law": "قانون المرور رقم 66 لسنة 1973 المعدل بالقانون 142 لسنة 2014 وقانون الجمارك 207 لسنة 2020",
     "authority": "وزارة الداخلية - الإدارة العامة للمرور / مصلحة الجمارك",
     "sourceUrl": "https://traffic.moi.gov.eg",
-    "checkedAt": "2026-11-01",
+    "checkedAt": "2026-12-09",
     "staleAfterDays": 365
   },
   "zakat": {

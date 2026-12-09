@@ -80,7 +80,18 @@ Each article is checked before publishing: 800+ words, no 8-word phrase shared w
   - **Hijri converter:** two duplicate FAQs replaced with Ramadan/Eid 1448 dates (Umm al-Qura) and why Hijri dates differ between countries.
   - **Tire size:** an example of a change that exceeds the 3% limit, plus FAQs on DOT manufacture dates and fuel consumption.
   - **Net salary:** the new Saudi GOSI rate (10.75%), the 45,000 SAR cap example, and UAE 5% vs 11%.
-  - **Not done yet:** traffic fines and vehicle fees. Their amounts are regulated and need checking against official sources before any expansion.
+- **Traffic fines and vehicle fees (9 Dec):**
+  - **Bug fixed:** the violation list used Saudi labels for every country, but fines were picked by position, so other countries showed the wrong violation (e.g. "speeding" in Kuwait returned the red-light fine; "20–30 km/h over" in the UAE returned the "over 60 km/h" fine). Fines are now matched by type, with a "not listed" result when a country has none.
+  - **Checked against current sources** for 8 countries:
+    - **Saudi Arabia and UAE:** correct.
+    - **Qatar:** correct under the current law; the new law takes effect 19 Dec 2026 and is noted on the page.
+    - **Kuwait fines:** updated to the April 2025 amounts.
+    - **Bahrain:** fees and fines updated from the official portal and the 2025 decree-law.
+    - **Oman:** registration 20 → 23.
+    - **Jordan:** registration 64 → 60, licence 34.80, red light 200–300.
+    - **Egypt:** licence 900 since Oct 2026.
+  - **Unconfirmed amounts** (Kuwait fees; Oman, Jordan and Egypt fines; Jordan and Egypt fees; all 14 other countries) now show a visible "not verified, estimate" notice instead of passing as official.
+  - **Pages:** added FAQs with the Saudi 120/140 km/h speed tables, Kuwait 2025 fines, the Qatar law, Gulf licence validity, and Bahrain/Oman/Jordan fee rules. Removed an invented "≈30 AED delivery fee" and a wrong "inspection is valid 1 year everywhere".
 
 ## 6. Technical issues found and fixed
 
@@ -129,7 +140,8 @@ Target: 55 clicks a day ≈ 6,500 impressions × 0.85% CTR, or 9,000 × 0.6%.
 ## 10. Next steps, in order
 
 2. Use URL Inspection → "Request indexing" on /sa/vat-calculator, /sa/end-of-service-reward, /ae/vat-calculator and /ae/end-of-service-reward. Report what it says ("URL is not on Google" vs "indexed").
-3. Improve the remaining not-indexed calculators: traffic fines and vehicle fees (verify the amounts first), then calorie, date difference, discount, GPA, ovulation and pregnancy, then the 11 not-indexed routes. Use URL Inspection → Request indexing on the 7 rewritten calculators.
+3. Improve the remaining not-indexed calculators (calorie, date difference, discount, GPA, ovulation, pregnancy), then the 11 not-indexed routes. Use URL Inspection → Request indexing on the rewritten calculators.
+4. After 19 Dec 2026: load Qatar's new fines once the full schedule is published. Verify vehicle fees and fines for the remaining 14 countries.
 4. After 11 Dec: update Saudi fuel prices (Aramco review) on the Saudi fuel page and in the Gulf riyal article.
 5. On 1 Jan 2027: update the monthly fuel prices and publish the January fuel article.
 7. Apply for AdSense once "crawled – currently not indexed" falls below about 10 pages.

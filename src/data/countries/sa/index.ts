@@ -239,6 +239,8 @@ export const COUNTRY_DATA_SA: CountryData = {
   "vehicle": {
     "status": "verified",
     "value": {
+      "finesVerified": true,
+      "feesVerified": true,
       "registrationFeeAnnual": 100,
       "periodicInspectionFee": 115,
       "drivingLicenceRenewal10Yr": 400,
@@ -282,7 +284,7 @@ export const COUNTRY_DATA_SA: CountryData = {
     "law": "نظام المرور (م/85 لعام 1428هـ) وجداول المخالفات المعدلة بالمرسوم م/115، ومقابل الفحص الفني الدوري المعلن من هيئة المواصفات",
     "authority": "الإدارة العامة للمرور / هيئة الزكاة والضريبة والجمارك",
     "sourceUrl": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/85364e57-c01e-41ba-8def-a9a700f183e9/1",
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-09",
     "staleAfterDays": 365
   },
   "zakat": {

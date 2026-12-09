@@ -192,6 +192,9 @@ export const COUNTRY_DATA_QA: CountryData = {
   "vehicle": {
     "status": "verified",
     "value": {
+      "finesNoteAr": "يبدأ تطبيق قانون المرور القطري الجديد رقم 19 لسنة 2026 في 19 ديسمبر 2026، وقد تتغير بعض الغرامات والنقاط؛ الأرقام هنا وفق القانون السابق.",
+      "finesVerified": true,
+      "feesVerified": true,
       "registrationFeeAnnual": 100,
       "periodicInspectionFee": 150,
       "drivingLicenceRenewal10Yr": 500,
@@ -229,7 +232,7 @@ export const COUNTRY_DATA_QA: CountryData = {
     "law": "قانون المرور الصادر بالمرسوم بقانون رقم 19 لسنة 2007 وتعديلاته",
     "authority": "وزارة الداخلية - الإدارة العامة للمرور",
     "sourceUrl": "https://www.moi.gov.qa",
-    "checkedAt": "2026-11-01",
+    "checkedAt": "2026-12-09",
     "staleAfterDays": 365
   },
   "zakat": {

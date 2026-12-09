@@ -175,37 +175,46 @@ export const COUNTRY_DATA_KW: CountryData = {
       "customsDutyPercent": 5,
       "customsVatPercent": 0,
       "maxImportAgeYears": 5,
+      "drivingLicenceValidityYears": 15,
+      "feesVerified": false,
+      "finesVerified": true,
       "trafficFines": [
         {
-          "categoryAr": "الإشارات المرورية",
-          "violationAr": "تجاوز الإشارة الضوئية الحمراء",
-          "minFine": 50,
-          "maxFine": 300
+          "categoryAr": "السرعة الزائدة",
+          "violationAr": "تجاوز السرعة المقررة بما لا يزيد عن 20 كم/س",
+          "minFine": 70,
+          "maxFine": 70
         },
         {
           "categoryAr": "السرعة الزائدة",
-          "violationAr": "تجاوز السرعة المقررة",
-          "minFine": 20,
-          "maxFine": 100
+          "violationAr": "تجاوز السرعة المقررة بأكثر من 70 كم/س",
+          "minFine": 150,
+          "maxFine": 150
+        },
+        {
+          "categoryAr": "الإشارات المرورية",
+          "violationAr": "تجاوز الإشارة الضوئية الحمراء (مخالفة تصالحية؛ وأمام المحكمة حتى 1,000 د.ك)",
+          "minFine": 150,
+          "maxFine": 150
         },
         {
           "categoryAr": "السلامة العامة",
           "violationAr": "عدم ربط حزام الأمان",
-          "minFine": 10,
+          "minFine": 30,
           "maxFine": 30
         },
         {
           "categoryAr": "السلامة العامة",
-          "violationAr": "استخدام الهاتف المحمول أثناء القيادة باليد",
-          "minFine": 15,
+          "violationAr": "استخدام الهاتف المحمول باليد أثناء القيادة",
+          "minFine": 75,
           "maxFine": 75
         }
       ]
     },
-    "law": "قانون المرور الكويتي الصادر بالمرسوم بالقانون رقم 67 لسنة 1976 وتعديلاته",
+    "law": "قانون المرور الكويتي (المرسوم بالقانون 67 لسنة 1976) وتعديلاته النافذة منذ 22 أبريل 2025",
     "authority": "وزارة الداخلية - الإدارة العامة للمرور",
-    "sourceUrl": "https://www.moi.gov.kw",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://www.aljarida.com/article/94096",
+    "checkedAt": "2026-12-09",
     "staleAfterDays": 365
   },
   "zakat": {

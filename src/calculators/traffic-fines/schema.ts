@@ -7,8 +7,8 @@ export const trafficFinesSchema: CalculatorInput[] = [
     type: 'select',
     defaultValue: '0',
     options: [
-      { value: '0', label: 'تجاوز السرعة بأكثر من 10 إلى 20 كم/س' },
-      { value: '1', label: 'تجاوز السرعة بأكثر من 20 إلى 30 كم/س' },
+      { value: '0', label: 'تجاوز السرعة (أخف فئة في نظام دولتك)' },
+      { value: '1', label: 'تجاوز السرعة (أشد فئة مدرجة لدولتك)' },
       { value: '2', label: 'تجاوز إشارة الضوء الأحمر' },
       { value: '3', label: 'عدم ربط حزام الأمان' },
       { value: '4', label: 'استخدام الهاتف المحمول باليد أثناء القيادة' },

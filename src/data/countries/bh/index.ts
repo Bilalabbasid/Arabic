@@ -201,43 +201,28 @@ export const COUNTRY_DATA_BH: CountryData = {
   "vehicle": {
     "status": "verified",
     "value": {
-      "registrationFeeAnnual": 20,
-      "periodicInspectionFee": 10,
-      "drivingLicenceRenewal10Yr": 40,
+      "finesNoteAr": "الأرقام حدود القانون بعد تعديل 2025 (المرسوم بقانون 30 لسنة 2025)، ويجوز التصالح بمبلغ أقل وفق المادة 56.",
+      "finesVerified": true,
+      "feesVerified": true,
+      "drivingLicenceValidityYears": 5,
+      "registrationFeeAnnual": 15,
+      "periodicInspectionFee": 5,
+      "drivingLicenceRenewal10Yr": 12,
       "customsDutyPercent": 5,
       "customsVatPercent": 10,
       "maxImportAgeYears": 5,
       "trafficFines": [
-        {
-          "categoryAr": "الإشارات المرورية",
-          "violationAr": "تجاوز الإشارة الضوئية الحمراء",
-          "minFine": 100,
-          "maxFine": 500
-        },
-        {
-          "categoryAr": "السرعة الزائدة",
-          "violationAr": "تجاوز السرعة المقررة بأكثر من 30%",
-          "minFine": 50,
-          "maxFine": 100
-        },
-        {
-          "categoryAr": "السلامة العامة",
-          "violationAr": "عدم ربط حزام الأمان",
-          "minFine": 20,
-          "maxFine": 50
-        },
-        {
-          "categoryAr": "السلامة العامة",
-          "violationAr": "استخدام الهاتف النقال باليد أثناء القيادة",
-          "minFine": 50,
-          "maxFine": 100
-        }
+        {"categoryAr": "السرعة الزائدة", "violationAr": "تجاوز السرعة المقررة بما لا يزيد عن 30%", "minFine": 50, "maxFine": 250},
+        {"categoryAr": "السرعة الزائدة", "violationAr": "تجاوز السرعة المقررة بأكثر من 30%", "minFine": 200, "maxFine": 1000},
+        {"categoryAr": "الإشارات المرورية", "violationAr": "تجاوز الإشارة الضوئية الحمراء", "minFine": 200, "maxFine": 1000},
+        {"categoryAr": "السلامة العامة", "violationAr": "عدم ربط حزام الأمان", "minFine": 50, "maxFine": 100},
+        {"categoryAr": "السلامة العامة", "violationAr": "استخدام الهاتف النقال باليد أثناء القيادة", "minFine": 100, "maxFine": 500}
       ]
     },
-    "law": "قانون المرور رقم 23 لسنة 2014 ولائحته التنفيذية بالقرار رقم 154 لسنة 2015",
+    "law": "قانون المرور رقم 23 لسنة 2014 المعدل بالمرسوم بقانون رقم 30 لسنة 2025",
     "authority": "وزارة الداخلية - الإدارة العامة للمرور",
-    "sourceUrl": "https://www.traffic.gov.bh",
-    "checkedAt": "2026-11-01",
+    "sourceUrl": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=3195",
+    "checkedAt": "2026-12-09",
     "staleAfterDays": 365
   },
   "zakat": {

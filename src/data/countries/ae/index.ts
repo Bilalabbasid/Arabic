@@ -231,6 +231,8 @@ export const COUNTRY_DATA_AE: CountryData = {
   "vehicle": {
     "status": "verified",
     "value": {
+      "finesVerified": true,
+      "feesVerified": true,
       "registrationFeeAnnual": 350,
       "periodicInspectionFee": 170,
       "drivingLicenceRenewal10Yr": 300,
@@ -238,47 +240,17 @@ export const COUNTRY_DATA_AE: CountryData = {
       "customsDutyPercent": 5,
       "customsVatPercent": 5,
       "trafficFines": [
-        {
-          "categoryAr": "السرعة الزائدة",
-          "violationAr": "تجاوز السرعة بما لا يزيد عن 20 كم/س",
-          "minFine": 300,
-          "maxFine": 300,
-          "blackPoints": 0
-        },
-        {
-          "categoryAr": "السرعة الزائدة",
-          "violationAr": "تجاوز السرعة بما يزيد عن 60 كم/س (مع حجز المركبة 30 يوماً)",
-          "minFine": 2000,
-          "maxFine": 2000,
-          "blackPoints": 12
-        },
-        {
-          "categoryAr": "الإشارات المرورية",
-          "violationAr": "تجاوز الإشارة الحمراء للمركبات الخفيفة",
-          "minFine": 1000,
-          "maxFine": 1000,
-          "blackPoints": 12
-        },
-        {
-          "categoryAr": "السلامة العامة",
-          "violationAr": "عدم ربط حزام الأمان أثناء القيادة",
-          "minFine": 400,
-          "maxFine": 400,
-          "blackPoints": 4
-        },
-        {
-          "categoryAr": "السلامة العامة",
-          "violationAr": "الانشغال بغير الطريق عبر الهاتف المتحرك",
-          "minFine": 800,
-          "maxFine": 800,
-          "blackPoints": 4
-        }
+        {"categoryAr": "السرعة الزائدة", "violationAr": "تجاوز السرعة بما لا يزيد عن 20 كم/س", "minFine": 300, "maxFine": 300},
+        {"categoryAr": "السرعة الزائدة", "violationAr": "تجاوز السرعة بما يزيد عن 60 كم/س (مع حجز المركبة 30 يوماً)", "minFine": 2000, "maxFine": 2000, "blackPoints": 12},
+        {"categoryAr": "الإشارات المرورية", "violationAr": "تجاوز الإشارة الحمراء للمركبات الخفيفة (مع حجز المركبة 30 يوماً)", "minFine": 1000, "maxFine": 1000, "blackPoints": 12},
+        {"categoryAr": "السلامة العامة", "violationAr": "عدم ربط حزام الأمان أثناء القيادة", "minFine": 400, "maxFine": 400, "blackPoints": 4},
+        {"categoryAr": "السلامة العامة", "violationAr": "الانشغال بغير الطريق عبر الهاتف المتحرك", "minFine": 800, "maxFine": 800, "blackPoints": 4}
       ]
     },
     "law": "القرار الوزاري رقم (178) لسنة 2017 بشأن قواعد وإجراءات الضبط المروري",
     "authority": "وزارة الداخلية / هيئة الطرق والمواصلات بدبي (RTA)",
     "sourceUrl": "https://elaws.moj.gov.ae",
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-09",
     "staleAfterDays": 365
   },
   "zakat": {

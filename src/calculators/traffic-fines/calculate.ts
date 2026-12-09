@@ -7,6 +7,28 @@ export interface TrafficFinesInputs {
   pointsAccumulated?: number;
 }
 
+type Fine = { categoryAr: string; violationAr: string; minFine: number; maxFine?: number; blackPoints?: number };
+
+const IS_SPEED = /سرعة|السرعة/;
+const IS_RED_LIGHT = /حمراء|الحمراء|الضوئية|إشارة الضوء|الأضواء/;
+const IS_SEAT_BELT = /حزام/;
+const IS_PHONE = /هاتف|الهاتف|النقال/;
+
+/**
+ * Form options: 0 = speeding (the country's lower band), 1 = speeding (higher band), 2 = red light,
+ * 3 = seat belt, 4 = handheld phone. Countries with a single speeding fine return it for both bands.
+ * A fine that covers two types (e.g. "seat belt and phone") matches both. Returns undefined when the
+ * country has no fine of that type.
+ */
+export function selectFine<T extends Fine>(fines: T[], option: number): T | undefined {
+  if (option === 0 || option === 1) {
+    const speeding = fines.filter((f) => IS_SPEED.test(f.violationAr)).sort((a, b) => a.minFine - b.minFine);
+    return option === 0 ? speeding[0] : speeding[speeding.length - 1];
+  }
+  const test = option === 2 ? IS_RED_LIGHT : option === 3 ? IS_SEAT_BELT : option === 4 ? IS_PHONE : null;
+  return test ? fines.find((f) => test.test(f.violationAr)) : undefined;
+}
+
 export function calculateTrafficFines(inputs: TrafficFinesInputs, country?: CountryData): CalculationResult {
   const currencySymbol = country?.basics.currency.symbolAr || 'ر.س';
   const minorUnits = country?.basics.currency.minorUnits ?? 2;
@@ -19,8 +41,28 @@ export function calculateTrafficFines(inputs: TrafficFinesInputs, country?: Coun
     { categoryAr: 'السلامة العامة', violationAr: 'استخدام الهاتف المحمول أثناء القيادة باليد', minFine: 500, maxFine: 900 },
   ];
 
-  const index = Math.min(Math.max(0, Number(inputs.violationIndex) || 0), fines.length - 1);
-  const violation = fines[index] || fines[0];
+  // The form offers five fixed violation types, but each country lists its fines in its own order
+  // (and some countries combine or omit types), so pick by type, never by position.
+  const selected = selectFine(fines, Number(inputs.violationIndex) || 0);
+  if (!selected) {
+    const available = fines.map((f) => f.violationAr).join('، ');
+    return {
+      primary: {
+        label: 'قيمة المخالفة المرورية المقررة',
+        value: 0,
+        formattedValue: 'غير مدرجة لهذه الدولة',
+        unit: currencySymbol,
+      },
+      details: [
+        { label: 'ملاحظة', value: `لا تتضمن بياناتنا لهذه الدولة غرامة مستقلة لهذا النوع من المخالفات.` },
+        { label: 'المخالفات المتوفرة', value: available },
+      ],
+      calculationSteps: [`المخالفات المدرجة لهذه الدولة: ${available}`],
+      country: country?.countryCode,
+      currency: country?.basics.currency.code,
+    };
+  }
+  const violation = selected;
 
   const discountRate = Number(inputs.discountPercent) || 0;
   const minFine = violation.minFine;
@@ -70,6 +112,10 @@ export function calculateTrafficFines(inputs: TrafficFinesInputs, country?: Coun
       },
     ],
     details: [
+      ...(country?.vehicle.value?.finesVerified
+        ? []
+        : [{ label: 'تنبيه', value: 'لم نتحقق بعد من قيم هذه الغرامات في مصدر رسمي حديث لهذه الدولة؛ اعتبرها تقديرية وراجع جهة المرور.' }]),
+      ...(country?.vehicle.value?.finesNoteAr ? [{ label: 'ملاحظة', value: country.vehicle.value.finesNoteAr }] : []),
       { label: 'وصف المخالفة', value: violation.violationAr },
       { label: 'التصنيف المروري', value: violation.categoryAr },
       { label: 'النقاط المرورية المسجلة', value: violation.blackPoints ? `${violation.blackPoints} نقاط سوداء` : 'لا توجد نقاط' },

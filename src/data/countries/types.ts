@@ -156,6 +156,12 @@ export interface CountryData {
       developmentFeeBands?: Array<{ maxCc?: number; rate: number }>;
       vatRate: number;
     };
+    /** true only when registration/inspection/licence fees were checked against a current source */
+    feesVerified?: boolean;
+    /** true only when the traffic fines were checked against a current source */
+    finesVerified?: boolean;
+    /** Note shown with the fines, e.g. a law about to take effect */
+    finesNoteAr?: string;
     trafficFines?: TrafficFineItem[];
   }>;
   zakat: RuleValue<{

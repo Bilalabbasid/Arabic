@@ -219,17 +219,19 @@ export const COUNTRY_DATA_JO: CountryData = {
   "vehicle": {
     "status": "verified",
     "value": {
-      "registrationFeeAnnual": 64,
+      "finesVerified": false,
+      "feesVerified": false,
+      "registrationFeeAnnual": 60,
       "periodicInspectionFee": 15,
-      "drivingLicenceRenewal10Yr": 35,
+      "drivingLicenceRenewal10Yr": 34.8,
       "customsDutyPercent": 25,
       "customsVatPercent": 16,
       "trafficFines": [
         {
           "categoryAr": "الإشارات المرورية",
           "violationAr": "قطع الإشارة الضوئية الحمراء",
-          "minFine": 100,
-          "maxFine": 200
+          "minFine": 200,
+          "maxFine": 300
         },
         {
           "categoryAr": "السرعة الزائدة",
@@ -254,7 +256,7 @@ export const COUNTRY_DATA_JO: CountryData = {
     "law": "قانون السير الأردني رقم 49 لسنة 2008 وتعديلاته بالقانون رقم 18 لسنة 2023",
     "authority": "مديرية الأمن العام - إدارة السير والترخيص",
     "sourceUrl": "https://www.psd.gov.jo",
-    "checkedAt": "2026-11-01",
+    "checkedAt": "2026-12-09",
     "staleAfterDays": 365
   },
   "zakat": {
