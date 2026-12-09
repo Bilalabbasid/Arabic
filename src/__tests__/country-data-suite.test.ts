@@ -85,7 +85,12 @@ describe('22-Country Data Layer Suite', () => {
       // Routes
       // Countries with official fuel prices need a real route set. Without official prices a route
       // page cannot show costs, so such countries may have none (Somalia's were removed as thin).
-      if (c.fuel.status === 'verified') expect(c.routes.length).toBeGreaterThanOrEqual(4);
+      // Comoros (km) had official prices but its routes were removed on 2026-12-09 after 0 impressions in
+      // 90 days; route pages are only kept where there is search demand.
+      const ROUTES_REMOVED_FOR_NO_DEMAND = ['km'];
+      if (c.fuel.status === 'verified' && !ROUTES_REMOVED_FOR_NO_DEMAND.includes(c.countryCode)) {
+        expect(c.routes.length).toBeGreaterThanOrEqual(4);
+      }
       for (const route of c.routes) {
         expect(route.distanceKm).toBeGreaterThan(0);
         expect(route.fromCityAr.length).toBeGreaterThan(1);

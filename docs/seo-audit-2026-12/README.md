@@ -42,8 +42,7 @@ The Saudi VAT and end-of-service pages are indexed but rank very deep: /sa/vat-c
 | KEEP (new / wait / watch) | 13 | Too new, not crawled yet, or no impressions yet |
 | IMPROVE | 32 | See below |
 | MERGE | 0 | No overlapping pages found: no duplicate titles or H1s, and no 8-word phrase repeated between articles |
-| REMOVE (proposed) | 5 | /km/trip-cost/* : 0 impressions in 90 days |
-| REMOVE now | 0 | Waiting for your OK |
+| REMOVED | 5 | /km/trip-cost/* : 0 impressions in 90 days; removed 9 Dec 2026 |
 
 **IMPROVE (32):**
 - 4 high-demand country calculators: Saudi/UAE VAT and end-of-service.
@@ -53,7 +52,7 @@ The Saudi VAT and end-of-service pages are indexed but rank very deep: /sa/vat-c
 
 "Crawled – currently not indexed" means Google saw the page and judged it not worth indexing yet. These need page-specific content (worked examples, country rules, FAQs that aren't on any other page), not more of the same template.
 
-**REMOVE (proposed, 5):** the Comoros route pages had zero impressions in 90 days. Proposed: drop them from the route data (which removes them from the sitemap and internal links) and 301 each URL to /calculators/trip-cost, so any visitor or old link still lands on the trip calculator. Djibouti–Arta had 3 impressions, so it stays. Waiting for your OK.
+**REMOVED (5), 9 Dec 2026, approved:** the Comoros route pages had zero impressions in 90 days. They were taken out of the route data, which drops them from the sitemap and internal links, and each URL now 301s to /calculators/trip-cost. The route data is kept in [removed-routes-km.json](removed-routes-km.json). Djibouti–Arta had 3 impressions, so it stays.
 
 ## 4. Articles published (Dec 2026)
 
@@ -129,7 +128,6 @@ Target: 55 clicks a day ≈ 6,500 impressions × 0.85% CTR, or 9,000 × 0.6%.
 
 ## 10. Next steps, in order
 
-1. Approve or reject removing the 5 Comoros routes.
 2. Use URL Inspection → "Request indexing" on /sa/vat-calculator, /sa/end-of-service-reward, /ae/vat-calculator and /ae/end-of-service-reward. Report what it says ("URL is not on Google" vs "indexed").
 3. Improve the remaining not-indexed calculators: traffic fines and vehicle fees (verify the amounts first), then calorie, date difference, discount, GPA, ovulation and pregnancy, then the 11 not-indexed routes. Use URL Inspection → Request indexing on the 7 rewritten calculators.
 4. After 11 Dec: update Saudi fuel prices (Aramco review) on the Saudi fuel page and in the Gulf riyal article.

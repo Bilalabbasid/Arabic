@@ -233,45 +233,9 @@ export const COUNTRY_DATA_KM: CountryData = {
     "checkedAt": "2026-11-01",
     "staleAfterDays": 400
   },
-  "routes": [
-    {
-      "id": "moroni-mitsamiouli",
-      "fromCityAr": "موروني (القمر الكبرى)",
-      "toCityAr": "ميتساميولي (الشمال)",
-      "distanceKm": 40,
-      "source": "طريق موروني ميتساميولي الساحلي RN1"
-    },
-    {
-      "id": "moroni-foumbouni",
-      "fromCityAr": "موروني",
-      "toCityAr": "فومبوني (الجنوب)",
-      "distanceKm": 50,
-      "source": "طريق موروني فومبوني RN2"
-    },
-    {
-      "id": "moroni-mbeni",
-      "fromCityAr": "موروني",
-      "toCityAr": "مبيني (الشرق)",
-      "distanceKm": 35,
-      "source": "طريق موروني مبيني RN3"
-    },
-    {
-      "id": "moroni-airport",
-      "fromCityAr": "موروني",
-      "toCityAr": "مطار الأمير سعيد إبراهيم الدولي (هاهايا)",
-      "distanceKm": 20,
-      "durationMinutes": 20,
-      "source": "طريق المطار الدولي RN1"
-    },
-    {
-      "id": "mutsamudu-domoni",
-      "fromCityAr": "موتسامودو (أنجوان)",
-      "toCityAr": "دوموني",
-      "distanceKm": 30,
-      "durationMinutes": 60,
-      "source": "طريق موتسامودو دوموني الرئيسي"
-    }
-  ]
+  // Comoros route pages removed 2026-12-09: 0 impressions in 90 days. Data kept in
+  // docs/seo-audit-2026-12/removed-routes-km.json; old URLs 301 to /calculators/trip-cost.
+  "routes": []
 };
 
 export default COUNTRY_DATA_KM;

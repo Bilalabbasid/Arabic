@@ -93,4 +93,10 @@ export const LEGACY_REDIRECTS: { source: string; destination: string }[] = [
     source: `/so/trip-cost/${route}`,
     destination: '/so',
   })),
+  // Comoros routes removed 2026-12-09: 0 Search Console impressions in 90 days. Old links go to
+  // the trip calculator, where any route can still be costed (data: docs/seo-audit-2026-12).
+  ...['moroni-mitsamiouli', 'moroni-foumbouni', 'moroni-mbeni', 'moroni-airport', 'mutsamudu-domoni'].map((route) => ({
+    source: `/km/trip-cost/${route}`,
+    destination: '/calculators/trip-cost',
+  })),
 ];
