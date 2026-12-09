@@ -39,7 +39,9 @@ describe('Phase 4: Categories Architecture', () => {
     expect(financeCalcs.length).toBeGreaterThanOrEqual(3);
     expect(financeCalcs.some((c) => c.slug === 'loan-calculator')).toBe(true);
     expect(financeCalcs.some((c) => c.slug === 'vat-calculator')).toBe(true);
-    expect(financeCalcs.some((c) => c.slug === 'car-fuel-cost')).toBe(true);
+    expect(financeCalcs.some((c) => c.slug === 'fuel-cost')).toBe(true);
+    // The retired car-fuel-cost (301s to fuel-cost) is never listed.
+    expect(financeCalcs.some((c) => c.slug === 'car-fuel-cost')).toBe(false);
   });
 
   it('mathematics-percentages category should have at least 3 live calculators', () => {

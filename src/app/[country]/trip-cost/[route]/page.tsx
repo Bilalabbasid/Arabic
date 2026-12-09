@@ -569,7 +569,7 @@ export default async function TripRoutePage({ params }: PageProps) {
             </Link>
           ) : (
             <Link prefetch={false}
-              href={`/${country.countryCode.toLowerCase()}/trip-cost`}
+              href="/calculators/trip-cost"
               className="flex items-center gap-2 p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-300 text-xs font-bold text-slate-700 hover:text-emerald-700 transition-colors shadow-xs"
             >
               <Calculator className="w-4 h-4 text-emerald-600" />
@@ -590,7 +590,11 @@ export default async function TripRoutePage({ params }: PageProps) {
           </Link>
 
           <Link prefetch={false}
-            href={`/${country.countryCode.toLowerCase()}/fuel-cost`}
+            href={
+              isIndexable({ countryCode: country.countryCode.toLowerCase(), calculatorSlug: 'fuel-cost' })
+                ? `/${country.countryCode.toLowerCase()}/fuel-cost`
+                : '/calculators/fuel-cost'
+            }
             className="flex items-center gap-2 p-3 bg-white rounded-xl border border-slate-200 hover:border-emerald-300 text-xs font-bold text-slate-700 hover:text-emerald-700 transition-colors shadow-xs"
           >
             <Calculator className="w-4 h-4 text-emerald-600" />

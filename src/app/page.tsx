@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { Metadata } from 'next';
-import { ALL_CALCULATORS } from '@/data/calculators';
+import { ALL_CALCULATORS, getCalculatorBySlug } from '@/data/calculators';
 import { CATEGORIES } from '@/data/categories';
 import { COUNTRIES } from '@/data/countries';
 import CountryFlag from '@/components/common/CountryFlag';
@@ -56,7 +56,8 @@ export const metadata: Metadata = {
 export const revalidate = 86400;
 
 export default function HomePage() {
-  const popularCalculators = ALL_CALCULATORS.slice(0, 6);
+  // The first entry is the old fuel calculator, which now redirects; link its replacement instead.
+  const popularCalculators = ALL_CALCULATORS.slice(0, 6).map((c) => (c.slug === 'car-fuel-cost' ? getCalculatorBySlug('fuel-cost')! : c));
   const featuredCategories = CATEGORIES.filter((c) => isCategoryIndexable(c.id));
   const indexableCountries = COUNTRIES.filter((c) => isCountryHubIndexable(c.countryCode));
 

@@ -1687,15 +1687,22 @@ export function getCalculatorBySlug(slug: string): CalculatorDefinition | undefi
   return SLUG_MAP.get(slug);
 }
 
+/**
+ * 'car-fuel-cost' is the old fuel calculator; its URLs 301 to 'fuel-cost'. It stays in ALL_CALCULATORS
+ * for lookups, but lists and related links use LISTED_CALCULATORS so no page links to a redirect.
+ */
+const RETIRED_SLUGS: Record<string, string> = { 'car-fuel-cost': 'fuel-cost' };
+export const LISTED_CALCULATORS = ALL_CALCULATORS.filter((c) => !(c.slug in RETIRED_SLUGS));
+
 export function getCalculatorsByCategory(categorySlug: string): CalculatorDefinition[] {
-  return ALL_CALCULATORS.filter(
+  return LISTED_CALCULATORS.filter(
     (c) => c.category === categorySlug || c.additionalCategories?.includes(categorySlug)
   );
 }
 
 export function getCalculatorsByCountry(countryCode: string): CalculatorDefinition[] {
   const code = countryCode.toUpperCase();
-  return ALL_CALCULATORS.filter(
+  return LISTED_CALCULATORS.filter(
     (c) => c.supportedCountries.includes('*') || c.supportedCountries.map((s) => s.toUpperCase()).includes(code)
   );
 }
@@ -1710,7 +1717,7 @@ export function getRelatedCalculators(
 
   // 1. Explicitly configured relatedCalculatorIds
   for (const relId of calc.relatedCalculatorIds) {
-    const related = getCalculatorBySlug(relId);
+    const related = getCalculatorBySlug(RETIRED_SLUGS[relId] ?? relId);
     if (related && !addedSlugs.has(related.slug)) {
       if (!countryCode || related.supportedCountries.includes('*') || related.supportedCountries.includes(countryCode.toUpperCase())) {
         result.push(related);
@@ -1722,7 +1729,7 @@ export function getRelatedCalculators(
 
   // 2. Same subcategory
   if (calc.subcategory) {
-    for (const c of ALL_CALCULATORS) {
+    for (const c of LISTED_CALCULATORS) {
       if (c.subcategory === calc.subcategory && !addedSlugs.has(c.slug)) {
         if (!countryCode || c.supportedCountries.includes('*') || c.supportedCountries.includes(countryCode.toUpperCase())) {
           result.push(c);
@@ -1734,7 +1741,7 @@ export function getRelatedCalculators(
   }
 
   // 3. Same category
-  for (const c of ALL_CALCULATORS) {
+  for (const c of LISTED_CALCULATORS) {
     if (c.category === calc.category && !addedSlugs.has(c.slug)) {
       if (!countryCode || c.supportedCountries.includes('*') || c.supportedCountries.includes(countryCode.toUpperCase())) {
         result.push(c);

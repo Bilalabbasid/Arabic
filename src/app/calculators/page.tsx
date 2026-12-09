@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { Metadata } from 'next';
-import { ALL_CALCULATORS } from '@/data/calculators';
+import { LISTED_CALCULATORS } from '@/data/calculators';
 import { CATEGORIES } from '@/data/categories';
 import Breadcrumbs from '@/components/common/Breadcrumbs';
 import AdSlot from '@/components/layout/AdSlot';
@@ -34,7 +34,7 @@ export default function CalculatorsIndexPage() {
 
       {/* Grid of calculators */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {ALL_CALCULATORS.map((calc) => (
+        {LISTED_CALCULATORS.map((calc) => (
           <Link prefetch={false}
             key={calc.slug}
             href={`/calculators/${calc.slug}`}

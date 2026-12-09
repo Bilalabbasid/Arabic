@@ -8,7 +8,8 @@ import {
   getAllCountryCodes,
   getCountryData,
 } from '@/data/countries';
-import { ALL_CALCULATORS } from '@/data/calculators';
+import { LISTED_CALCULATORS } from '@/data/calculators';
+import { isIndexable as isPageIndexable } from '@/lib/seo/gating';
 import { getCountryLegalRules } from '@/data/rules';
 import { resolveFuelGrade } from '@/calculators/fuel-cost/grades';
 import { getCountryFuelInsights } from '@/lib/country-fuel-insights';
@@ -103,11 +104,11 @@ export default async function CountryHubPage({ params }: PageProps) {
   const hubVatRate = countryRules?.hasVat ? countryRules.vatStandardRate?.value : undefined;
 
   // Separate localized calculators from generic/universal calculators
-  const localizedCalculators = ALL_CALCULATORS.filter(
+  const localizedCalculators = LISTED_CALCULATORS.filter(
     (calc) => isCountryCalculatorValid(calc, country.countryCode)
   );
 
-  const universalCalculators = ALL_CALCULATORS.filter(
+  const universalCalculators = LISTED_CALCULATORS.filter(
     (calc) => !isCountryCalculatorValid(calc, country.countryCode)
   );
 
@@ -269,7 +270,11 @@ export default async function CountryHubPage({ params }: PageProps) {
               المسافة بين مدن {country.nameAr} بالسيارة وتكلفة السفر
             </h2>
             <Link prefetch={false}
-              href={`/${country.countryCode.toLowerCase()}/fuel-cost`}
+              href={
+                isPageIndexable({ countryCode: country.countryCode.toLowerCase(), calculatorSlug: 'fuel-cost' })
+                  ? `/${country.countryCode.toLowerCase()}/fuel-cost`
+                  : '/calculators/fuel-cost'
+              }
               className="text-xs font-bold text-emerald-600 hover:underline"
             >
               حاسبة استهلاك الوقود &larr;

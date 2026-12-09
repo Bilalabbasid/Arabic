@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import worker from '../../cloudflare/worker';
-import { UNIVERSAL_CALCULATOR_SLUGS, COUNTRY_CODES } from '@/lib/legacy-urls';
+import { CALCULATOR_SLUGS, COUNTRY_CODES } from '@/lib/legacy-urls';
 import { ALL_CALCULATORS } from '@/data/calculators';
 import { ALL_COUNTRIES_DATA } from '@/data/countries';
 
@@ -21,11 +21,14 @@ describe('Cloudflare worker (runs only when no static file matches)', () => {
     }
   });
 
-  it('301s old country copies of universal calculators to /calculators/{slug}', async () => {
+  it('301s country URLs without a country page to /calculators/{slug}', async () => {
     for (const [path, target] of [
       ['/bh/length-converter', '/calculators/length-converter'],
       ['/eg/gold-calculator', '/calculators/gold-calculator'],
       ['/km/ovulation-calculator/', '/calculators/ovulation-calculator'],
+      ['/kw/end-of-service-reward', '/calculators/end-of-service-reward'],
+      ['/ae/trip-cost', '/calculators/trip-cost'],
+      ['/jo/fuel-cost', '/calculators/fuel-cost'],
     ]) {
       const res = await get(path);
       expect(res.status, path).toBe(301);
@@ -36,9 +39,9 @@ describe('Cloudflare worker (runs only when no static file matches)', () => {
     expect((await get('/xx/length-converter')).status).toBe(404);
   });
 
-  it('universal slug list matches the calculator data', () => {
-    const universal = ALL_CALCULATORS.filter((c) => c.countryMode === 'UNIVERSAL').map((c) => c.slug).sort();
-    expect([...UNIVERSAL_CALCULATOR_SLUGS].sort()).toEqual(universal);
+  it('calculator slug list matches the calculator data', () => {
+    const slugs = ALL_CALCULATORS.map((c) => c.slug).filter((s) => s !== 'car-fuel-cost').sort();
+    expect([...CALCULATOR_SLUGS].sort()).toEqual(slugs);
     expect([...COUNTRY_CODES].sort()).toEqual(Object.keys(ALL_COUNTRIES_DATA).sort());
   });
 

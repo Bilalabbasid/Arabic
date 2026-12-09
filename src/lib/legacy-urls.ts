@@ -38,15 +38,20 @@ export function isGonePath(pathname: string): boolean {
 }
 
 /**
- * Calculators that are the same everywhere (countryMode UNIVERSAL) live only at /calculators/{slug}.
- * An older layout had /{country}/{slug} copies that Google still crawls (e.g. /bh/length-converter);
- * those get a 301 to the single page. Kept in sync with the calculator data by a test.
+ * Every calculator has one main page at /calculators/{slug}. Country versions exist only where the
+ * country has verified rules; other /{country}/{slug} URLs (an older layout, still crawled, e.g.
+ * /bh/length-converter, /kw/end-of-service-reward, /ae/trip-cost) get a 301 to the main page, as
+ * they did on Vercel. Kept in sync with the calculator data by a test. 'car-fuel-cost' is left out:
+ * _redirects already sends it to fuel-cost.
  */
-export const UNIVERSAL_CALCULATOR_SLUGS = [
-  'zakat-wealth', 'bmi-calculator', 'percentage-calculator', 'length-converter', 'time-converter',
-  'fuel-consumption-converter', 'tire-size', 'car-depreciation', 'hijri-converter', 'hijri-age',
-  'ramadan-countdown', 'gpa-calculator', 'weighted-percentage', 'discount-calculator', 'date-difference',
-  'ideal-weight', 'pregnancy-calculator', 'calorie-calculator', 'ovulation-calculator', 'gold-calculator',
+export const CALCULATOR_SLUGS = [
+  'bmi-calculator', 'calorie-calculator', 'car-affordability', 'car-depreciation', 'car-finance',
+  'car-import-customs', 'date-difference', 'discount-calculator', 'electricity-bill', 'end-of-service-reward',
+  'ev-vs-petrol', 'fuel-consumption-converter', 'fuel-cost', 'fuel-prices', 'gold-calculator', 'gpa-calculator',
+  'hijri-age', 'hijri-converter', 'ideal-weight', 'lease-vs-buy', 'length-converter', 'loan-calculator',
+  'net-salary', 'ovulation-calculator', 'percentage-calculator', 'pregnancy-calculator', 'ramadan-countdown',
+  'time-converter', 'tire-size', 'traffic-fines', 'trip-cost', 'vat-calculator', 'vehicle-fees',
+  'weighted-percentage', 'zakat-wealth',
 ];
 
 export const COUNTRY_CODES = [
@@ -54,10 +59,10 @@ export const COUNTRY_CODES = [
   'ye', 'ps', 'sd', 'ma', 'dz', 'tn', 'ly', 'mr', 'so', 'dj', 'km',
 ];
 
-/** Target for an old /{country}/{universal-calculator} URL, or null. */
-export function universalCalculatorRedirect(pathname: string): string | null {
+/** Target for a /{country}/{calculator} URL that has no country page (the Worker runs only then), or null. */
+export function countryCalculatorRedirect(pathname: string): string | null {
   const m = pathname.match(/^\/([a-z]{2})\/([a-z0-9-]+)\/?$/);
-  if (!m || !COUNTRY_CODES.includes(m[1]) || !UNIVERSAL_CALCULATOR_SLUGS.includes(m[2])) return null;
+  if (!m || !COUNTRY_CODES.includes(m[1]) || !CALCULATOR_SLUGS.includes(m[2])) return null;
   return `/calculators/${m[2]}`;
 }
 
