@@ -42,7 +42,7 @@ describe('country fuel insights', () => {
   it('Saudi Arabia: 98 at the Aramco price and the January 2026 diesel rise', () => {
     const faqs = countryFuelFaqs(getCountryFuelInsights('sa')!);
     const q98 = faqs.find((f) => f.question.includes('بنزين 98'))!;
-    expect(q98.answer).toContain('5.09');
+    expect(q98.answer).toContain('3.89');
     const diesel = faqs.find((f) => f.question.includes('ديزل'))!;
     expect(diesel.answer).toContain('من 1.66 إلى 1.79');
   });

@@ -159,7 +159,7 @@ export const COUNTRY_DATA_SA: CountryData = {
         },
         "octane98": {
           "nameAr": "بنزين 98",
-          "pricePerLiter": 5.09,
+          "pricePerLiter": 3.89,
           "unitAr": "ر.س/لتر"
         },
         "diesel": {
@@ -169,6 +169,15 @@ export const COUNTRY_DATA_SA: CountryData = {
         }
       },
       "priceHistory": [
+        {
+          "date": "2026-12-11",
+          "prices": {
+            "octane91": 2.18,
+            "octane95": 2.33,
+            "octane98": 3.89,
+            "diesel": 1.79
+          }
+        },
         {
           "date": "2026-11-01",
           "prices": {
@@ -209,7 +218,7 @@ export const COUNTRY_DATA_SA: CountryData = {
     "authority": "وزارة الطاقة / شركة أرامكو السعودية",
     "sourceUrl": "https://www.aramco.com/ar/what-we-do/energy-products/retail-fuels",
     "validFrom": "2021-07-10",
-    "checkedAt": "2026-11-28",
+    "checkedAt": "2026-12-11",
     "staleAfterDays": 35
   },
   "electricity": {

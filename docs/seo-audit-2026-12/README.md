@@ -140,7 +140,7 @@ Target: 55 clicks a day ≈ 6,500 impressions × 0.85% CTR, or 9,000 × 0.6%.
 ## 10. Next steps, in order
 
 2. Use URL Inspection → "Request indexing" on /sa/vat-calculator, /sa/end-of-service-reward, /ae/vat-calculator and /ae/end-of-service-reward. Report what it says ("URL is not on Google" vs "indexed").
-3. Improve the remaining not-indexed calculators (calorie, date difference, discount, GPA, ovulation, pregnancy), then the 11 not-indexed routes. Use URL Inspection → Request indexing on the rewritten calculators.
+3. Done 11 Dec: the 6 remaining calculators (medical sources, complete GPA examples, new FAQs) and the 11 not-indexed routes (a hand-written note on each road). Request indexing on them in URL Inspection, a few a day.
 4. After 19 Dec 2026: load Qatar's new fines once the full schedule is published. Verify vehicle fees and fines for the remaining 14 countries.
 4. After 11 Dec: update Saudi fuel prices (Aramco review) on the Saudi fuel page and in the Gulf riyal article.
 5. On 1 Jan 2027: update the monthly fuel prices and publish the January fuel article.
