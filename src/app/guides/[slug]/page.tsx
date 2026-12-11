@@ -16,6 +16,7 @@ import {
   DEFAULT_OG_IMAGES,
 } from '@/lib/seo/metadata';
 import { formatDateAr } from '@/lib/formatters';
+import { getGuideImage } from '@/lib/guide-image';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -39,6 +40,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const title = formatMetaTitle(guide.metaTitleAr ?? guide.titleAr);
   const canonical = constructCanonicalUrl(`/guides/${guide.slug}`);
+  const image = getGuideImage(guide.slug, guide.titleAr);
 
   return {
     title,
@@ -47,7 +49,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       canonical,
     },
     openGraph: {
-      images: DEFAULT_OG_IMAGES,
+      images: image ? [{ url: image.absoluteUrl, width: image.width, height: image.height, alt: image.alt }] : DEFAULT_OG_IMAGES,
       title,
       description: guide.summaryAr,
       url: canonical,
@@ -72,11 +74,13 @@ export default async function GuideDetailPage({ params }: PageProps) {
     { label: guide.titleAr, href: `/guides/${guide.slug}` },
   ];
 
+  const image = getGuideImage(guide.slug, guide.titleAr);
   const articleSchema = generateArticleSchema({
     slug: guide.slug,
     titleAr: guide.titleAr,
     summaryAr: guide.summaryAr,
     updatedAt: guide.updatedAt,
+    imageUrl: image?.absoluteUrl,
   });
 
   const breadcrumbSchema = generateBreadcrumbSchema([
@@ -120,6 +124,21 @@ export default async function GuideDetailPage({ params }: PageProps) {
             {guide.summaryAr}
           </p>
         </div>
+
+        {image && (
+          <figure className="-mt-2">
+            {/* eslint-disable-next-line @next/next/no-img-element -- static export serves files as-is */}
+            <img
+              src={image.src}
+              alt={image.alt}
+              width={image.width}
+              height={image.height}
+              loading="eager"
+              decoding="async"
+              className="w-full h-auto rounded-3xl border border-slate-200/80 shadow-sm"
+            />
+          </figure>
+        )}
 
         {/* Content Body */}
         <div className="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/80 shadow-sm space-y-8 text-slate-700 text-sm sm:text-base leading-relaxed">

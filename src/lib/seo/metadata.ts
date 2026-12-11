@@ -295,10 +295,12 @@ export function generateArticleSchema(guide: {
   titleAr: string;
   summaryAr: string;
   updatedAt: string;
+  imageUrl?: string;
 }) {
   return {
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
+    ...(guide.imageUrl ? { image: [guide.imageUrl] } : {}),
     headline: guide.titleAr,
     description: guide.summaryAr,
     inLanguage: 'ar',
